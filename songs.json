@@ -7,6 +7,10 @@
   {
    "id": "reona",
    "name": "ReoNa"
+  },
+  {
+   "id": "miku",
+   "name": "初音ミク"
   }
  ],
  "songs": [
@@ -1818,10 +1822,294 @@
    "year": "2019",
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/14/c9/18/14c91869-cfb7-792d-7621-eb40e04d0ad2/jacket_ANXX00958B00Z_550.jpg/300x300bb.jpg",
    "link": "https://music.apple.com/jp/album/%E9%BB%84%E9%87%91%E3%81%AE%E8%BC%9D%E3%81%8D/1535802476?i=1535802477&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "テレパシ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/a7/d1/16a7d1df-3427-5b38-408a-aa65937b3a11/mzaf_2372826075664197843.plus.aac.p.m4a",
+   "album": "テレパシ（DECO*27 & 初音ミク）",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/96/3a/6d963a84-9696-f420-e4c9-4f7442633147/4511820-60674.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%86%E3%83%AC%E3%83%91%E3%82%B7/1794967655?i=1794967656&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "ヴァンパイア",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/eb/31/e5eb3121-2acd-5f9c-a7ba-041ea9743d2e/mzaf_2999187209242855401.plus.aac.p.m4a",
+   "album": "ヴァンパイア（DECO*27）",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/89/13/42/891342f3-9866-33b6-e0a8-96d92aad4881/096362_J.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%B4%E3%82%A1%E3%83%B3%E3%83%91%E3%82%A4%E3%82%A2/1555448590?i=1555448592&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "39",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/00/61/0600618e-ac51-df05-3ba4-1af5aa4c05c7/mzaf_5548040208813515061.plus.aac.p.m4a",
+   "album": "39 (feat. 初音ミク)（sasakure.UK & DECO*27）",
+   "year": "2012",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dc/6c/27/dc6c274b-3487-d9c2-67e8-91561fe82c3c/4571374910531_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/39-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1589931478?i=1589931480&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "君の体温",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/f5/02/66f50225-a830-c49e-91a5-c746f372a180/mzaf_3107234589920135635.plus.aac.p.m4a",
+   "album": "フラッシュバックサウンド（クワガタP & 初音ミク）",
+   "year": "2010",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/a1/06/fea10609-8b0b-585b-f169-6bea0a720358/4511820-61312.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E4%BD%93%E6%B8%A9/1854281577?i=1854281707&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "深海少女",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/50/34/cb5034fe-fa47-613a-b856-a6e10cfded03/mzaf_5315700044404250596.plus.aac.p.m4a",
+   "album": "深海少女 -deep sea girl- (feat. 初音ミク)（ゆうゆ）",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fa/db/39/fadb392a-0b25-a01f-9714-4860cd671eba/859759074950_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B7%B1%E6%B5%B7%E5%B0%91%E5%A5%B3-deep-sea-girl-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1659812697?i=1659812867&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "Artifact",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/00/0f/15000f69-4347-2d0b-a954-894497905443/mzaf_8888733448425301049.plus.aac.p.m4a",
+   "album": "Artifact（buzzG & 初音ミク）",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/6b/06/416b0669-3cd9-a3f0-1e31-9cbab82f6c6b/4511820-61221.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/artifact/1843024215?i=1843024216&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "ローリンガール",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music2/v4/ee/28/9d/ee289dc3-1707-6765-e2e2-7ecfc0d8be8f/mzaf_5377359253941105013.plus.aac.p.m4a",
+   "album": "アンハッピーリフレイン（wowaka）",
+   "year": "2011",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/68/44/f2/mzi.ypxrpnnx.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%BC%E3%83%AB/456036941?i=456036951&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "Radiant Revival",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/d8/85/8cd885b6-2dc6-cba9-f557-551f9aba2456/mzaf_10479765516963347082.plus.aac.p.m4a",
+   "album": "Radiant Revival（Jamie Paige & 初音ミク）",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/63/df/9963df55-d954-25aa-0e30-45907e7dd83e/4511820-60959.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/radiant-revival/1818484704?i=1818484705&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "トリプルバカ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/a6/6a/40a66a7f-2e82-81a0-b220-b3ac5945f625/mzaf_11557852516859083377.plus.aac.p.m4a",
+   "album": "EXIT TUNES PRESENTS THE COMPLETE BEST OF ラマーズP feat.初音ミク（ラマーズP feat.初音ミク）",
+   "year": "2009",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/32/80/db/3280db1a-cd7b-b2c6-08b7-ec5ec6785b93/QWCE_10022_itunes.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%A8%E3%82%8A%E3%81%B7%E3%82%8B%E3%81%B0%E3%81%8B-feat-hatsune-miku/1018748002?i=1018748008&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "愛の詩",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/de/08/b0de082c-96ee-ad64-cbdc-575bd300de64/mzaf_14595958387237407548.plus.aac.p.m4a",
+   "album": "I say love（LamazeP）",
+   "year": "2014",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/db/6a/d8db6a99-0da8-383f-7874-805688a62651/4511820-93167.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E8%A9%A9-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/918065182?i=918065600&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "PPPP",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/22/ad/9522adc0-4a29-a924-176d-16d3de3f454c/mzaf_1647017895757422119.plus.aac.p.m4a",
+   "album": "PPPP (feat. 初音ミク & 重音テト)（TAK）",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/dc/6d/72dc6d7f-e723-2f61-9229-6906822d7b53/199538670301.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/pppp-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1837128825?i=1837128829&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "M@GICAL☆CURE! LOVE SHOT!",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/e7/6d/dee76dbb-390b-1d67-f11a-f909c7adf745/mzaf_15204700555895704233.plus.aac.p.m4a",
+   "album": "M@GICAL CURE! LOVE SHOT!（SAWTOWNE & 初音ミク）",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/31/bd/63/31bd6345-fa86-d38e-a977-951010d0a9bc/4511820-60130.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/m-gical-cure-love-shot/1734570580?i=1734570582&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "エイリアンエイリアン",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/35/7f/73357f7c-dd63-ca02-3e32-bd36ee7f735c/mzaf_3857586247786144042.plus.aac.p.m4a",
+   "album": "ナユタン星からの物体Y（ナユタン星人）",
+   "year": "2016",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/df/90/0a/df900a21-8c01-c600-3898-78572b3a7bd3/4562251593879_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%83%B3%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%83%B3/1195068743?i=1195068900&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "太陽系デスコ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/52/81/655281e8-dd73-71dc-81c1-43d038879470/mzaf_3561560876758157427.plus.aac.p.m4a",
+   "album": "ナユタン星からの物体Y（ナユタン星人）",
+   "year": "2016",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/df/90/0a/df900a21-8c01-c600-3898-78572b3a7bd3/4562251593879_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD%E7%B3%BB%E3%83%87%E3%82%B9%E3%82%B3/1195068743?i=1195069039&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "ワールズエンド・ダンスホール",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/dc/78/e1/dc78e148-612d-a47d-2b64-c971620e1104/mzaf_8386408698017154460.plus.aac.p.m4a",
+   "album": "アンハッピーリフレイン（wowaka）",
+   "year": "2011",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music/68/44/f2/mzi.ypxrpnnx.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%AF%E3%83%BC%E3%83%AB%E3%82%BA%E3%82%A8%E3%83%B3%E3%83%89-%E3%83%80%E3%83%B3%E3%82%B9%E3%83%9B%E3%83%BC%E3%83%AB/456036941?i=456037044&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "ゴーストルール",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/49/9a/3b499a80-f3a8-760e-2040-75b125215996/mzaf_5664174503272919592.plus.aac.p.m4a",
+   "album": "GHOST（DECO*27）",
+   "year": "2016",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/41/89/394189a4-f84a-0384-ac8b-35020bc218da/GHOST_shokai_Jacket3000.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AB%E3%83%BC%E3%83%AB/1147144714?i=1147145175&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "夜明けと蛍",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/76/dd/d976dda9-e6f9-5cb4-7ab7-857d0ab94968/mzaf_16591181069565838384.plus.aac.p.m4a",
+   "album": "花と水飴、最終電車（n-buna）",
+   "year": "2015",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0f/2b/2b/0f2b2bc4-963d-5372-db8d-45810130b9be/PA00074663_0_90344_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91%E3%81%A8%E8%9B%8D/1648868883?i=1648869428&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "妄想感傷代償連盟",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/62/93/6f62930e-3c36-d692-afea-4fb40d207f79/mzaf_4772667705735950029.plus.aac.p.m4a",
+   "album": "GHOST（DECO*27）",
+   "year": "2016",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/41/89/394189a4-f84a-0384-ac8b-35020bc218da/GHOST_shokai_Jacket3000.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A6%84%E6%83%B3%E6%84%9F%E5%82%B7%E4%BB%A3%E5%84%9F%E9%80%A3%E7%9B%9F/1147144714?i=1147145184&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "アンドロイドガール",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/53/be/ce53beb4-7a8c-587c-410c-95769538850f/mzaf_12209038183921260805.plus.aac.p.m4a",
+   "album": "アンドロイドガール（DECO*27）",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/ce/7a/edce7af7-1bf6-5ac2-9ea6-2ac853af7053/5021732654168.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E3%82%AC%E3%83%BC%E3%83%AB/1801477585?i=1801477592&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "はぐ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/26/18/e226188c-cbfc-596c-b25c-0a13e924cc50/mzaf_12785186438828467523.plus.aac.p.m4a",
+   "album": "はぐ (feat. 初音ミク & 可不)（MIMI）",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8b/6e/10/8b6e1086-9291-43b8-4781-3b87d830c5a7/3617222097977_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%90-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E5%8F%AF%E4%B8%8D/1715612955?i=1715613378&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "桜日和とタイムマシン",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/26/9c/4e269c87-f49b-c33b-101c-b8ab817a838d/mzaf_1651535963157436895.plus.aac.p.m4a",
+   "album": "桜日和とタイムマシン/初夏（Ado & 初音ミク）",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/1d/a2/0c1da2a4-1e6f-271b-5761-15a7c3373eec/24UM1IM03248.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%A1%9C%E6%97%A5%E5%92%8C%E3%81%A8%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%9E%E3%82%B7%E3%83%B3/1771966813?i=1771967021&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "からくりピエロ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/d3/9b/29d39b41-dc06-13b3-2a18-537df1ab5d68/mzaf_17360053725946207568.plus.aac.p.m4a",
+   "album": "小さな自分と大きな世界（40mP）",
+   "year": "2011",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/54/1b/9b541b7e-731f-ff21-3fe4-c83c25355286/KRHS-37246_40mP.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%8B%E3%82%89%E3%81%8F%E3%82%8A%E3%83%94%E3%82%A8%E3%83%AD-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/555001770?i=555001985&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "白い雪のプリンセスは",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/6a/e7/446ae70c-739f-84dc-8714-6008ca06a533/mzaf_10760315449794956342.plus.aac.p.m4a",
+   "album": "白い雪のプリンセスは-Re:incarnation-（のぼる↑ & 初音ミク）",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/51/b6/d351b6c2-aee6-745c-45c0-0f130bed79d7/4511820-60256.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%99%BD%E3%81%84%E9%9B%AA%E3%81%AE%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BB%E3%82%B9%E3%81%AF-re-incarnation/1748044175?i=1748044176&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "ツギハギスタッカート",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/a6/c7/f5a6c774-bf79-e6b5-c1d1-309171aef4a6/mzaf_14621646717554880682.plus.aac.p.m4a",
+   "album": "ツギハギスタッカート（とあ）",
+   "year": "2014",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/63/67/396367dd-52fb-f767-467b-cb1d46dee9b1/4511820-93113.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%84%E3%82%AE%E3%83%8F%E3%82%AE%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AB%E3%83%BC%E3%83%88-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/910087637?i=910087652&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "Confessions of a Rotten Girl",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/04/34/9a043410-770f-5755-fe22-82a6588288b9/mzaf_14702057984818033300.plus.aac.p.m4a",
+   "album": "Confessions of a Rotten Girl（SAWTOWNE）",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/b7/d7/afb7d7e9-6fb8-1c80-c2e0-ea2a26a84172/artwork.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/confessions-of-a-rotten-girl/1791709028?i=1791709029&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "迷走",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/74/be/6674be66-7f45-2610-2f6e-83c33d153c26/mzaf_6600619389226947012.plus.aac.p.m4a",
+   "album": "迷走 (feat. Hatsune Miku)（BaKoBaKE）",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/7c/f2/237cf20b-4ca9-8709-4ea0-e14ee90f74b4/bigup14593259.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%BF%B7%E8%B5%B0-feat-hatsune-miku/6816834929?i=6816834930&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "ボルテッカー",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/70/58/e9705807-3bb4-cf8c-adc1-ccf5e13b8706/mzaf_5655306435712946252.plus.aac.p.m4a",
+   "album": "ボルテッカー（DECO*27 & 初音ミク）",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2d/b7/b7/2db7b788-21d4-3512-d086-2c9802285fc5/4511820-96167.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%9C%E3%83%AB%E3%83%86%E3%83%83%E3%82%AB%E3%83%BC/1708374261?i=1708374262&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "愛言葉III",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/79/05/e7790506-bf74-7b7f-d5f4-3b7f4c291784/mzaf_284592714724706840.plus.aac.p.m4a",
+   "album": "アンドロイドガール（DECO*27）",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/ce/7a/edce7af7-1bf6-5ac2-9ea6-2ac853af7053/5021732654168.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%84%9B%E8%A8%80%E8%91%89iii/1801477585?i=1801477853&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "千本桜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music3/v4/cf/b8/2e/cfb82e79-c531-0527-caf5-a7e80c10ab77/mzaf_4396288763049616143.plus.aac.p.m4a",
+   "album": "EXIT TUNES PRESENTS Vocalodream(ボカロドリーム)feat.初音ミク（黒うさP）",
+   "year": "2012",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/6d/25/87/6d258747-2142-2ebf-79d1-cf83d25b1324/QWCE_00215_itunes.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%8D%83%E6%9C%AC%E6%A1%9C-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/980466033?i=980466034&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "惑星ループ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/b2/b4/a9b2b4b1-a3b8-cb03-768c-f1d8944c86e5/mzaf_1074070591554794449.plus.aac.p.m4a",
+   "album": "ナユタン星からの物体Y（ナユタン星人）",
+   "year": "2016",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/df/90/0a/df900a21-8c01-c600-3898-78572b3a7bd3/4562251593879_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%83%91%E6%98%9F%E3%83%AB%E3%83%BC%E3%83%97/1195068743?i=1195069054&uo=4"
+  },
+  {
+   "artist": "miku",
+   "title": "気まぐれメルシィ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/e2/3e/90e23ef5-29e5-7e8b-ba0c-eb34298d9c5c/mzaf_15799628715126700150.plus.aac.p.m4a",
+   "album": "Eight -THE BEST OF 八王子P-（八王子P）",
+   "year": "2016",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cc/c3/88/ccc388c5-2a99-4b01-26e8-cc5f1acc5236/TFCC-86560WW.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B0%97%E3%81%BE%E3%81%90%E3%82%8C%E3%83%A1%E3%83%AB%E3%82%B7%E3%82%A3-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1116067129?i=1116067341&uo=4"
   }
  ],
  "noPreview": {
   "yorushika": [],
-  "reona": []
+  "reona": [],
+  "miku": [
+   "メルト",
+   "ブラック★ロックシューター",
+   "アンノウン・マザーグース"
+  ]
  }
 }

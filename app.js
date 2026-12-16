@@ -44,10 +44,7 @@ fetch("songs.json", { cache: "no-cache" })
   .then((data) => {
     data.artists.forEach((a) => (ARTIST_NAME[a.id] = a.name));
     SONGS = data.songs.map((s) => ({ ...s, key: norm(s.title), id: s.artist + ":" + norm(s.title) }));
-    for (const sm of document.querySelectorAll("[data-count]")) {
-      const id = sm.dataset.count;
-      sm.textContent = id === "all" ? SONGS.length : SONGS.filter((x) => x.artist === id).length;
-    }
+    buildMenu(data.artists);
     setArtist(artist);
     el.startBtn.disabled = false;
     el.startBtn.textContent = "開始";
@@ -57,10 +54,18 @@ fetch("songs.json", { cache: "no-cache" })
   });
 
 /* ---------- 設定畫面 ---------- */
+const DOT = { yorushika: "#8ec5e6", reona: "#e6a3b8", miku: "#7fd6c8", all: "#f1dea0" };
+function buildMenu(artists) {
+  const items = artists.map((a) => ({ id: a.id, name: a.name, n: SONGS.filter((x) => x.artist === a.id).length }));
+  items.push({ id: "all", name: "全部混合", n: SONGS.length });
+  el.artistMenu.innerHTML = items.map((a) =>
+    `<li><button type="button" data-a="${a.id}"><span class="dot" style="--c:${DOT[a.id] || "#cfd8e6"}"></span>${esc(a.name)}<small>${a.n}</small></button></li>`
+  ).join("");
+}
 function setArtist(a) {
   artist = a;
   el.artistMenu.querySelectorAll("button").forEach((c) => c.classList.toggle("on", c.dataset.a === a));
-  el.artistNow.textContent = a === "all" ? "ヨルシカ＋ReoNa" : ARTIST_NAME[a];
+  el.artistNow.textContent = a === "all" ? "全部混合" : ARTIST_NAME[a];
   POOL = a === "all" ? SONGS : SONGS.filter((s) => s.artist === a);
   el.countInput.max = POOL.length;
   el.poolInfo.textContent = `（共 ${POOL.length} 首可選）`;

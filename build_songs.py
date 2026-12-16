@@ -29,6 +29,8 @@ ARTISTS = [
         "itunes": {1401871894: "", 1401871891: "神崎エルザ starring ReoNa"},
         "exclude": set(),
     },
+    # 自訂歌單：從 YouTube 歌單挑出的初音ミク歌曲，逐首指定要用的原版（見 miku_list.json）
+    {"id": "miku", "name": "初音ミク", "list": "miku_list.json"},
 ]
 
 # 版本標記：會被拿掉，同一首歌的各種版本合併成一首
@@ -99,11 +101,49 @@ def build_artist(a):
     return songs, no_preview, excluded
 
 
+def build_list(a):
+    import time
+    cfg = json.load(open(a["list"], encoding="utf-8"))
+    songs, no_preview = [], []
+    for e in cfg["songs"]:
+        rs = fetch("https://itunes.apple.com/search?" + urllib.parse.urlencode(
+            {"term": e["term"], "country": COUNTRY, "media": "music", "entity": "song", "limit": 50}))["results"]
+        def ok(t):
+            name = t.get("trackName", "")
+            if e.get("exact") and name != e["track"]:
+                return False
+            if not name.startswith(e["track"]) or re.search(r"instrumental|off vocal|カラオケ|remix|live", name, re.I):
+                return False
+            if e.get("artist") and e["artist"] not in t.get("artistName", ""):
+                return False
+            if e.get("album") and e["album"] not in t.get("collectionName", ""):
+                return False
+            return bool(t.get("previewUrl"))
+        hits = sorted([t for t in rs if ok(t)], key=lambda t: t.get("releaseDate", ""))
+        time.sleep(0.3)
+        if not hits:
+            no_preview.append(e["title"])
+            continue
+        t = hits[0]
+        album = re.sub(r"(\s+ジャケットイラスト.*| - (Single|EP))$", "", t.get("collectionName", "")).strip()
+        songs.append({
+            "artist": a["id"],
+            "title": e["title"],
+            "preview": t["previewUrl"],
+            "album": f'{album}（{t.get("artistName", "")}）',
+            "year": t.get("releaseDate", "")[:4],
+            "art": t.get("artworkUrl100", "").replace("100x100bb", "300x300bb"),
+            "link": t.get("trackViewUrl", ""),
+        })
+    no_preview += list(cfg.get("noOriginal", {}))
+    return songs, no_preview, []
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     out = {"artists": [], "songs": [], "noPreview": {}}
     for a in ARTISTS:
-        songs, no_preview, excluded = build_artist(a)
+        songs, no_preview, excluded = build_list(a) if "list" in a else build_artist(a)
         out["artists"].append({"id": a["id"], "name": a["name"]})
         out["songs"] += songs
         out["noPreview"][a["id"]] = no_preview

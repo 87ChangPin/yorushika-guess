@@ -1,0 +1,41 @@
+{
+ "_說明": "從「啊我就不想聽中文歌咩」YouTube 歌單挑出的初音ミク歌曲。term=iTunes 搜尋字、track=曲名開頭、artist/album=歌手或專輯要包含的字（用來挑原版）。",
+ "songs": [
+  {"title": "テレパシ", "term": "テレパシ DECO*27", "track": "テレパシ", "artist": "初音ミク"},
+  {"title": "ヴァンパイア", "term": "ヴァンパイア DECO*27", "track": "ヴァンパイア", "album": "ヴァンパイア - Single"},
+  {"title": "39", "term": "39 sasakure.UK", "track": "39 (feat. 初音ミク)"},
+  {"title": "君の体温", "term": "君の体温 クワガタP", "track": "君の体温", "artist": "初音ミク"},
+  {"title": "深海少女", "term": "深海少女 ゆうゆ", "track": "深海少女 -deep sea girl- (feat. 初音ミク)"},
+  {"title": "Artifact", "term": "Artifact buzzG", "track": "Artifact", "artist": "初音ミク"},
+  {"title": "ローリンガール", "term": "ローリンガール アンハッピーリフレイン", "track": "ローリンガール", "artist": "wowaka", "exact": true},
+  {"title": "Radiant Revival", "term": "Radiant Revival Jamie Paige", "track": "Radiant Revival", "artist": "初音ミク"},
+  {"title": "トリプルバカ", "term": "トリプルバカ", "track": "とりぷるばか (feat. Hatsune Miku)"},
+  {"title": "愛の詩", "term": "愛の詩 ラマーズP", "track": "愛の詩 (feat. 初音ミク)"},
+  {"title": "PPPP", "term": "PPPP TAK", "track": "PPPP (feat. 初音ミク & 重音テト)", "exact": true},
+  {"title": "M@GICAL☆CURE! LOVE SHOT!", "term": "MAGICAL CURE LOVE SHOT SAWTOWNE", "track": "M@GICAL CURE! LOVE SHOT!", "album": "Single"},
+  {"title": "エイリアンエイリアン", "term": "エイリアンエイリアン ナユタン星人", "track": "エイリアンエイリアン", "album": "ナユタン星からの物体Y", "exact": true},
+  {"title": "太陽系デスコ", "term": "太陽系デスコ ナユタン星人", "track": "太陽系デスコ", "album": "ナユタン星からの物体Y", "exact": true},
+  {"title": "ワールズエンド・ダンスホール", "term": "ワールズエンド・ダンスホール wowaka", "track": "ワールズエンド・ダンスホール", "album": "アンハッピーリフレイン", "exact": true},
+  {"title": "ゴーストルール", "term": "ゴーストルール DECO*27", "track": "ゴーストルール", "album": "GHOST", "exact": true},
+  {"title": "夜明けと蛍", "term": "夜明けと蛍 n-buna", "track": "夜明けと蛍", "album": "花と水飴、最終電車", "exact": true},
+  {"title": "妄想感傷代償連盟", "term": "妄想感傷代償連盟 DECO*27", "track": "妄想感傷代償連盟", "album": "GHOST", "exact": true},
+  {"title": "アンドロイドガール", "term": "アンドロイドガール DECO*27", "track": "アンドロイドガール", "album": "アンドロイドガール", "exact": true},
+  {"title": "はぐ", "term": "はぐ MIMI", "track": "はぐ (feat. 初音ミク & 可不)"},
+  {"title": "桜日和とタイムマシン", "term": "桜日和とタイムマシン Ado", "track": "桜日和とタイムマシン", "album": "Single", "exact": true},
+  {"title": "からくりピエロ", "term": "からくりピエロ 40mP", "track": "からくりピエロ (feat. 初音ミク)", "album": "小さな自分と大きな世界"},
+  {"title": "白い雪のプリンセスは", "term": "白い雪のプリンセスは のぼる↑", "track": "白い雪のプリンセスは-Re:incarnation-", "artist": "初音ミク"},
+  {"title": "ツギハギスタッカート", "term": "ツギハギスタッカート とあ", "track": "ツギハギスタッカート (feat. 初音ミク)", "album": "Single"},
+  {"title": "Confessions of a Rotten Girl", "term": "Confessions of a Rotten Girl SAWTOWNE", "track": "Confessions of a Rotten Girl", "exact": true},
+  {"title": "迷走", "term": "迷走 BaKoBaKE", "track": "迷走 (feat. Hatsune Miku)"},
+  {"title": "ボルテッカー", "term": "ボルテッカー DECO*27", "track": "ボルテッカー", "album": "ボルテッカー - Single", "exact": true},
+  {"title": "愛言葉III", "term": "愛言葉III DECO*27", "track": "愛言葉III", "album": "アンドロイドガール", "exact": true},
+  {"title": "千本桜", "term": "千本桜 feat. 初音ミク", "track": "千本桜 feat.初音ミク", "artist": "黒うさP"},
+  {"title": "惑星ループ", "term": "惑星ループ ナユタン星人", "track": "惑星ループ", "album": "ナユタン星からの物体Y", "exact": true},
+  {"title": "気まぐれメルシィ", "term": "気まぐれメルシィ 八王子P", "track": "気まぐれメルシィ (feat. 初音ミク)"}
+ ],
+ "noOriginal": {
+  "メルト": "iTunes 只有 remix、現場版和翻唱，沒有 ミク 原版",
+  "ブラック★ロックシューター": "iTunes 只有現場版和翻唱，沒有 ミク 原版",
+  "アンノウン・マザーグース": "iTunes 只有 ヒトリエ 樂團版，沒有 ミク 原版"
+ }
+}

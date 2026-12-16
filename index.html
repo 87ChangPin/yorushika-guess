@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>夜音 Yorune｜ヨルシカ・ReoNa 猜歌</title>
-<meta name="description" content="聽 0.1 秒的片段，猜出是哪首 ヨルシカ 或 ReoNa。">
+<title>夜音 Yorune｜ヨルシカ・ReoNa・初音ミク 猜歌</title>
+<meta name="description" content="聽 0.1 秒的片段，猜出是哪首歌：ヨルシカ、ReoNa、初音ミク。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314203a'/%3E%3Cpath d='M40 14a17 17 0 1 0 10 30 14 14 0 1 1-10-30z' fill='%23f1dea0'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -21,7 +21,7 @@
       <path d="M6 52c6-5 10-5 16 0s10 5 16 0 10-5 16 0" fill="none" stroke="var(--sky)" stroke-width="3" stroke-linecap="round"/>
       <path d="M14 59c5-4 8-4 13 0s8 4 13 0 8-4 13 0" fill="none" stroke="var(--sky)" stroke-width="2" stroke-linecap="round" opacity=".55"/>
     </svg>
-    <span class="brand-text"><b>夜音</b><small>Yorune · ヨルシカ・ReoNa 猜歌</small></span>
+    <span class="brand-text"><b>夜音</b><small>Yorune · 聽片段猜歌</small></span>
   </a>
   <span id="counter" class="counter" hidden></span>
 </header>
@@ -29,11 +29,7 @@
 <div class="layout">
 <nav id="side" class="side" aria-label="選擇歌手">
   <p class="side-title">選擇歌手</p>
-  <ul id="artistMenu" class="artist-menu">
-    <li><button type="button" data-a="yorushika" class="on"><span class="dot" style="--c:#8ec5e6"></span>ヨルシカ<small data-count="yorushika"></small></button></li>
-    <li><button type="button" data-a="reona"><span class="dot" style="--c:#e6a3b8"></span>ReoNa<small data-count="reona"></small></button></li>
-    <li><button type="button" data-a="all"><span class="dot" style="--c:#f1dea0"></span>兩者混合<small data-count="all"></small></button></li>
-  </ul>
+  <ul id="artistMenu" class="artist-menu"></ul>
   <p class="side-note">在這裡切換這一輪要猜誰的歌。</p>
 </nav>
 <div id="scrim" class="scrim" hidden></div>
