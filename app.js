@@ -6,7 +6,8 @@ const STEPS = [0.1, 0.5, 1, 2, 4, 8, 15, 30];
 const $ = (id) => document.getElementById(id);
 const el = {
   setup: $("setup"), game: $("game"), result: $("result"), counter: $("counter"),
-  artistChips: $("artistChips"), chips: $("countChips"), countInput: $("countInput"), poolInfo: $("poolInfo"), startBtn: $("startBtn"),
+  artistMenu: $("artistMenu"), side: $("side"), scrim: $("scrim"), menuBtn: $("menuBtn"),
+  artistNow: $("artistNow"), changeArtist: $("changeArtist"), chips: $("countChips"), countInput: $("countInput"), poolInfo: $("poolInfo"), startBtn: $("startBtn"),
   playBtn: $("playBtn"), clipLabel: $("clipLabel"), bar: $("bar"), extendBtn: $("extendBtn"),
   form: $("guessForm"), input: $("guessInput"), suggest: $("suggest"), msg: $("msg"),
   skipBtn: $("skipBtn"), submitBtn: $("submitBtn"),
@@ -43,6 +44,10 @@ fetch("songs.json", { cache: "no-cache" })
   .then((data) => {
     data.artists.forEach((a) => (ARTIST_NAME[a.id] = a.name));
     SONGS = data.songs.map((s) => ({ ...s, key: norm(s.title), id: s.artist + ":" + norm(s.title) }));
+    for (const sm of document.querySelectorAll("[data-count]")) {
+      const id = sm.dataset.count;
+      sm.textContent = id === "all" ? SONGS.length : SONGS.filter((x) => x.artist === id).length;
+    }
     setArtist(artist);
     el.startBtn.disabled = false;
     el.startBtn.textContent = "開始";
@@ -54,17 +59,31 @@ fetch("songs.json", { cache: "no-cache" })
 /* ---------- 設定畫面 ---------- */
 function setArtist(a) {
   artist = a;
-  [...el.artistChips.children].forEach((c) => c.classList.toggle("on", c.dataset.a === a));
+  el.artistMenu.querySelectorAll("button").forEach((c) => c.classList.toggle("on", c.dataset.a === a));
+  el.artistNow.textContent = a === "all" ? "ヨルシカ＋ReoNa" : ARTIST_NAME[a];
   POOL = a === "all" ? SONGS : SONGS.filter((s) => s.artist === a);
   el.countInput.max = POOL.length;
   el.poolInfo.textContent = `（共 ${POOL.length} 首可選）`;
   const allChip = el.chips.querySelector('[data-n="all"]');
   if (allChip.classList.contains("on") || +el.countInput.value > POOL.length) el.countInput.value = POOL.length;
 }
-el.artistChips.addEventListener("click", (e) => {
+el.artistMenu.addEventListener("click", (e) => {
   const b = e.target.closest("button");
-  if (b && SONGS.length) setArtist(b.dataset.a);
+  if (!b || !SONGS.length) return;
+  closeMenu();
+  if (b.dataset.a === artist && el.game.hidden) return;
+  const inRound = !el.game.hidden && results.length < round.length;
+  if (inRound && !confirm("要放棄這一輪，換成其他歌手嗎？")) return;
+  stop();
+  setArtist(b.dataset.a);
+  show("setup");
 });
+function openMenu() { el.side.classList.add("open"); el.scrim.hidden = false; el.menuBtn.setAttribute("aria-expanded", "true"); }
+function closeMenu() { el.side.classList.remove("open"); el.scrim.hidden = true; el.menuBtn.setAttribute("aria-expanded", "false"); }
+el.menuBtn.addEventListener("click", () => (el.side.classList.contains("open") ? closeMenu() : openMenu()));
+el.scrim.addEventListener("click", closeMenu);
+el.changeArtist.addEventListener("click", openMenu);
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeMenu(); });
 el.chips.addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b) return;

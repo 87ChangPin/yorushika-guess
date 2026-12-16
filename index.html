@@ -12,6 +12,9 @@
 <div class="sky" aria-hidden="true"></div>
 
 <header class="top">
+  <button id="menuBtn" class="menu-btn" type="button" aria-label="選擇歌手" aria-controls="side" aria-expanded="false">
+    <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
   <a class="brand" href="./" aria-label="夜音 Yorune">
     <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
       <path d="M38 8a20 20 0 1 0 14 34 16 16 0 1 1-14-34z" fill="var(--moon)"/>
@@ -23,6 +26,18 @@
   <span id="counter" class="counter" hidden></span>
 </header>
 
+<div class="layout">
+<nav id="side" class="side" aria-label="選擇歌手">
+  <p class="side-title">選擇歌手</p>
+  <ul id="artistMenu" class="artist-menu">
+    <li><button type="button" data-a="yorushika" class="on"><span class="dot" style="--c:#8ec5e6"></span>ヨルシカ<small data-count="yorushika"></small></button></li>
+    <li><button type="button" data-a="reona"><span class="dot" style="--c:#e6a3b8"></span>ReoNa<small data-count="reona"></small></button></li>
+    <li><button type="button" data-a="all"><span class="dot" style="--c:#f1dea0"></span>兩者混合<small data-count="all"></small></button></li>
+  </ul>
+  <p class="side-note">在這裡切換這一輪要猜誰的歌。</p>
+</nav>
+<div id="scrim" class="scrim" hidden></div>
+
 <main>
   <!-- 設定 -->
   <section id="setup" class="screen">
@@ -30,13 +45,8 @@
     <p class="lead">每首歌從 <b>0.1 秒</b> 開始播放，聽不出來可以慢慢加長，最長到 30 秒。每首只能猜一次，猜錯或跳過就換下一首。</p>
 
     <div class="card">
-      <label class="field-label">要猜誰的歌？</label>
-      <div class="chips chips3" id="artistChips">
-        <button type="button" data-a="yorushika" class="on">ヨルシカ</button>
-        <button type="button" data-a="reona">ReoNa</button>
-        <button type="button" data-a="all">兩者混合</button>
-      </div>
-      <label class="field-label gap">這一輪要幾首？</label>
+      <p class="now-artist">目前歌手：<b id="artistNow">ヨルシカ</b><button id="changeArtist" class="link-btn" type="button">更換</button></p>
+      <label class="field-label">這一輪要幾首？</label>
       <div class="chips" id="countChips">
         <button type="button" data-n="5">5</button>
         <button type="button" data-n="10" class="on">10</button>
@@ -107,6 +117,7 @@
     <button id="againBtn" class="primary big" type="button">再玩一輪</button>
   </section>
 </main>
+</div>
 
 <footer class="foot">非官方粉絲作品。試聽音源與封面來自 Apple Music／iTunes。</footer>
 
