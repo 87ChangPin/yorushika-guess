@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>夜音 Yorune｜ヨルシカ 猜歌</title>
+<meta name="description" content="聽 0.1 秒的片段，猜出是哪首 ヨルシカ。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314203a'/%3E%3Cpath d='M40 14a17 17 0 1 0 10 30 14 14 0 1 1-10-30z' fill='%23f1dea0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+
+<header class="top">
+  <a class="brand" href="./" aria-label="夜音 Yorune">
+    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+      <path d="M38 8a20 20 0 1 0 14 34 16 16 0 1 1-14-34z" fill="var(--moon)"/>
+      <path d="M6 52c6-5 10-5 16 0s10 5 16 0 10-5 16 0" fill="none" stroke="var(--sky)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M14 59c5-4 8-4 13 0s8 4 13 0 8-4 13 0" fill="none" stroke="var(--sky)" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+    </svg>
+    <span class="brand-text"><b>夜音</b><small>Yorune · ヨルシカ 猜歌</small></span>
+  </a>
+  <span id="counter" class="counter" hidden></span>
+</header>
+
+<main>
+  <!-- 設定 -->
+  <section id="setup" class="screen">
+    <h1>聽一小段，猜是哪首 ヨルシカ</h1>
+    <p class="lead">每首歌從 <b>0.1 秒</b> 開始播放，聽不出來可以慢慢加長，最長到 30 秒。每首只能猜一次，猜錯或跳過就換下一首。</p>
+
+    <div class="card">
+      <label class="field-label">這一輪要幾首？</label>
+      <div class="chips" id="countChips">
+        <button type="button" data-n="5">5</button>
+        <button type="button" data-n="10" class="on">10</button>
+        <button type="button" data-n="20">20</button>
+        <button type="button" data-n="all">全部</button>
+      </div>
+      <div class="custom">
+        <span>自訂</span>
+        <input id="countInput" type="number" min="1" value="10" inputmode="numeric">
+        <span>首 <small id="poolInfo"></small></span>
+      </div>
+      <button id="startBtn" class="primary big" type="button" disabled>載入中…</button>
+    </div>
+    <p class="note">音樂是 Apple 官方的 30 秒試聽，玩的時候需要網路，建議戴耳機。</p>
+  </section>
+
+  <!-- 遊戲 -->
+  <section id="game" class="screen" hidden>
+    <div class="stage">
+      <button id="playBtn" class="play" type="button" aria-label="播放片段">
+        <svg class="ic-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>
+        <svg class="ic-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/></svg>
+        <span class="spinner"></span>
+      </button>
+      <p id="clipLabel" class="clip-label">片段 0.1 秒</p>
+    </div>
+
+    <div class="bar" id="bar" aria-hidden="true"></div>
+    <div class="bar-actions">
+      <button id="extendBtn" class="ghost" type="button">＋ 加長片段</button>
+    </div>
+
+    <form id="guessForm" class="guess" autocomplete="off">
+      <div class="combo">
+        <input id="guessInput" type="text" placeholder="輸入歌名搜尋…" aria-label="歌名" spellcheck="false">
+        <ul id="suggest" class="suggest" role="listbox" hidden></ul>
+      </div>
+      <p id="msg" class="msg" role="status"></p>
+      <div class="guess-actions">
+        <button id="skipBtn" class="ghost" type="button">跳過</button>
+        <button id="submitBtn" class="primary" type="submit">送出</button>
+      </div>
+    </form>
+
+    <div id="reveal" class="reveal" hidden>
+      <div id="verdict" class="verdict"></div>
+      <div class="song">
+        <img id="revArt" alt="">
+        <div>
+          <p id="revTitle" class="song-title"></p>
+          <p id="revMeta" class="song-meta"></p>
+          <p id="revGuess" class="song-guess"></p>
+        </div>
+      </div>
+      <div class="reveal-actions">
+        <button id="fullBtn" class="ghost" type="button">▶ 播放完整試聽</button>
+        <button id="nextBtn" class="primary" type="button">下一首</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 結果 -->
+  <section id="result" class="screen" hidden>
+    <p class="result-cap">這一輪答對</p>
+    <p class="score"><span id="scoreNum">0</span><span class="slash">/</span><span id="scoreDen">0</span></p>
+    <p id="scoreLine" class="lead center"></p>
+    <ol id="history" class="history"></ol>
+    <button id="againBtn" class="primary big" type="button">再玩一輪</button>
+  </section>
+</main>
+
+<footer class="foot">非官方粉絲作品。試聽音源與封面來自 Apple Music／iTunes。</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

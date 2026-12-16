@@ -1,0 +1,320 @@
+"use strict";
+
+// 片段長度（秒）：從 0.1 秒一步步加長到 30 秒
+const STEPS = [0.1, 0.5, 1, 2, 4, 8, 15, 30];
+
+const $ = (id) => document.getElementById(id);
+const el = {
+  setup: $("setup"), game: $("game"), result: $("result"), counter: $("counter"),
+  chips: $("countChips"), countInput: $("countInput"), poolInfo: $("poolInfo"), startBtn: $("startBtn"),
+  playBtn: $("playBtn"), clipLabel: $("clipLabel"), bar: $("bar"), extendBtn: $("extendBtn"),
+  form: $("guessForm"), input: $("guessInput"), suggest: $("suggest"), msg: $("msg"),
+  skipBtn: $("skipBtn"), submitBtn: $("submitBtn"),
+  reveal: $("reveal"), verdict: $("verdict"), revArt: $("revArt"), revTitle: $("revTitle"),
+  revMeta: $("revMeta"), revGuess: $("revGuess"), fullBtn: $("fullBtn"), nextBtn: $("nextBtn"),
+  scoreNum: $("scoreNum"), scoreDen: $("scoreDen"), scoreLine: $("scoreLine"),
+  history: $("history"), againBtn: $("againBtn"),
+};
+
+let SONGS = [];
+let round = [];      // 這一輪的歌
+let idx = 0;         // 目前第幾首
+let step = 0;        // 目前片段長度的索引
+let results = [];    // {song, status: ok|bad|skip|error, guess, step}
+let answered = false;
+let audio = null;
+let limit = 0;       // 這次播放要停在第幾秒
+let raf = 0;
+let segFills = [];
+
+/* ---------- 文字比對 ---------- */
+function norm(s) {
+  return s.normalize("NFKC").toLowerCase()
+    .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)) // カタカナ→ひらがな
+    .replace(/[\s、。，,.・!！?？「」『』()（）\-‐/／~〜…'"]/g, "");
+}
+
+/* ---------- 載入歌單 ---------- */
+fetch("songs.json", { cache: "no-cache" })
+  .then((r) => r.json())
+  .then((data) => {
+    SONGS = data.songs.map((s) => ({ ...s, key: norm(s.title) }));
+    el.countInput.max = SONGS.length;
+    el.poolInfo.textContent = `（共 ${SONGS.length} 首可選）`;
+    el.startBtn.disabled = false;
+    el.startBtn.textContent = "開始";
+  })
+  .catch(() => {
+    el.startBtn.textContent = "歌單載入失敗，請重新整理";
+  });
+
+/* ---------- 設定畫面 ---------- */
+el.chips.addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  [...el.chips.children].forEach((c) => c.classList.toggle("on", c === b));
+  el.countInput.value = b.dataset.n === "all" ? SONGS.length || 1 : b.dataset.n;
+});
+el.countInput.addEventListener("input", () => {
+  [...el.chips.children].forEach((c) => {
+    const n = c.dataset.n === "all" ? SONGS.length : +c.dataset.n;
+    c.classList.toggle("on", n === +el.countInput.value);
+  });
+});
+el.startBtn.addEventListener("click", startRound);
+el.againBtn.addEventListener("click", () => show("setup"));
+
+function show(name) {
+  for (const s of ["setup", "game", "result"]) el[s].hidden = s !== name;
+  el.counter.hidden = name !== "game";
+  window.scrollTo(0, 0);
+}
+
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function startRound() {
+  let n = Math.round(+el.countInput.value) || 10;
+  n = Math.max(1, Math.min(SONGS.length, n));
+  round = shuffle([...SONGS]).slice(0, n);
+  results = [];
+  idx = 0;
+  show("game");
+  loadSong();
+}
+
+/* ---------- 片段長度進度條 ---------- */
+function buildBar() {
+  el.bar.innerHTML = "";
+  segFills = STEPS.map((s) => {
+    const seg = document.createElement("div");
+    seg.className = "seg";
+    seg.innerHTML = `<div class="seg-track"><div class="seg-fill"></div></div><span class="seg-lab">${s < 1 ? s : s + ""}s</span>`;
+    el.bar.appendChild(seg);
+    return seg;
+  });
+}
+function paintBar(t = -1) {
+  segFills.forEach((seg, i) => {
+    seg.classList.toggle("open", i <= step);
+    seg.classList.toggle("cur", i === step);
+    const start = i === 0 ? 0 : STEPS[i - 1];
+    const end = STEPS[i];
+    let f = 0;
+    if (t >= 0) f = Math.max(0, Math.min(1, (t - start) / (end - start)));
+    seg.firstChild.firstChild.style.width = f * 100 + "%";
+  });
+}
+function fmt(s) { return s < 1 ? s.toFixed(1) : String(s); }
+function updateClipUI() {
+  el.clipLabel.innerHTML = `片段 <b>${fmt(STEPS[step])}</b> 秒`;
+  const last = step >= STEPS.length - 1;
+  el.extendBtn.disabled = last || answered;
+  el.extendBtn.textContent = last ? "已是最長 30 秒" : `＋ 加長到 ${fmt(STEPS[step + 1])} 秒`;
+  paintBar();
+}
+
+/* ---------- 每一首 ---------- */
+function loadSong() {
+  stop();
+  if (audio) { audio.removeAttribute("src"); audio.load(); }
+  const song = round[idx];
+  step = 0;
+  answered = false;
+  el.counter.textContent = `第 ${idx + 1} / ${round.length} 首`;
+  el.reveal.hidden = true;
+  el.form.hidden = false;
+  el.input.value = "";
+  el.msg.textContent = "";
+  el.extendBtn.hidden = false;
+  closeSuggest();
+  buildBar();
+  updateClipUI();
+
+  audio = new Audio();
+  audio.preload = "auto";
+  audio.src = song.preview;
+  audio.addEventListener("error", onAudioError);
+  audio.load();
+}
+
+function onAudioError() {
+  if (answered || !audio || !audio.getAttribute("src")) return;
+  setLoading(false);
+  el.msg.textContent = "這首的試聽載入失敗（網路問題或連結失效），這首不計分，可以按「跳過」。";
+  results[idx] = { song: round[idx], status: "error", guess: "", step };
+}
+
+function setLoading(on) { el.playBtn.classList.toggle("loading", on); }
+function setPlaying(on) {
+  el.playBtn.classList.toggle("playing", on);
+  el.playBtn.setAttribute("aria-label", on ? "停止" : "播放片段");
+}
+
+function play(seconds) {
+  if (!audio) return;
+  stop();
+  limit = seconds;
+  audio.currentTime = 0;
+  setLoading(audio.readyState < 3);
+  const p = audio.play();
+  if (p && p.catch) p.catch(() => { setLoading(false); setPlaying(false); });
+  setPlaying(true);
+  const tick = () => {
+    if (!audio || audio.paused && audio.readyState >= 3) { stop(); return; }
+    if (audio.currentTime > 0) setLoading(false);
+    if (audio.currentTime >= limit) { stop(); return; }
+    if (!answered) paintBar(audio.currentTime);
+    raf = requestAnimationFrame(tick);
+  };
+  raf = requestAnimationFrame(tick);
+}
+
+function stop() {
+  cancelAnimationFrame(raf);
+  if (audio && !audio.paused) audio.pause();
+  setPlaying(false);
+  setLoading(false);
+  if (!answered && segFills.length) paintBar();
+}
+
+el.playBtn.addEventListener("click", () => {
+  if (el.playBtn.classList.contains("playing")) { stop(); return; }
+  play(answered ? 30 : STEPS[step]);
+});
+
+el.extendBtn.addEventListener("click", () => {
+  if (step < STEPS.length - 1) {
+    step++;
+    updateClipUI();
+    play(STEPS[step]);
+  }
+});
+
+/* ---------- 歌名建議清單 ---------- */
+let sugItems = [];
+let sugAct = -1;
+function openSuggest() {
+  const q = norm(el.input.value);
+  if (!q) { closeSuggest(); return; }
+  const starts = [], has = [];
+  for (const s of SONGS) {
+    if (s.key.startsWith(q)) starts.push(s);
+    else if (s.key.includes(q)) has.push(s);
+  }
+  sugItems = starts.concat(has).slice(0, 12);
+  sugAct = sugItems.length ? 0 : -1;
+  el.suggest.innerHTML = sugItems.length
+    ? sugItems.map((s, i) => `<li role="option" data-i="${i}"${i === sugAct ? ' class="act"' : ""}>${esc(s.title)}</li>`).join("")
+    : `<li class="none" aria-disabled="true">找不到符合的歌名</li>`;
+  el.suggest.hidden = false;
+}
+function closeSuggest() { el.suggest.hidden = true; sugItems = []; sugAct = -1; }
+function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function pick(i) {
+  if (!sugItems[i]) return;
+  el.input.value = sugItems[i].title;
+  closeSuggest();
+  el.msg.textContent = "";
+}
+
+el.input.addEventListener("input", () => { el.msg.textContent = ""; openSuggest(); });
+el.input.addEventListener("focus", openSuggest);
+el.input.addEventListener("blur", () => setTimeout(closeSuggest, 150));
+el.input.addEventListener("keydown", (e) => {
+  if (el.suggest.hidden || !sugItems.length) return;
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault();
+    sugAct = (sugAct + (e.key === "ArrowDown" ? 1 : -1) + sugItems.length) % sugItems.length;
+    [...el.suggest.children].forEach((li, i) => li.classList.toggle("act", i === sugAct));
+    el.suggest.children[sugAct].scrollIntoView({ block: "nearest" });
+  } else if (e.key === "Enter" && sugAct >= 0 && norm(el.input.value) !== sugItems[sugAct].key) {
+    e.preventDefault();
+    pick(sugAct);
+  } else if (e.key === "Escape") {
+    closeSuggest();
+  }
+});
+el.suggest.addEventListener("mousedown", (e) => {
+  const li = e.target.closest("li[data-i]");
+  if (li) { e.preventDefault(); pick(+li.dataset.i); }
+});
+
+/* ---------- 送出 / 跳過 ---------- */
+el.form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  if (answered) return;
+  const q = norm(el.input.value);
+  if (!q) { el.msg.textContent = "請先輸入歌名，或按「跳過」。"; return; }
+  const match = SONGS.find((s) => s.key === q);
+  if (!match) { el.msg.textContent = "清單裡沒有這首，請從建議清單選一首。"; openSuggest(); return; }
+  finish(match.key === round[idx].key ? "ok" : "bad", match.title);
+});
+el.skipBtn.addEventListener("click", () => {
+  if (answered) return;
+  const failed = results[idx] && results[idx].status === "error";
+  finish(failed ? "error" : "skip", "");
+});
+
+function finish(status, guess) {
+  answered = true;
+  stop();
+  const song = round[idx];
+  results[idx] = { song, status, guess, step };
+  closeSuggest();
+  el.input.blur();
+  el.form.hidden = true;
+  el.extendBtn.hidden = true;
+  paintBar();
+
+  const v = {
+    ok: ["答對了！", "ok"],
+    bad: ["猜錯了", "bad"],
+    skip: ["跳過", "skip"],
+    error: ["試聽載入失敗，這首不計分", "skip"],
+  }[status];
+  el.verdict.textContent = v[0];
+  el.verdict.className = "verdict " + v[1];
+  el.revArt.src = song.art;
+  el.revTitle.textContent = song.title;
+  el.revMeta.innerHTML = `${esc(song.album)}${song.year ? "・" + song.year : ""}${song.link ? `・<a href="${esc(song.link)}" target="_blank" rel="noopener">Apple Music</a>` : ""}`;
+  el.revGuess.textContent = status === "bad" ? `你猜：${guess}` : status === "ok" ? `聽了 ${fmt(STEPS[step])} 秒就猜到` : "";
+  el.fullBtn.hidden = status === "error";
+  el.nextBtn.textContent = idx === round.length - 1 ? "看結果" : "下一首";
+  el.reveal.hidden = false;
+  el.nextBtn.focus();
+}
+
+el.fullBtn.addEventListener("click", () => {
+  if (el.playBtn.classList.contains("playing")) stop(); else play(30);
+});
+el.nextBtn.addEventListener("click", () => {
+  idx++;
+  if (idx < round.length) loadSong(); else showResult();
+});
+
+/* ---------- 結果 ---------- */
+function showResult() {
+  stop();
+  if (audio) { audio.removeAttribute("src"); audio.load(); audio = null; }
+  const counted = results.filter((r) => r.status !== "error");
+  const ok = counted.filter((r) => r.status === "ok").length;
+  el.scoreNum.textContent = ok;
+  el.scoreDen.textContent = counted.length;
+  const failed = results.length - counted.length;
+  el.scoreLine.textContent = failed ? `（另有 ${failed} 首試聽載入失敗，不算在內）` : "";
+  el.history.innerHTML = results.map((r) => {
+    const mark = r.status === "ok" ? '<span class="mark ok">○</span>'
+      : r.status === "bad" ? '<span class="mark bad">×</span>'
+      : '<span class="mark">－</span>';
+    const sub = r.status === "bad" ? `猜：${esc(r.guess)}` : r.status === "skip" ? "跳過" : r.status === "error" ? "載入失敗" : esc(r.song.album);
+    const len = r.status === "ok" ? `${fmt(STEPS[r.step])}s` : "";
+    return `<li>${mark}<img src="${esc(r.song.art)}" alt="" loading="lazy"><span class="t">${esc(r.song.title)}<small>${sub}</small></span><span class="len">${len}</span></li>`;
+  }).join("");
+  show("result");
+}

@@ -1,0 +1,821 @@
+{
+ "songs": [
+  {
+   "title": "451",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/92/f4/cc92f4c7-e905-b48d-2f9a-63a5ec99bbfd/mzaf_7538499066511587089.plus.aac.p.m4a",
+   "album": "451",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c5/2e/96/c52e966c-f592-f93b-20d0-292a297c4620/23UMGIM17489.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/451/1674121396?i=1674121465&uo=4"
+  },
+  {
+   "title": "あの夏に咲け",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/35/b2/0435b233-37dc-0c0e-34dc-b6425d78b118/mzaf_9494369467984655938.plus.aac.p.m4a",
+   "album": "夏草が邪魔をする",
+   "year": "2017",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/48/09/df4809c7-6386-d30f-b656-7cfcde722f28/PA00074565_0_155989_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E5%A4%8F%E3%81%AB%E5%92%B2%E3%81%91/1648881903?i=1648882056&uo=4"
+  },
+  {
+   "title": "あぶく",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/87/c8/cf87c8e6-c284-384b-5d20-cff5281e808e/mzaf_15186015849231403211.plus.aac.p.m4a",
+   "album": "あぶく",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/89/90/6689908a-4489-a37b-13cc-cc578edd2329/26UMGIM33736.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%82%E3%81%B6%E3%81%8F/1889425900?i=1889425904&uo=4"
+  },
+  {
+   "title": "いさな",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/a5/3a/73a53a6e-6ac5-8385-5127-efdcbf31f99b/mzaf_4628561337520908646.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%84%E3%81%95%E3%81%AA/6781645642?i=6781645787&uo=4"
+  },
+  {
+   "title": "うめき",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/f5/bd/e3f5bd1f-ee12-bccd-3403-19d54ef805e6/mzaf_6935234387085786607.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%86%E3%82%81%E3%81%8D/1876728371?i=1876728679&uo=4"
+  },
+  {
+   "title": "さよならモルテン",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/63/97/8b639730-a662-fa72-a92c-8c7c9810a272/mzaf_3080781545733592269.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%83%A2%E3%83%AB%E3%83%86%E3%83%B3/6781645642?i=6781645783&uo=4"
+  },
+  {
+   "title": "ただ君に晴れ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/b4/94/49b49497-3ae8-51f1-52d3-1868b1817f6f/mzaf_9099826496007249015.plus.aac.p.m4a",
+   "album": "負け犬にアンコールはいらない",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E5%90%9B%E3%81%AB%E6%99%B4%E3%82%8C/1648875799?i=1648876333&uo=4"
+  },
+  {
+   "title": "だから僕は音楽を辞めた",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/af/c7/9dafc7cc-f128-3eeb-ecf1-856c8a1710ef/mzaf_5355670438520538794.plus.aac.p.m4a",
+   "album": "だから僕は音楽を辞めた",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%A0%E3%81%8B%E3%82%89%E5%83%95%E3%81%AF%E9%9F%B3%E6%A5%BD%E3%82%92%E8%BE%9E%E3%82%81%E3%81%9F/1648876058?i=1648877323&uo=4"
+  },
+  {
+   "title": "へび",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/fd/1b/0dfd1b65-b588-d828-6bde-994915ce1ee5/mzaf_12556962805656230774.plus.aac.p.m4a",
+   "album": "へび",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/c2/77/43c277bd-ebae-1191-c7af-0e56d9d3d3f0/24UM1IM30776.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%B8%E3%81%B3/1787471125?i=1787471129&uo=4"
+  },
+  {
+   "title": "アポリア",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/87/88/09878851-f663-6dda-80f2-a9451895684d/mzaf_1125321615361191982.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%9D%E3%83%AA%E3%82%A2/1876728371?i=1876728676&uo=4"
+  },
+  {
+   "title": "アルジャーノン",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/ea/24/d4ea24d2-6625-fee8-c858-0641611a82ca/mzaf_15107998680566141022.plus.aac.p.m4a",
+   "album": "アルジャーノン",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/eb/cc/baebccb5-e70c-4873-38d3-8c4544bc3f1d/22UM1IM42108.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8E%E3%83%B3/1674467565?i=1674467776&uo=4"
+  },
+  {
+   "title": "エイミー",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/69/a6/1969a68e-0c0b-86ca-d67c-f3843a43a13c/mzaf_16615250745097415157.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A8%E3%82%A4%E3%83%9F%E3%83%BC/1474061924?i=1474062398&uo=4"
+  },
+  {
+   "title": "エルマ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/2d/72/e82d7252-5b91-b89b-4660-6863fab11339/mzaf_4028463421389609710.plus.aac.p.m4a",
+   "album": "だから僕は音楽を辞めた",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%AB%E3%83%9E/1648876058?i=1648877308&uo=4"
+  },
+  {
+   "title": "カトレア",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/5b/6e/1e5b6e0c-2d0c-b6f7-e719-1301787ba313/mzaf_5827553432330820482.plus.aac.p.m4a",
+   "album": "夏草が邪魔をする",
+   "year": "2017",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/48/09/df4809c7-6386-d30f-b656-7cfcde722f28/PA00074565_0_155989_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%88%E3%83%AC%E3%82%A2/1648881903?i=1648882052&uo=4"
+  },
+  {
+   "title": "チノカテ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/41/ad/2141ad33-f962-8a38-b0c7-f2cd8f24446b/mzaf_3516160766053326928.plus.aac.p.m4a",
+   "album": "チノカテ",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/34/b6/c934b6df-dd4d-94b5-cb0a-0e9b8295af30/22UMGIM71638.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%81%E3%83%8E%E3%82%AB%E3%83%86/1674468457?i=1674468458&uo=4"
+  },
+  {
+   "title": "テレパス",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/b1/ac/e5b1ac2d-23ed-cd02-88a7-393df36c2fd7/mzaf_5588159207644365820.plus.aac.p.m4a",
+   "album": "テレパス",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d7/11/fc/d711fca4-d007-8665-f679-0ec9ad4999ae/22UM1IM39911.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%86%E3%83%AC%E3%83%91%E3%82%B9/1660547751?i=1660547756&uo=4"
+  },
+  {
+   "title": "ノーチラス",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/b4/85/3cb485be-0595-16d7-9d61-00d50d429253/mzaf_1631436041911779777.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%8E%E3%83%BC%E3%83%81%E3%83%A9%E3%82%B9/1474061924?i=1474062410&uo=4"
+  },
+  {
+   "title": "パドドゥ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/96/fc/7396fc2e-ca1b-57f4-8cd0-a883e3837f6c/mzaf_12285892676557505472.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%91%E3%83%89%E3%83%89%E3%82%A5/6781645642?i=6781645777&uo=4"
+  },
+  {
+   "title": "パレード",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/3f/d2/d73fd266-53e3-0c17-0675-27783577d518/mzaf_13681067469223713786.plus.aac.p.m4a",
+   "album": "だから僕は音楽を辞めた",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89/1648876058?i=1648877301&uo=4"
+  },
+  {
+   "title": "ヒッチコック",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/f4/33/cff433fa-3554-1591-94cf-ae1851c414e7/mzaf_2032804188601176898.plus.aac.p.m4a",
+   "album": "負け犬にアンコールはいらない",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%92%E3%83%83%E3%83%81%E3%82%B3%E3%83%83%E3%82%AF/1648875799?i=1648876084&uo=4"
+  },
+  {
+   "title": "ブレーメン",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/56/48/665648d3-3093-a540-7d27-1e0b073b243e/mzaf_10788175564623963261.plus.aac.p.m4a",
+   "album": "ブレーメン",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1d/f1/56/1df15688-8655-2b1b-47cb-28f5f62c7816/22UMGIM51098.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AC%E3%83%BC%E3%83%A1%E3%83%B3/1674468252?i=1674468254&uo=4"
+  },
+  {
+   "title": "プレイシック",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/8e/60/948e6024-6be7-7692-6c35-6e1e19ec5ad5/mzaf_5061719465439732525.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B7%E3%83%83%E3%82%AF/1876728371?i=1876728648&uo=4"
+  },
+  {
+   "title": "ポスト春",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/11/e0/8811e05d-ea18-285c-fae0-d443f383e01e/mzaf_17056868936981967344.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%9D%E3%82%B9%E3%83%88%E6%98%A5/1876728371?i=1876728649&uo=4"
+  },
+  {
+   "title": "ルバート",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/48/c7/5a48c7df-feca-e4fc-c498-1228edd33423/mzaf_8266670790582256574.plus.aac.p.m4a",
+   "album": "ルバート",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/90/51/2f90513f-7109-b4fe-270f-ea9ff57873a6/24UMGIM17175.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%AB%E3%83%90%E3%83%BC%E3%83%88/1745658499?i=1745658505&uo=4"
+  },
+  {
+   "title": "レプリカント",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/75/a3/4875a349-9e5b-8396-ba7a-30efbce7b623/mzaf_16319407854957703867.plus.aac.p.m4a",
+   "album": "盗作",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%AC%E3%83%97%E3%83%AA%E3%82%AB%E3%83%B3%E3%83%88/1519740112?i=1519740249&uo=4"
+  },
+  {
+   "title": "五月は花緑青の窓辺から",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/44/de/e244de2a-ce3e-2da6-204d-fecd16c6d633/mzaf_9944841624000173195.plus.aac.p.m4a",
+   "album": "だから僕は音楽を辞めた",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E4%BA%94%E6%9C%88%E3%81%AF%E8%8A%B1%E7%B7%91%E9%9D%92%E3%81%AE%E7%AA%93%E8%BE%BA%E3%81%8B%E3%82%89/1648876058?i=1648877033&uo=4"
+  },
+  {
+   "title": "修羅",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/e1/32/51e13246-6b1e-7e2b-ce4f-ce4d6e954f97/mzaf_8284327391777117767.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E4%BF%AE%E7%BE%85/1876728371?i=1876728653&uo=4"
+  },
+  {
+   "title": "八月、某、月明かり",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/45/5d/fe455d08-8aac-6106-1330-f5ec7835290e/mzaf_6299254588150624588.plus.aac.p.m4a",
+   "album": "だから僕は音楽を辞めた",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%85%AB%E6%9C%88-%E6%9F%90-%E6%9C%88%E6%98%8E%E3%81%8B%E3%82%8A/1648876058?i=1648876473&uo=4"
+  },
+  {
+   "title": "六月は雨上がりの街を書く",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/71/94/e371949f-1122-a02b-a04f-cb55a9d42912/mzaf_10608958937898265571.plus.aac.p.m4a",
+   "album": "だから僕は音楽を辞めた",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%85%AD%E6%9C%88%E3%81%AF%E9%9B%A8%E4%B8%8A%E3%81%8C%E3%82%8A%E3%81%AE%E8%A1%97%E3%82%92%E6%9B%B8%E3%81%8F/1648876058?i=1648876753&uo=4"
+  },
+  {
+   "title": "冬眠",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/c8/c3/2fc8c36a-3e29-c063-2bc6-dedf5d4d9d6f/mzaf_12835859531041430204.plus.aac.p.m4a",
+   "album": "負け犬にアンコールはいらない",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%86%AC%E7%9C%A0/1648875799?i=1648876492&uo=4"
+  },
+  {
+   "title": "前世",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/f3/47/5af34769-0ba4-cd3e-1097-124296af1d50/mzaf_15912382107262704502.plus.aac.p.m4a",
+   "album": "負け犬にアンコールはいらない",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%89%8D%E4%B8%96/1648875799?i=1648875815&uo=4"
+  },
+  {
+   "title": "創作",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/36/cf/2236cf1e-3d97-7052-ca46-aeb71b5233e2/mzaf_15353379807452923848.plus.aac.p.m4a",
+   "album": "創作",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/36/6b/fd366b00-bd68-b9ac-ca36-967f46ad8d5c/20UM1IM14768.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%89%B5%E4%BD%9C/1546186120?i=1546186123&uo=4"
+  },
+  {
+   "title": "千鳥",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/1d/e8/171de86a-2b0c-6658-05e0-d2b146131d8f/mzaf_15081834537143067712.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%8D%83%E9%B3%A5/1876728371?i=1876728685&uo=4"
+  },
+  {
+   "title": "又三郎",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/21/98/26219840-cb70-a943-7037-6eb33f1834bf/mzaf_15044822432486070847.plus.aac.p.m4a",
+   "album": "又三郎",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/9e/88/149e8844-dc4f-af90-062a-2a6903b00e2f/21UMGIM41371.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%8F%88%E4%B8%89%E9%83%8E/1568980595?i=1568980896&uo=4"
+  },
+  {
+   "title": "啄木鳥",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/90/6e/22906e1d-4ba3-b74e-5048-cae7bdd8ac2c/mzaf_7763322528086336142.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%95%84%E6%9C%A8%E9%B3%A5/1876728371?i=1876728680&uo=4"
+  },
+  {
+   "title": "嘘月",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/a3/e5/d0a3e540-d5e4-07f3-ab42-92bb7764335c/mzaf_15447935497344980474.plus.aac.p.m4a",
+   "album": "創作",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/36/6b/fd366b00-bd68-b9ac-ca36-967f46ad8d5c/20UM1IM14768.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%98%98%E6%9C%88/1546186120?i=1546186126&uo=4"
+  },
+  {
+   "title": "声",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/ad/ab/61adab1c-f319-5cd9-c316-6b9d460ffac8/mzaf_18202989325101570894.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A3%B0/1474061924?i=1474062397&uo=4"
+  },
+  {
+   "title": "夏、バス停、君を待つ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/e8/cc/c1e8cca3-7e78-4cb6-4f79-33a90aa15275/mzaf_4974208770371791617.plus.aac.p.m4a",
+   "album": "負け犬にアンコールはいらない",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%8F-%E3%83%90%E3%82%B9%E5%81%9C-%E5%90%9B%E3%82%92%E5%BE%85%E3%81%A4/1648875799?i=1648876499&uo=4"
+  },
+  {
+   "title": "夏の肖像",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/50/35/bb503595-bec3-18a3-6852-9f27f97d741e/mzaf_8715297373326816534.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%8F%E3%81%AE%E8%82%96%E5%83%8F/6781645642?i=6781645644&uo=4"
+  },
+  {
+   "title": "夕凪、某、花惑い",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/bf/b1/59bfb157-e292-3422-a32e-da4fa90f6fd0/mzaf_6705747707811839900.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%95%E5%87%AA-%E6%9F%90-%E8%8A%B1%E6%83%91%E3%81%84/1474061924?i=1474062329&uo=4"
+  },
+  {
+   "title": "夜紛い",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/66/ed/9466edc0-21c0-a038-8b18-2d28f1a0491f/mzaf_6659056323178573008.plus.aac.p.m4a",
+   "album": "だから僕は音楽を辞めた",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%9C%E7%B4%9B%E3%81%84/1648876058?i=1648877043&uo=4"
+  },
+  {
+   "title": "夜行",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/57/78/38577898-3517-f6bd-cd02-5e75cb869466/mzaf_11171212929845484901.plus.aac.p.m4a",
+   "album": "盗作",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%9C%E8%A1%8C/1519740112?i=1519740263&uo=4"
+  },
+  {
+   "title": "太陽",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/c7/ae/e2c7ae2f-432d-c0bb-88e2-b6d95697f01a/mzaf_14898616666874138635.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD/1876728371?i=1876728650&uo=4"
+  },
+  {
+   "title": "左右盲",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/16/6e/a1166e98-a5c5-11c6-362f-c1c9c571f4b9/mzaf_7997328139031054305.plus.aac.p.m4a",
+   "album": "左右盲",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/40/5a/42/405a42a1-1d5e-90a4-ed0f-26f85a42252b/22UMGIM58582.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%B7%A6%E5%8F%B3%E7%9B%B2/1674468308?i=1674468314&uo=4"
+  },
+  {
+   "title": "強盗と花束",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/82/39/7182397c-3f28-d8e6-a94c-b782f1755b57/mzaf_16381971497182469342.plus.aac.p.m4a",
+   "album": "創作",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/36/6b/fd366b00-bd68-b9ac-ca36-967f46ad8d5c/20UM1IM14768.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%BC%B7%E7%9B%97%E3%81%A8%E8%8A%B1%E6%9D%9F/1546186120?i=1546186121&uo=4"
+  },
+  {
+   "title": "心に穴が空いた",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/b5/17/c4b51727-6932-5138-583b-c3bf59542d6b/mzaf_12957591736792324072.plus.aac.p.m4a",
+   "album": "心に穴が空いた",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9c/4e/3a/9c4e3a8f-f29b-b5f4-e498-4ad118d71411/19UMGIM51174.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%AB%E7%A9%B4%E3%81%8C%E7%A9%BA%E3%81%84%E3%81%9F/1468222675?i=1468222986&uo=4"
+  },
+  {
+   "title": "忘れてください",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/5a/56/885a5690-4c05-7c00-5ecd-9af393bc8360/mzaf_14110067329900502467.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%BF%98%E3%82%8C%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/1876728371?i=1876728652&uo=4"
+  },
+  {
+   "title": "思想犯",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/19/72/b81972ce-46b5-fe85-78f8-b19e1f79e4cb/mzaf_16086243112451007536.plus.aac.p.m4a",
+   "album": "盗作",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%80%9D%E6%83%B3%E7%8A%AF/1519740112?i=1519740257&uo=4"
+  },
+  {
+   "title": "憂、燦々",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/de/1c/3fde1c11-54e1-3725-1e30-74ab517b31ff/mzaf_13063398908290137566.plus.aac.p.m4a",
+   "album": "憂、燦々",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/54/eb/9a54ebc0-3881-0600-374e-1db9a3252932/24UMGIM89989.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%86%82-%E7%87%A6%E3%80%85/1763788599?i=1763788608&uo=4"
+  },
+  {
+   "title": "憂一乗",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/c3/58/c3c35809-5275-2e3a-816c-396d10eacea7/mzaf_10356424940940434024.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%86%82%E4%B8%80%E4%B9%97/1474061924?i=1474061935&uo=4"
+  },
+  {
+   "title": "斜陽",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/ce/6a/2ace6aee-e439-48b7-0305-82c4a863eca4/mzaf_6157365985490152874.plus.aac.p.m4a",
+   "album": "斜陽",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c4/14/10/c41410c0-e6fe-f5ff-a4e4-31daacc0da95/23UMGIM36213.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%96%9C%E9%99%BD/1684164647?i=1684164654&uo=4"
+  },
+  {
+   "title": "早朝、郵便受け",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/e8/59/abe859f7-1c16-db08-aca6-a51a4ccc73e8/mzaf_14651819359413495551.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%97%A9%E6%9C%9D-%E9%83%B5%E4%BE%BF%E5%8F%97%E3%81%91/1876728371?i=1876728642&uo=4"
+  },
+  {
+   "title": "春ひさぎ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/61/c1/7d61c109-1d2b-4d5a-c9cd-7003f7cf18cf/mzaf_17207780602868599428.plus.aac.p.m4a",
+   "album": "盗作",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%B2%E3%81%95%E3%81%8E/1519740112?i=1519740122&uo=4"
+  },
+  {
+   "title": "春泥棒",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/a3/d6/96a3d6b6-44b0-2072-5c4d-a2ba56d2172d/mzaf_5190097454058224468.plus.aac.p.m4a",
+   "album": "創作",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/36/6b/fd366b00-bd68-b9ac-ca36-967f46ad8d5c/20UM1IM14768.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%98%A5%E6%B3%A5%E6%A3%92/1546186120?i=1546186122&uo=4"
+  },
+  {
+   "title": "昼鳶",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/b0/db/68b0db9b-ba1e-7add-6d4a-e2827487b919/mzaf_10934179553347363459.plus.aac.p.m4a",
+   "album": "盗作",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%98%BC%E9%B3%B6/1519740112?i=1519740120&uo=4"
+  },
+  {
+   "title": "晴る",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/15/be/b315beb7-1757-92e0-ae93-ea52d2039cf6/mzaf_16655090560202839184.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%99%B4%E3%82%8B/1876728371?i=1876728651&uo=4"
+  },
+  {
+   "title": "月に吠える",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/41/80/25418098-49f4-319e-c017-3ec09a3a3e74/mzaf_18214975909270777150.plus.aac.p.m4a",
+   "album": "月に吠える",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ce/33/69/ce3369cf-b779-ba17-3bf2-ee96ce774ded/21UMGIM85832.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%9C%88%E3%81%AB%E5%90%A0%E3%81%88%E3%82%8B/1587268634?i=1587268638&uo=4"
+  },
+  {
+   "title": "月光浴",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/e5/f7/fbe5f7d0-9993-be78-51bd-4ac8c6a75917/mzaf_3621672606763279607.plus.aac.p.m4a",
+   "album": "月光浴",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/80/ec/44/80ec44e0-d0cf-015f-eeb9-ec60eedacbe9/23UMGIM79712.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%9C%88%E5%85%89%E6%B5%B4/1708517730?i=1708517990&uo=4"
+  },
+  {
+   "title": "櫂",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/f2/62/2bf26286-5d20-b122-fd1b-6cf4452b8994/mzaf_155945065443243972.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%AB%82/1876728371?i=1876728686&uo=4"
+  },
+  {
+   "title": "歩く",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/37/56/bb3756d4-adf1-7fa1-e1a0-890788a74308/mzaf_16889671112657730233.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%AD%A9%E3%81%8F/1474061924?i=1474062340&uo=4"
+  },
+  {
+   "title": "海へ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/e8/3a/cfe83aba-3227-61ba-26b5-bcc5ef1479c0/mzaf_4598650207087343221.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B5%B7%E3%81%B8/1876728371?i=1876728687&uo=4"
+  },
+  {
+   "title": "湖の街",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/6d/33/556d3336-d08f-84e8-b731-348061ffe507/mzaf_14644518450790609434.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B9%96%E3%81%AE%E8%A1%97/1474061924?i=1474062332&uo=4"
+  },
+  {
+   "title": "準透明少年",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/a8/18/0aa818b7-1f1d-d2b7-fbe0-320f80bbe3ee/mzaf_8751963345005513899.plus.aac.p.m4a",
+   "album": "負け犬にアンコールはいらない",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%BA%96%E9%80%8F%E6%98%8E%E5%B0%91%E5%B9%B4/1648875799?i=1648876321&uo=4"
+  },
+  {
+   "title": "火星人",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/f1/f2/f6f1f2b2-67ea-b67e-7d64-e72c8d917335/mzaf_15103542573764396037.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%81%AB%E6%98%9F%E4%BA%BA/1876728371?i=1876728655&uo=4"
+  },
+  {
+   "title": "火葬",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/6b/f3/9b6bf316-5e37-7dee-224f-1e34ff1fde9f/mzaf_6985604670298787585.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%81%AB%E8%91%AC/1876728371?i=1876728673&uo=4"
+  },
+  {
+   "title": "爆弾魔",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/f6/22/a1f6223a-b7d1-d47b-ab7b-5ed7cd2a1356/mzaf_685495957374384340.plus.aac.p.m4a",
+   "album": "負け犬にアンコールはいらない",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%88%86%E5%BC%BE%E9%AD%94/1648875799?i=1648876075&uo=4"
+  },
+  {
+   "title": "盗作",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/b3/68/20b368ea-7257-dcd0-9d9b-a5ed6be87a3e/mzaf_13238634398079186106.plus.aac.p.m4a",
+   "album": "盗作",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%9B%97%E4%BD%9C/1519740112?i=1519740256&uo=4"
+  },
+  {
+   "title": "神様のダンス",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/f1/6b/bcf16b6e-94a7-58e0-fd5f-7b3bc184be63/mzaf_10536380978303384918.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%A5%9E%E6%A7%98%E3%81%AE%E3%83%80%E3%83%B3%E3%82%B9/1474061924?i=1474062334&uo=4"
+  },
+  {
+   "title": "第一夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/d2/97/5fd297e0-5a74-a00f-a268-41067effe64b/mzaf_2060730261462653733.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%B8%80%E5%A4%9C/6781645642?i=6781645791&uo=4"
+  },
+  {
+   "title": "第七夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/d6/a4/37d6a45c-e07e-eb26-b9aa-96c86153f409/mzaf_13429583104661630058.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%B8%83%E5%A4%9C/6781645642?i=6781645800&uo=4"
+  },
+  {
+   "title": "第三夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/08/66/4a0866e6-2589-72af-af21-336cf5c2505c/mzaf_10260055572733749553.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%B8%89%E5%A4%9C/6781645642?i=6781645794&uo=4"
+  },
+  {
+   "title": "第九夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/9b/21/de9b211a-552d-17a5-3ca0-94bbb5b4dc5b/mzaf_14059210942756244852.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%B9%9D%E5%A4%9C/6781645642?i=6781645805&uo=4"
+  },
+  {
+   "title": "第二夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/8b/33/948b3341-fa1a-0d70-9d52-34803378ca67/mzaf_2007743481916033937.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%BA%8C%E5%A4%9C/6781645642?i=6781645793&uo=4"
+  },
+  {
+   "title": "第五夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/2d/ea/3b2dea34-afb5-598f-8c47-0b4d97c04bc1/mzaf_4881736575490247297.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%BA%94%E5%A4%9C/6781645642?i=6781645797&uo=4"
+  },
+  {
+   "title": "第八夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/18/90/331890bf-ad64-7f34-00d6-277ce687eb7e/mzaf_10248531935680907282.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%AC%AC%E5%85%AB%E5%A4%9C/6781645642?i=6781645803&uo=4"
+  },
+  {
+   "title": "第六夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/2e/42/aa2e425b-6009-9679-df17-40c7db5744bf/mzaf_17711636422868117484.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%AC%AC%E5%85%AD%E5%A4%9C/6781645642?i=6781645799&uo=4"
+  },
+  {
+   "title": "第十夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/5f/83/c75f8308-14a2-4cc9-5d24-64be7f32e92d/mzaf_11022900045851930370.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%AC%AC%E5%8D%81%E5%A4%9C/6781645642?i=6781645986&uo=4"
+  },
+  {
+   "title": "第四夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/d3/48/d9d3489a-d0c1-fe50-70af-df53062d4033/mzaf_2947042413158457224.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%AC%AC%E5%9B%9B%E5%A4%9C/6781645642?i=6781645795&uo=4"
+  },
+  {
+   "title": "老人と海",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/5c/29/625c2925-b7d8-020f-c1de-96f3ccc0958f/mzaf_1636909761622859565.plus.aac.p.m4a",
+   "album": "老人と海",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8e/50/ce/8e50ce0e-5c06-3c7a-ca0a-894c1cce053c/21UMGIM70365.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%80%81%E4%BA%BA%E3%81%A8%E6%B5%B7/1674467767?i=1674467772&uo=4"
+  },
+  {
+   "title": "花に亡霊",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/6d/d5/a56dd5ba-ceb7-9f86-566d-8acfc759d744/mzaf_6110809841220721211.plus.aac.p.m4a",
+   "album": "盗作",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%8A%B1%E3%81%AB%E4%BA%A1%E9%9C%8A/1519740112?i=1519740266&uo=4"
+  },
+  {
+   "title": "花も騒めく",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/92/99/8e929974-88ff-ff75-3100-adf3d50e1395/mzaf_17926168435346661303.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%8A%B1%E3%82%82%E9%A8%92%E3%82%81%E3%81%8F/1876728371?i=1876728646&uo=4"
+  },
+  {
+   "title": "花人局",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/45/49/4d454903-c975-4a0a-7bdd-b307ac260730/mzaf_2283966326394208438.plus.aac.p.m4a",
+   "album": "盗作",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%8A%B1%E4%BA%BA%E5%B1%80/1519740112?i=1519740251&uo=4"
+  },
+  {
+   "title": "茜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/21/13/f0211357-3653-3db1-339d-b6035a786d58/mzaf_17176968192979376765.plus.aac.p.m4a",
+   "album": "茜",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/7d/d2/287dd29e-cffa-ea42-79ce-ceeb764b70ac/25UM2IM05371.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%8C%9C/1869557597?i=1869557604&uo=4"
+  },
+  {
+   "title": "落下",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/37/9c/23379c83-eb37-179a-7e3d-74cd967193a7/mzaf_5618145252939468924.plus.aac.p.m4a",
+   "album": "負け犬にアンコールはいらない",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%90%BD%E4%B8%8B/1648875799?i=1648876307&uo=4"
+  },
+  {
+   "title": "藍二乗",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/dc/d9/d9dcd9ea-f09d-ca08-bb1b-bf4ebd630ede/mzaf_6254279233344660048.plus.aac.p.m4a",
+   "album": "だから僕は音楽を辞めた",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%97%8D%E4%BA%8C%E4%B9%97/1648876058?i=1648876468&uo=4"
+  },
+  {
+   "title": "言って。",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/0d/76/8b0d760a-072f-e937-1bf5-7b170f4c4ef2/mzaf_7924620984346799894.plus.aac.p.m4a",
+   "album": "夏草が邪魔をする",
+   "year": "2017",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/48/09/df4809c7-6386-d30f-b656-7cfcde722f28/PA00074565_0_155989_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%A8%80%E3%81%A3%E3%81%A6/1648881903?i=1648882055&uo=4"
+  },
+  {
+   "title": "詩書きとコーヒー",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/a5/a4/73a5a4fa-334f-5c4a-ef6e-82b160f0d444/mzaf_18194104567421622049.plus.aac.p.m4a",
+   "album": "だから僕は音楽を辞めた",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%A9%A9%E6%9B%B8%E3%81%8D%E3%81%A8%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC/1648876058?i=1648876485&uo=4"
+  },
+  {
+   "title": "負け犬にアンコールはいらない",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/be/82/9ebe8287-8909-cce9-04f0-685b592ea43d/mzaf_5097293304765030510.plus.aac.p.m4a",
+   "album": "負け犬にアンコールはいらない",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%B2%A0%E3%81%91%E7%8A%AC%E3%81%AB%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84/1648875799?i=1648875825&uo=4"
+  },
+  {
+   "title": "踊ろうぜ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/61/d3/3261d342-98a1-752e-93f4-c6b3a2cbacd8/mzaf_4798596316468812181.plus.aac.p.m4a",
+   "album": "だから僕は音楽を辞めた",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%B8%8A%E3%82%8D%E3%81%86%E3%81%9C/1648876058?i=1648876743&uo=4"
+  },
+  {
+   "title": "車窓",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/e6/95/56e695a3-58d6-1112-886f-0d2529192543/mzaf_1010655995291205982.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%BB%8A%E7%AA%93/1474061924?i=1474061931&uo=4"
+  },
+  {
+   "title": "逃亡",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/a9/9f/07a99ff4-4116-9c4a-16dd-0656a9bf7ad0/mzaf_11675533595633672867.plus.aac.p.m4a",
+   "album": "盗作",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%80%83%E4%BA%A1/1519740112?i=1519740259&uo=4"
+  },
+  {
+   "title": "都落ち",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/9e/cb/c39ecbcd-4f7f-dc2b-689a-f6a03c26844c/mzaf_10661423657331371663.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%83%BD%E8%90%BD%E3%81%A1/6781645642?i=6781645646&uo=4"
+  },
+  {
+   "title": "雨とカプチーノ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/4d/20/c14d2059-d775-43d0-787b-02ad70f12c45/mzaf_17483091506519453428.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9B%A8%E3%81%A8%E3%82%AB%E3%83%97%E3%83%81%E3%83%BC%E3%83%8E/1474061924?i=1474062330&uo=4"
+  },
+  {
+   "title": "雨晴るる",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/81/75/d48175f6-18b6-d5cf-cd8b-d97f196616db/mzaf_370113668673655222.plus.aac.p.m4a",
+   "album": "エルマ",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8e/19/8e8e1946-327d-7376-b75f-a49cb69b8686/19UMGIM62014.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9B%A8%E6%99%B4%E3%82%8B%E3%82%8B/1474061924?i=1474062339&uo=4"
+  },
+  {
+   "title": "雪国",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/3c/54/3a3c54db-0e6f-a4af-1b32-2dc7d7866711/mzaf_17073888982917689553.plus.aac.p.m4a",
+   "album": "幻燈",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9B%AA%E5%9B%BD/6781645642?i=6781645654&uo=4"
+  },
+  {
+   "title": "雲と幽霊",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/07/9a/45079abd-58cd-0974-4ef3-d7e34566ea7a/mzaf_9410845977161640731.plus.aac.p.m4a",
+   "album": "夏草が邪魔をする",
+   "year": "2017",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/48/09/df4809c7-6386-d30f-b656-7cfcde722f28/PA00074565_0_155989_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9B%B2%E3%81%A8%E5%B9%BD%E9%9C%8A/1648881903?i=1648882342&uo=4"
+  },
+  {
+   "title": "雲になる",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/b7/ad/87b7ad5d-7ce0-d471-be2d-146490bfc375/mzaf_17201312258640579364.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9B%B2%E3%81%AB%E3%81%AA%E3%82%8B/1876728371?i=1876728645&uo=4"
+  },
+  {
+   "title": "雲を抜け風下へ私だけ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/5d/5d/325d5d00-ce73-9a7a-6fb7-4761d7a5b029/mzaf_9142005700672317106.plus.aac.p.m4a",
+   "album": "雲を抜け風下へ私だけ",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/1b/25/4b1b2572-0dc9-7c83-1e56-ce3354ead351/26UM1IM20044.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9B%B2%E3%82%92%E6%8A%9C%E3%81%91%E9%A2%A8%E4%B8%8B%E3%81%B8%E7%A7%81%E3%81%A0%E3%81%91/6817316270?i=6817316271&uo=4"
+  },
+  {
+   "title": "靴の花火",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/37/09/1e37099e-777d-315c-6aff-513a0d095b10/mzaf_6783317977425554706.plus.aac.p.m4a",
+   "album": "夏草が邪魔をする",
+   "year": "2017",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/48/09/df4809c7-6386-d30f-b656-7cfcde722f28/PA00074565_0_155989_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9D%B4%E3%81%AE%E8%8A%B1%E7%81%AB/1648881903?i=1648882337&uo=4"
+  },
+  {
+   "title": "風を食む",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/0f/f7/ae0ff7a9-ce6e-15f5-00d6-38a78c5fe096/mzaf_10952220940959189334.plus.aac.p.m4a",
+   "album": "創作",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/36/6b/fd366b00-bd68-b9ac-ca36-967f46ad8d5c/20UM1IM14768.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%A2%A8%E3%82%92%E9%A3%9F%E3%82%80/1546186120?i=1546186124&uo=4"
+  },
+  {
+   "title": "飛行",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/f5/b1/a8f5b1e1-fb91-eef1-3aac-69e05fd1f755/mzaf_7466019799233259910.plus.aac.p.m4a",
+   "album": "夏草が邪魔をする",
+   "year": "2017",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/48/09/df4809c7-6386-d30f-b656-7cfcde722f28/PA00074565_0_155989_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%A3%9B%E8%A1%8C/1648881903?i=1648882062&uo=4"
+  },
+  {
+   "title": "魔性",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/0c/4c/320c4ca3-a6a7-db35-eaf0-c6625ab3d5df/mzaf_10800563136493289803.plus.aac.p.m4a",
+   "album": "二人称",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%AD%94%E6%80%A7/1876728371?i=1876728647&uo=4"
+  }
+ ],
+ "noPreview": []
+}
