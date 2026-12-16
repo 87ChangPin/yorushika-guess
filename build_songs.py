@@ -112,7 +112,7 @@ def build_list(a):
             name = t.get("trackName", "")
             if e.get("exact") and name != e["track"]:
                 return False
-            if not name.startswith(e["track"]) or re.search(r"instrumental|off vocal|カラオケ|remix|live", name, re.I):
+            if not name.startswith(e["track"]) or re.search(r"instrumental|off vocal|カラオケ|live" + ("" if e.get("allowRemix") else "|remix"), name, re.I):
                 return False
             if e.get("artist") and e["artist"] not in t.get("artistName", ""):
                 return False

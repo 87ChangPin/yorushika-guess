@@ -1,5 +1,5 @@
 {
- "_說明": "從「啊我就不想聽中文歌咩」YouTube 歌單挑出的初音ミク歌曲。term=iTunes 搜尋字、track=曲名開頭、artist/album=歌手或專輯要包含的字（用來挑原版）。",
+ "_說明": "從「啊我就不想聽中文歌咩」YouTube 歌單挑出的初音ミク歌曲。term=iTunes 搜尋字、track=曲名開頭、artist/album=歌手或專輯要包含的字（用來挑原版）。 allowRemix=允許曲名含 remix。沒有 ミク 原版的歌改用翻唱版。",
  "songs": [
   {"title": "テレパシ", "term": "テレパシ DECO*27", "track": "テレパシ", "artist": "初音ミク"},
   {"title": "ヴァンパイア", "term": "ヴァンパイア DECO*27", "track": "ヴァンパイア", "album": "ヴァンパイア - Single"},
@@ -31,11 +31,12 @@
   {"title": "愛言葉III", "term": "愛言葉III DECO*27", "track": "愛言葉III", "album": "アンドロイドガール", "exact": true},
   {"title": "千本桜", "term": "千本桜 feat. 初音ミク", "track": "千本桜 feat.初音ミク", "artist": "黒うさP"},
   {"title": "惑星ループ", "term": "惑星ループ ナユタン星人", "track": "惑星ループ", "album": "ナユタン星からの物体Y", "exact": true},
-  {"title": "気まぐれメルシィ", "term": "気まぐれメルシィ 八王子P", "track": "気まぐれメルシィ (feat. 初音ミク)"}
+  {"title": "気まぐれメルシィ", "term": "気まぐれメルシィ 八王子P", "track": "気まぐれメルシィ (feat. 初音ミク)"},
+  {"title": "メルト", "term": "メルト supercell", "track": "メルト (CPK! Remix)", "artist": "ryo (supercell) & 初音ミク", "exact": true, "allowRemix": true},
+  {"title": "ブラック★ロックシューター", "term": "ブラック★ロックシューター", "track": "ブラック★ロックシューター (Cover)", "artist": "カグラナナ", "exact": true},
+  {"title": "アンノウン・マザーグース", "term": "アンノウン・マザーグース", "track": "アンノウン・マザーグース (feat. 初音ミク) [Cover]", "artist": "koppe", "exact": true},
+  {"title": "命に嫌われている。", "term": "命に嫌われている。 コバソロ", "track": "命に嫌われている。 (feat. 相沢)", "artist": "kobasolo", "exact": true},
+  {"title": "Bad ∞ End ∞ Night", "term": "Bad ∞ End ∞ Night", "track": "Bad ∞ End ∞ Night feat.初音ミク", "artist": "ひとしずくP × やま△"}
  ],
- "noOriginal": {
-  "メルト": "iTunes 只有 remix、現場版和翻唱，沒有 ミク 原版",
-  "ブラック★ロックシューター": "iTunes 只有現場版和翻唱，沒有 ミク 原版",
-  "アンノウン・マザーグース": "iTunes 只有 ヒトリエ 樂團版，沒有 ミク 原版"
- }
+ "noOriginal": {}
 }

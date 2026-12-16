@@ -14,6 +14,6 @@ python build_songs.py
 
 會重新查 iTunes，覆寫 `songs.json`。歌手清單與要排除的歌（純音樂過場曲、翻唱）在 `build_songs.py` 的 `ARTISTS` 裡設定。同一首歌的現場版、伴奏版、TV 尺寸版等會合併成一首，只用錄音室版本的試聽。ReoNa 的歌包含「神崎エルザ starring ReoNa」名義的作品。
 
-初音ミク 這組是從一份 YouTube 歌單挑出來的，逐首寫在 `miku_list.json`（指定用哪個原版）；iTunes 沒有 ミク 原版的歌列在 `noOriginal`。
+初音ミク 這組是從一份 YouTube 歌單挑出來的，逐首寫在 `miku_list.json`（指定用哪個版本）；iTunes 沒有 ミク 原版的歌改用翻唱版（例如 メルト、ブラック★ロックシューター、命に嫌われている。）。
 
 非官方粉絲作品。
