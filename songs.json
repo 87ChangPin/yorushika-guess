@@ -9,6 +9,10 @@
    "name": "ReoNa"
   },
   {
+   "id": "mimi",
+   "name": "MIMI"
+  },
+  {
    "id": "miku",
    "name": "初音ミク"
   }
@@ -1824,6 +1828,1140 @@
    "link": "https://music.apple.com/jp/album/%E9%BB%84%E9%87%91%E3%81%AE%E8%BC%9D%E3%81%8D/1535802476?i=1535802477&uo=4"
   },
   {
+   "artist": "mimi",
+   "title": "19歳の未来駅",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/e0/0e/84e00e56-4605-0252-86ef-4c1dab70651d/mzaf_8760904565730883743.plus.aac.p.m4a",
+   "album": "19歳の未来駅 (feat. 初音ミク)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/56/97/bf569724-e5b0-2e54-34ce-706ad13fa31f/4550760092570_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/19%E6%AD%B3%E3%81%AE%E6%9C%AA%E6%9D%A5%E9%A7%85-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/6806991519?i=6806991606&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "Athena's Paragraph",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/94/ce/f894cecc-cab5-e500-a172-2e26c0d97f6f/mzaf_377944376414872028.plus.aac.p.m4a",
+   "album": "Athena's Paragraph",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/df/d0/02dfd0b2-40ba-4de8-ff1f-f60cd63c5a68/4550759715534_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/athenas-paragraph/6802295199?i=6802295202&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "Cold Waltz",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/32/4d/3d324d16-552b-7b6d-0604-d00ac931a3d2/mzaf_1056647244831847701.plus.aac.p.m4a",
+   "album": "Cold Waltz",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/fc/3a/eefc3abb-4d5e-7555-ff97-229b98a5bd12/4550759859887_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/cold-waltz/6804344035?i=6804344038&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "FLOAT",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/78/ec/0a78ec38-4220-6851-9320-23127e541c54/mzaf_4648821150118960020.plus.aac.p.m4a",
+   "album": "FLOAT (feat. saewool)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/d4/85/29d485c7-5128-9248-9b43-b18eabdb22c6/4550756367484_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/float-feat-saewool/6768042801?i=6768042803&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "GLACIES",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c6/ec/4d/c6ec4dc7-92c6-83f2-32bf-6a0652f7dfec/mzaf_2856880329098206450.plus.aac.p.m4a",
+   "album": "GLACIES",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/5b/aa/585baa45-272a-13e2-859f-32a85f3f9ffc/4511820-95897.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/glacies/1676877329?i=1676877330&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "LIFE TIME",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/72/b1/7172b1a3-4f7e-6366-b5b6-b45665e03d50/mzaf_8619729914705604172.plus.aac.p.m4a",
+   "album": "MIMI 10th Anniversary Album",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/6e/ad/616ead9b-6424-8ce9-079a-45216c556d66/4580879016396.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/life-time/6775757827?i=6775758403&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "Lilly",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/fc/7c/0cfc7c22-f8a7-1e4d-2aa6-3cdfe269e4ab/mzaf_16718464260251481029.plus.aac.p.m4a",
+   "album": "Lilly",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/04/4a/14044a98-2c10-0738-cdc4-c6236ef95df2/3617222239261_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/lilly/1720435362?i=1720435637&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "LyriC",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/22/53/04225332-2f41-4511-9a72-9a2160736f63/mzaf_10758200633007396850.plus.aac.p.m4a",
+   "album": "LyriC",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/02/f2/2702f2b3-9197-09f5-67d6-cbda5bb212ce/4550759859863_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/lyric/6804343263?i=6804343264&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "Maple",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8b/bf/72/8bbf727e-ead2-6a25-ce85-843fd95af389/mzaf_11695339618704767543.plus.aac.p.m4a",
+   "album": "Maple (feat. 羽累)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/be/37/2abe3728-3d13-eef4-1f94-5bb25e500f02/3617221980775_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/maple-feat-%E7%BE%BD%E7%B4%AF/1711574172?i=1711574366&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "Pale",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/08/ef/59/08ef5948-555d-a9a7-d77a-550530a7c36e/mzaf_10410959316242016520.plus.aac.p.m4a",
+   "album": "Pale",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fb/aa/d2/fbaad22f-33c3-a9c0-e6c6-9d7f68e606db/859756690580_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/pale/1556856145?i=1556856148&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "Parabola",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/da/eb/1ddaeb83-0cfe-27bc-fcc0-52e8b18c6f25/mzaf_736535412176467777.plus.aac.p.m4a",
+   "album": "MIMI 10th Anniversary Album",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/6e/ad/616ead9b-6424-8ce9-079a-45216c556d66/4580879016396.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/parabola-remake/6775757827?i=6775758419&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "QED",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/ec/c7/e8ecc7b8-6552-27f1-81bb-807ed99bb116/mzaf_4378697575266799726.plus.aac.p.m4a",
+   "album": "QED (feat. saewool & 重音テト)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/6a/6f/046a6f2e-3131-b141-1e18-20ea906b9224/4550760385887_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/qed-feat-saewool-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/6810034811?i=6810034813&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "QUIET",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/f2/75/86f275f1-6351-2ac3-1639-762db08f993c/mzaf_14423110565624396272.plus.aac.p.m4a",
+   "album": "QUIET (feat. 重音テト, 可不 & 雨衣)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/1d/10/371d1046-c712-7ac3-a9ab-4d7708b81488/4550759087747_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/quiet-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88-%E5%8F%AF%E4%B8%8D-%E9%9B%A8%E8%A1%A3/6796897220?i=6796897402&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "SorrowChat",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/26/84/ae26841e-d3f2-069a-9e46-10f9d72532a7/mzaf_6362793221800046519.plus.aac.p.m4a",
+   "album": "SorrowChat",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/08/80/29/08802959-4e10-1584-9303-32b90f6ac4fe/859756690542_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/sorrowchat/1556860617?i=1556860619&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "To U",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/37/5f/7e375f96-430a-aba8-3b54-7bcfbf400423/mzaf_17182765310966393121.plus.aac.p.m4a",
+   "album": "To U (feat. 初音ミク)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/a9/4e/10a94e25-7025-bfc9-c266-d426f2d83def/4571640197635_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/to-u-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1773016568?i=1773016572&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "UNFADING",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/f3/3b/7ff33b11-fdaf-d20a-6bf2-26762e642660/mzaf_13982291272847694414.plus.aac.p.m4a",
+   "album": "UNFADING (feat. 初音ミク)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/c1/ba/87c1ba9a-e8ee-9406-e984-4987280872cf/0198448338899_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/unfading-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1745089258?i=1745089264&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "What Call This Day ?",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/11/f8/2b11f8b1-84ac-2cf6-57c3-2fda6c7ae6e7/mzaf_16596480778302556357.plus.aac.p.m4a",
+   "album": "What Call This Day ? (feat. にんじん)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/d2/d2/e0d2d21c-5f92-79ec-0f90-f1a6369fb34a/859759951954_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/what-call-this-day-feat-%E3%81%AB%E3%82%93%E3%81%98%E3%82%93/1697114398?i=1697114406&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "Without Knowing",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/c5/98/2ac598d0-01c9-e025-5627-13683ec87ff2/mzaf_7769230286591770687.plus.aac.p.m4a",
+   "album": "Without Knowing (feat. アカラカイ)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/21/b3/70/21b3706f-f68f-5a32-74a5-4b608f4432bf/859759999802_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/without-knowing-feat-%E3%82%A2%E3%82%AB%E3%83%A9%E3%82%AB%E3%82%A4/1698876633?i=1698876637&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "あのね",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/c0/69/9c/c0699cb7-89b0-9b4c-7910-5accdd410690/mzaf_12149101774323442276.plus.aac.p.m4a",
+   "album": "あのね (feat. 可不)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bc/49/15/bc49157a-ea63-aab3-28cb-1ebe51cf487e/859758541781_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E3%81%AD-feat-%E5%8F%AF%E4%B8%8D/1638064032?i=1638064283&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ありあ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/64/f0/30/64f030ba-e074-7ca6-8c88-a519d29020f4/mzaf_2055681238702536211.plus.aac.p.m4a",
+   "album": "ありあ (feat. 可不)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8b/1b/3f/8b1b3f83-ee13-2239-4cc9-a104f82cfd17/3617222615133_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%82-feat-%E5%8F%AF%E4%B8%8D/1733417828?i=1733418083&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "いいじゃない",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/43/18/cc431891-2f7c-dc89-6910-1cf37a544e8d/mzaf_8286260018251035745.plus.aac.p.m4a",
+   "album": "よるつむぎ",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/1b/10/f51b1064-4910-2af5-df70-8a061e7fe3f5/ANTCD-50835.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%84%E3%81%84%E3%81%98%E3%82%83%E3%81%AA%E3%81%84/1719924552?i=1719924564&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "いっせーのーで",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/03/7d/33037deb-da1a-6e80-d95d-bd5e5aad3528/mzaf_2309763502190320256.plus.aac.p.m4a",
+   "album": "いっせーのーで",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d5/e9/e1/d5e9e12b-cf38-d650-2eca-c0ec530b9292/859757356850_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A3%E3%81%9B%E3%83%BC%E3%81%AE%E3%83%BC%E3%81%A7/1586517185?i=1586517428&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "えすけーぷ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/8c/a0/09/8ca0093e-2aec-5afd-e9f4-ea6427ef8e4f/mzaf_10971926228252986445.plus.aac.p.m4a",
+   "album": "えすけーぷ (feat. 星界)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/32/97/91/3297919b-ef6f-b42a-cab3-7a300ad21ac0/859758311995_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%88%E3%81%99%E3%81%91%E3%83%BC%E3%81%B7-feat-%E6%98%9F%E7%95%8C/1626235425?i=1626235697&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "お砂糖哀歌",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/a5/14/12a514eb-cf1f-7151-a888-5124c58c6644/mzaf_12722153798858706251.plus.aac.p.m4a",
+   "album": "お砂糖哀歌 (feat. 初音ミク)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/72/b3/cb72b357-0942-4dcb-fd92-b8478a260da1/4550708359437_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%8A%E7%A0%82%E7%B3%96%E5%93%80%E6%AD%8C-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1811980218?i=1811980219&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ぎゅって",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/77/b5/79/77b579aa-6693-064c-6b30-d81d7c6d45ad/mzaf_6880916534966874517.plus.aac.p.m4a",
+   "album": "ぎゅって",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d1/c2/cd/d1c2cd7a-8175-08fd-7d97-a22af48a5652/859758121587_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%8E%E3%82%85%E3%81%A3%E3%81%A6/1619947778?i=1619947779&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "くうになる",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/27/b5/af27b5c8-5b4f-e8ab-7bc9-6425bfdd19d6/mzaf_10387363221959172627.plus.aac.p.m4a",
+   "album": "くうになる (feat. 可不)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8d/f0/f2/8df0f2bd-8b9b-7378-5c3c-31e80c3d4248/859757814565_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%8F%E3%81%86%E3%81%AB%E3%81%AA%E3%82%8B-feat-%E5%8F%AF%E4%B8%8D/1605516875?i=1605517012&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "すろーりーないと",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/4b/1e/ae4b1ef0-8382-0bb1-6f12-7f84872024b5/mzaf_6881713055115891159.plus.aac.p.m4a",
+   "album": "すろーりーないと (feat. 初音ミク)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7d/0d/f9/7d0df9ae-9373-f831-aa99-a617918304eb/0198448595940_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%99%E3%82%8D%E3%83%BC%E3%82%8A%E3%83%BC%E3%81%AA%E3%81%84%E3%81%A8-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1754756866?i=1754757260&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "それでも優しかった君へ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/7e/49/eb7e4989-ac7e-8af5-ca01-b5b099c664ff/mzaf_17111837201854859016.plus.aac.p.m4a",
+   "album": "それでも優しかった君へ (feat. 沖石)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/22/9a/32229ac4-05fd-8d19-7881-2b0eb5438403/4550753026834_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E5%84%AA%E3%81%97%E3%81%8B%E3%81%A3%E3%81%9F%E5%90%9B%E3%81%B8-feat-%E6%B2%96%E7%9F%B3/1874278798?i=1874278802&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "それで充分だよ。",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/db/9a/40db9a49-0d3b-45ca-6c1b-a8808d18102c/mzaf_490315912032763270.plus.aac.p.m4a",
+   "album": "それで充分だよ。 (feat. 可不)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e4/a4/c3/e4a4c30a-d93f-0f82-2278-41902865aeb8/3617222305348_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%A7%E5%85%85%E5%88%86%E3%81%A0%E3%82%88-feat-%E5%8F%AF%E4%B8%8D/1721962817?i=1721962821&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "だきしめるまで。",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/3b/04/433b0409-b66d-e686-114c-f078349428e8/mzaf_18086628422063955110.plus.aac.p.m4a",
+   "album": "だきしめるまで。 (feat. 可不)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/37/b8/20/37b82036-3345-5dd4-19cd-80a40735965c/859757874477_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%A0%E3%81%8D%E3%81%97%E3%82%81%E3%82%8B%E3%81%BE%E3%81%A7-feat-%E5%8F%AF%E4%B8%8D/1608739975?i=1608739976&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "はぐ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/26/18/e226188c-cbfc-596c-b25c-0a13e924cc50/mzaf_12785186438828467523.plus.aac.p.m4a",
+   "album": "はぐ (feat. 初音ミク & 可不)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8b/6e/10/8b6e1086-9291-43b8-4781-3b87d830c5a7/3617222097977_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%90-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E5%8F%AF%E4%B8%8D/1715612955?i=1715613378&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ひとひらの恋",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/80/6c/e8806c66-110d-5f54-044b-3781f1fb5af6/mzaf_4644631159074533981.plus.aac.p.m4a",
+   "album": "ひとひらの恋 (feat. 七夜月奏)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/79/48/ec7948bb-e0b9-98fa-bc4b-cbaeaffa3123/4550759532643_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%81%B2%E3%82%89%E3%81%AE%E6%81%8B-feat-%E4%B8%83%E5%A4%9C%E6%9C%88%E5%A5%8F/6800581202?i=6800581204&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ぴょん",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/3c/07/3d3c071e-8702-a2c5-8293-0ea52d205f53/mzaf_3190384645812165892.plus.aac.p.m4a",
+   "album": "ぴょん (feat. 初音ミク & 重音テト)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/5c/28/da5c2802-9b67-e012-c794-c5e56d2481cf/4550755871043_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%B4%E3%82%87%E3%82%93-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1895535428?i=6763873393&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ぽけっと・愛の歌",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/93/55/819355fc-190d-f6ce-7422-b58e074c48be/mzaf_9180361652740140481.plus.aac.p.m4a",
+   "album": "音楽的同位体 裏命 1st COMPILATION ALBUM パラノーマル vol.2 玉響のパラノーマル",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/15/57/7a/15577af2-8e88-8f8a-05be-84b3a0e4b616/ANTCD-47449.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%BD%E3%81%91%E3%81%A3%E3%81%A8-%E6%84%9B%E3%81%AE%E6%AD%8C/1687250360?i=1687250365&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "みにまむ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/48/4d/1b/484d1b45-188a-c8d9-b3fd-f312c2398512/mzaf_17270082757164911626.plus.aac.p.m4a",
+   "album": "みにまむ (feat. わん子)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/81/ab/53/81ab5317-0d58-0d89-34d7-e14642c589c4/859758616809_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%BF%E3%81%AB%E3%81%BE%E3%82%80-feat-%E3%82%8F%E3%82%93%E5%AD%90/1641704926?i=1641704931&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "もしも",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/84/10/988410bb-60dc-15c4-eb47-ee2691742cf2/mzaf_15451005741395562669.plus.aac.p.m4a",
+   "album": "もしも (feat. マス)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/c6/87/91c687c7-ca43-5bc2-b745-9804c3b00fff/4550710635079_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%82%E3%81%97%E3%82%82-feat-%E3%83%9E%E3%82%B9/1824930450?i=1824930452&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "もでらーと",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/dd/5a/2ddd5ab2-bc91-5dad-daa4-324ff281ec50/mzaf_12089960226423773290.plus.aac.p.m4a",
+   "album": "もでらーと (feat. わん子)",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/22/78/2e/22782e2a-9c76-33e0-a282-25768a305cca/859757159772_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%82%E3%81%A7%E3%82%89%E3%83%BC%E3%81%A8-feat-%E3%82%8F%E3%82%93%E5%AD%90/1579170002?i=1579170306&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "もーいいかい",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/bb/e3/40bbe306-9965-7a9b-2e06-74eab8e8aea8/mzaf_16594828976319112293.plus.aac.p.m4a",
+   "album": "もーいいかい",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b1/73/d6/b173d67e-9bd5-ce6d-301e-9e13b89543a6/859757710935_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%82%E3%83%BC%E3%81%84%E3%81%84%E3%81%8B%E3%81%84/1600852176?i=1600852178&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ゆめまぼろし",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/00/a3/e800a366-3356-5b19-b98c-f9c3a1ceab61/mzaf_16534543751192234197.plus.aac.p.m4a",
+   "album": "ゆめまぼろし",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/8e/5b/d78e5bd2-603c-cb0a-e4d1-ce7a8afe26f8/859756508717_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%86%E3%82%81%E3%81%BE%E3%81%BC%E3%82%8D%E3%81%97/1547152638?i=1547152640&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ゆりかご",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/44/65/db44654d-325d-a40c-e5f1-bf6c7468360f/mzaf_5470830551177139943.plus.aac.p.m4a",
+   "album": "MIMI 10th Anniversary Album",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/6e/ad/616ead9b-6424-8ce9-079a-45216c556d66/4580879016396.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%86%E3%82%8A%E3%81%8B%E3%81%93/6775757827?i=6775758413&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "よるつむぎ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/80/7a/d2807a5b-6878-22de-ed98-40fa85f3fa3f/mzaf_7516274208386966028.plus.aac.p.m4a",
+   "album": "よるつむぎ",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/f2/22/faf22203-8931-4375-be30-7e091e5ad0f6/859757396733_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%88%E3%82%8B%E3%81%A4%E3%82%80%E3%81%8E/1588517341?i=1588517344&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "れじぇろ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/23/fd/f223fd09-10d6-b15f-bab7-4df5750bba0c/mzaf_7320756375561998969.plus.aac.p.m4a",
+   "album": "よるつむぎ",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/1b/10/f51b1064-4910-2af5-df70-8a061e7fe3f5/ANTCD-50835.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%8C%E3%81%98%E3%81%87%E3%82%8D/1719924552?i=1719924557&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "わたしまだBABY",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/9a/f7/219af7ed-bd5b-8c6e-0ba1-5baff1376d8f/mzaf_14325378177439458581.plus.aac.p.m4a",
+   "album": "わたしまだBABY (feat. 音楽的同位体 狐子)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/e7/df/10e7dfd2-88fe-d435-8d9a-5ab1c598403c/0198448418737_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%BE%E3%81%A0baby-feat-%E9%9F%B3%E6%A5%BD%E7%9A%84%E5%90%8C%E4%BD%8D%E4%BD%93-%E7%8B%90%E5%AD%90/1748097985?i=1748097992&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "アサガオ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/2a/d3/4a2ad317-2992-1c77-67ed-93123ea46dd3/mzaf_619954045426212262.plus.aac.p.m4a",
+   "album": "アサガオ (feat. saewool)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/df/9d/3cdf9d89-bf4a-423e-c749-fe39465f33da/4550758265009_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%B5%E3%82%AC%E3%82%AA-feat-saewool/6787368141?i=6787368142&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "アフター・フレーバー",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/6f/58/5f6f58d4-2c99-ee99-ed05-6a156451cb40/mzaf_11542924777670545487.plus.aac.p.m4a",
+   "album": "アフター・フレーバー (feat. GUMI)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/e0/c8/e5e0c8c1-ab30-31b7-4aee-755917317d8a/4550797003853_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%95%E3%82%BF%E3%83%BC-%E3%83%95%E3%83%AC%E3%83%BC%E3%83%90%E3%83%BC-feat-gumi/6839063809?i=6839063813&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "アンコールダンス",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/37/1f/cc371fc3-84ad-e921-a36d-583da4088985/mzaf_4484419948305721801.plus.aac.p.m4a",
+   "album": "アンコールダンス (feat. 重音テト)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/dc/6c/55dc6cda-d04f-6e41-ff63-dcff91c06a06/4550706513565_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%80%E3%83%B3%E3%82%B9-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1801934687?i=1801934845&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "アンダー",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/66/a4/7d66a4f4-8349-7b3a-b5ed-e8240d69b5b6/mzaf_1931620313503888807.plus.aac.p.m4a",
+   "album": "よるつむぎ",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/1b/10/f51b1064-4910-2af5-df70-8a061e7fe3f5/ANTCD-50835.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%83%80%E3%83%BC/1719924552?i=1719924560&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "オマジナイ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/96/8d/4d/968d4d08-e9d7-7e8f-1d08-e3ecd0850fe9/mzaf_10835170950802707935.plus.aac.p.m4a",
+   "album": "One Minutes Music vol.1",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/74/55/a47455f1-264b-9bd2-59b0-1343e10d4670/ANTCD-48354.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%9E%E3%82%B8%E3%83%8A%E3%82%A4/1694863309?i=1694863315&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "カラバコにアイ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/0c/1b/fc0c1b03-4e58-1ae0-c2e5-a067baeb47dc/mzaf_17231408898218470831.plus.aac.p.m4a",
+   "album": "カラバコにアイ",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fb/5e/98/fb5e989f-54e3-8be5-f903-b758d3a29355/859755669983_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%A9%E3%83%90%E3%82%B3%E3%81%AB%E3%82%A2%E3%82%A4/1510239234?i=1510239242&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "コウフク貯金",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5b/2a/a6/5b2aa61f-7a04-d880-390c-8fd925d9f279/mzaf_6124803486525029431.plus.aac.p.m4a",
+   "album": "コウフク貯金 (feat. 初音ミク)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4a/74/0c/4a740c8e-d409-363d-3bd4-bb04714b293c/859759999741_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%B3%E3%82%A6%E3%83%95%E3%82%AF%E8%B2%AF%E9%87%91-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1698876768?i=1698876772&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "サイエンス",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/f0/7b/bdf07b09-4a7a-08c6-30ed-ac750dfc5dc5/mzaf_15043175511113505947.plus.aac.p.m4a",
+   "album": "サイエンス (feat. 重音テト)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/ec/f6/cbecf68c-0f57-b612-c3ea-e46d8b1fcc78/4571640599439_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1785357257?i=1785357472&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "サクラソウ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/f5/ef/c8f5ef52-c419-a1bf-e3a1-70cd18f16201/mzaf_3885354841973335899.plus.aac.p.m4a",
+   "album": "宿命のアイソトープ",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/76/3c/0f763c6f-3f5b-c51a-a258-35b9ed2b8d44/ANTCD-54796.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%AF%E3%83%A9%E3%82%BD%E3%82%A6/1740737695?i=1740737701&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "サヨナラは言わないでさ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/13/39/5713397a-6cf1-5bea-1b2f-9a2c1d1d973f/mzaf_4403871459040888045.plus.aac.p.m4a",
+   "album": "サヨナラは言わないでさ (feat. 可不)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6f/44/ae/6f44aea6-5dd2-63da-6ced-ebacad749ed6/859759868238_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%A8%E3%83%8A%E3%83%A9%E3%81%AF%E8%A8%80%E3%82%8F%E3%81%AA%E3%81%84%E3%81%A7%E3%81%95-feat-%E5%8F%AF%E4%B8%8D/1693593340?i=1693593587&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "シャボン",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/7f/3b/4b7f3bcc-8c20-59e0-9cf0-274e093c56ec/mzaf_2302985992189917240.plus.aac.p.m4a",
+   "album": "シャボン (feat. 初音ミク)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/e2/7a/4fe27a28-e40e-c29b-95fa-06984a656340/4550710277552_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A3%E3%83%9C%E3%83%B3-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1822693852?i=1822693855&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ソラの議事録",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/b2/f8/35b2f89c-bb9c-cd01-7904-b0803d11d6c4/mzaf_11550072037615815562.plus.aac.p.m4a",
+   "album": "ソラの議事録 (feat. 初音ミク)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/78/53/4d7853b6-06e0-4b8e-4013-342dc8e73a44/4550756782614_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%BD%E3%83%A9%E3%81%AE%E8%AD%B0%E4%BA%8B%E9%8C%B2-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/6771619668?i=6771619693&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ソルティメロウ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/9d/ff/159dffa3-c32d-bbd0-aa7e-c3d17d830041/mzaf_12739716198260284214.plus.aac.p.m4a",
+   "album": "ソルティメロウ",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/a5/e4/49a5e405-7b7d-e81b-9ca7-c8db5849c4b1/PA00178632_0_215520_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%BD%E3%83%AB%E3%83%86%E3%82%A3%E3%83%A1%E3%83%AD%E3%82%A6/1796948585?i=1796948586&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ツキミチシルベ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/82/ee/c182ee80-24c8-afd6-333e-def89877d93b/mzaf_4728558276806097265.plus.aac.p.m4a",
+   "album": "ツキミチシルベ (feat. 初音ミク & 可不) [vocaloid ver.]",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/76/b3/ba76b39d-31d6-0da7-8947-3a5fc0e57479/0198448230902_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%84%E3%82%AD%E3%83%9F%E3%83%81%E3%82%B7%E3%83%AB%E3%83%99-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E5%8F%AF%E4%B8%8D-vocaloid-ver/1742507142?i=1742507336&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "トリックハート",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/2c/07/742c07f4-5160-1719-bb97-70ce27f1949d/mzaf_1186322549757570855.plus.aac.p.m4a",
+   "album": "トリックハート (feat. 重音テト)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/30/85/09308500-c0ad-7692-c087-5a4729274da2/4550752321855_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%88%E3%83%AA%E3%83%83%E3%82%AF%E3%83%8F%E3%83%BC%E3%83%88-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1866102293?i=1866102294&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ハナタバ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/c9/8d/0bc98df9-21cf-7829-4ede-b8984b27db59/mzaf_12591525293852239818.plus.aac.p.m4a",
+   "album": "ハナタバ",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/63/a2/58/63a25883-e0de-55d3-7ca8-bceda240b6b4/859758971120_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%8A%E3%82%BF%E3%83%90/1655050554?i=1655050556&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ヒミツ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e6/50/5c/e6505c2b-8622-82f8-2b8f-aae6d9197df0/mzaf_10947672215342394530.plus.aac.p.m4a",
+   "album": "ヒミツ (feat. 可不)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/61/5a/8a/615a8a9d-c432-b848-8887-fc365a24dc63/859758447922_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%92%E3%83%9F%E3%83%84-feat-%E5%8F%AF%E4%B8%8D/1633216894?i=1633217388&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "フィオーレ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/16/9a/89/169a8946-482d-99bf-cff6-f6ae2f65ae92/mzaf_5393200534534156516.plus.aac.p.m4a",
+   "album": "フィオーレ (feat. 初音ミク & 可不)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/a9/aa/eea9aabb-e2b1-bd2f-c3fa-f8730e3c3feb/3617221771830_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A3%E3%82%AA%E3%83%BC%E3%83%AC-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E5%8F%AF%E4%B8%8D/1704457146?i=1704457147&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "フローレミ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/44/e8/8744e807-c0f7-1009-5caf-9222ec7f749e/mzaf_18263815639988678526.plus.aac.p.m4a",
+   "album": "フローレミ",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/00/57/34/005734df-0097-f3d5-0c0c-10d71bfa6a91/859755536261_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%95%E3%83%AD%E3%83%BC%E3%83%AC%E3%83%9F/1503638693?i=1503638695&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ポシェット",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/84/d3/e784d3dd-ea8f-f2d0-58f6-692e80981ce2/mzaf_2733081056452329280.plus.aac.p.m4a",
+   "album": "ポシェット (feat. 可不)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/07/6a/6a/076a6a6c-ea9f-6712-b9b0-f4d0e9804a46/859759021237_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%9D%E3%82%B7%E3%82%A7%E3%83%83%E3%83%88-feat-%E5%8F%AF%E4%B8%8D/1657094162?i=1657094169&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "マシュマリー",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/9d/38/b09d3814-1060-5e98-8f87-84b61aa0555e/mzaf_5685731898978853123.plus.aac.p.m4a",
+   "album": "マシュマリー",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/1c/04/9d1c04d1-d627-9af4-90b5-6078fdc842fb/859755215838_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%B7%E3%83%A5%E3%83%9E%E3%83%AA%E3%83%BC/1485959786?i=1485959788&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "マジック・メイド",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/a2/1c/cba21c4c-c4fb-1df4-a9db-55422fa7dc95/mzaf_9092562277742904467.plus.aac.p.m4a",
+   "album": "マジック・メイド (feat. 重音テト)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/cc/cd/d1cccd62-3a02-e974-cb25-383e0a7f87c7/4550711833788_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF-%E3%83%A1%E3%82%A4%E3%83%89-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1834900017?i=1834900019&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "マリアナの泡沫",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/b1/10/6eb110a4-ac7d-2d76-16e4-7bfb9f229c27/mzaf_9455218519769853419.plus.aac.p.m4a",
+   "album": "マリアナの泡沫",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/a8/3c/49a83cbf-3644-00f5-46c3-e18978a09ff7/4550759859948_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%AA%E3%82%A2%E3%83%8A%E3%81%AE%E6%B3%A1%E6%B2%AB/6804344525?i=6804344652&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ミステリー",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/9f/fd/e89ffda7-a6d9-078c-0fdc-457f644ffce7/mzaf_17089541410951303588.plus.aac.p.m4a",
+   "album": "ミステリー (feat. 重音テト)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/a4/84/06a4846d-05f9-b54f-c421-12c71af38c4f/4550796070580_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%83%BC-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/6828400695?i=6828400696&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ミュージック",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/91/f5/f291f50d-957c-1e76-6531-ef5cee06c937/mzaf_2804591013127896520.plus.aac.p.m4a",
+   "album": "ミュージック (feat. 可不)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/d8/80/0fd8801c-1ccc-458e-45f9-ec3f7a3fe5b1/4550757656655_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF-feat-%E5%8F%AF%E4%B8%8D/6779974527?i=6779974718&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ミライリフレクト",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/72/0d/2e720df8-4554-b7d2-d53d-8b5767c1f43c/mzaf_12524323282469724873.plus.aac.p.m4a",
+   "album": "ミライリフレクト (feat. 初音ミク)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/0a/74/580a74b6-8377-cb6d-6ab9-daef1f0a1fec/4550796345282_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%AA%E3%83%95%E3%83%AC%E3%82%AF%E3%83%88-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/6831499065?i=6831499066&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "モーメント",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/89/c1/0789c129-adea-8961-241e-5612f1fe9071/mzaf_4464683420575472697.plus.aac.p.m4a",
+   "album": "モーメント",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/23/22/a3/2322a38d-9cc4-035e-3020-fe2894d747b1/859754126609_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%BC%E3%83%A1%E3%83%B3%E3%83%88/1394354703?i=1394354707&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ラピスラズリ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/96/66/89966602-7920-db5d-a503-e6b58239f798/mzaf_5255219767980796478.plus.aac.p.m4a",
+   "album": "ラピスラズリ",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/34/c9/59/34c959c7-1137-c9a0-5a7d-7faa76f7e71b/859756091752_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%94%E3%82%B9%E3%83%A9%E3%82%BA%E3%83%AA/1528930866?i=1528930871&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ラベンダー",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/29/b6/8c29b64e-e604-f9fc-2e9c-60dcfd8001a0/mzaf_15836650060015222452.plus.aac.p.m4a",
+   "album": "ラベンダー (feat. saewool)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/31/a8/a531a8ad-7756-1e7c-3ed5-023b5be8ee02/4550710189824_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC-feat-saewool/1822111127?i=1822111129&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ルルージュ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/37/14/b13714ee-614a-05a3-8d1d-1f5e7bae53d4/mzaf_11063825739554561715.plus.aac.p.m4a",
+   "album": "ルルージュ",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/f6/cb/daf6cbf8-d7df-0434-c36a-aa2e5125fa13/859756149576_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%AB%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5/1531059604?i=1531059899&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "ロココ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/aa/8b/34aa8ba5-315b-11cd-38ab-ebe15ebe804d/mzaf_10093859244024076635.plus.aac.p.m4a",
+   "album": "ロココ (feat. 初音ミク)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/dc/33/66/dc3366c9-19c4-2570-65e7-7f1ada48819a/859759216114_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%AD%E3%82%B3%E3%82%B3-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1666776617?i=1666776619&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "今はいいんだよ。",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/60/35/bb6035ac-000d-c494-1314-44ef877a7109/mzaf_5967756126051990222.plus.aac.p.m4a",
+   "album": "今はいいんだよ。 (feat. 可不)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d7/50/af/d750afca-9b14-f5a3-5140-aee97540819c/859759111372_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E4%BB%8A%E3%81%AF%E3%81%84%E3%81%84%E3%82%93%E3%81%A0%E3%82%88-feat-%E5%8F%AF%E4%B8%8D/1661059011?i=1661059013&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "何もない様な",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/84/23/e5842390-c2aa-6cfa-c738-8964b7bf87f4/mzaf_411663315973460624.plus.aac.p.m4a",
+   "album": "何もない様な",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ac/44/78/ac4478fb-d5a6-00d1-f248-fdad3e8c69b9/859755215999_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E4%BD%95%E3%82%82%E3%81%AA%E3%81%84%E6%A7%98%E3%81%AA/1485968159?i=1485968198&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "余熱",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/07/28/1a07280b-d970-af6d-0e2d-5ca1c2d9321c/mzaf_11386917332831436002.plus.aac.p.m4a",
+   "album": "余熱 (feat. 初音ミク)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/00/c6/ac00c616-1361-7538-8bd4-3c05ff02b227/4550710685364_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E4%BD%99%E7%86%B1-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1825279162?i=1825279170&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "光の残り方",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/8c/f3/858cf3d6-236c-5758-3949-ea65d9e94473/mzaf_1264375123501170628.plus.aac.p.m4a",
+   "album": "光の残り方",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/d6/db/ced6db0e-90a9-7f6b-fbca-35c0cfdf4ebc/4550754692373_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%85%89%E3%81%AE%E6%AE%8B%E3%82%8A%E6%96%B9/1887173329?i=1887173334&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "凪と藍空",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/eb/82/7feb8217-dd07-4c3e-ba38-cd5cd2877c4c/mzaf_2307902362211797214.plus.aac.p.m4a",
+   "album": "凪と藍空 (feat. マス)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/2c/18/2a2c18b1-000c-459d-1c8c-5b8cb672feec/4550714439918_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%87%AA%E3%81%A8%E8%97%8D%E7%A9%BA-feat-%E3%83%9E%E3%82%B9/1859184070?i=1859184074&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "劣等哀歌",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/e8/32/09e83211-f9b7-b2c0-4753-d98b17fd0a39/mzaf_2648722044956764240.plus.aac.p.m4a",
+   "album": "劣等哀歌 (feat. 初音ミク & 重音テト)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/ba/c3/9fbac355-57d6-ca78-76f2-5c2105d77814/4571640400346_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%8A%A3%E7%AD%89%E5%93%80%E6%AD%8C-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1778674695?i=1778675183&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "哀の隙間",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/62/55/5f62552f-a6c1-9917-0f07-71d713790bc5/mzaf_15406147025710801427.plus.aac.p.m4a",
+   "album": "哀の隙間",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/27/fa/b5/27fab583-1975-56fc-b4f5-6808ef329164/859755215814_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%93%80%E3%81%AE%E9%9A%99%E9%96%93/1485959389?i=1485959390&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "声の欠片",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/6f/b7/dc6fb792-2161-c389-b1b6-f6538d8ba63d/mzaf_14653306972761392504.plus.aac.p.m4a",
+   "album": "声の欠片 (feat. 月)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/c6/21/a4c62193-52e4-afe5-4413-bfc5867a22f5/4550714789495_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A3%B0%E3%81%AE%E6%AC%A0%E7%89%87-feat-%E6%9C%88/1861751524?i=1861751698&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "夜と幸せ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/8e/53/be8e5322-6398-c3b7-8284-060041a45993/mzaf_4398880237734661582.plus.aac.p.m4a",
+   "album": "夜と幸せ (feat. 詩の出素。)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3f/76/e8/3f76e868-8908-dc61-1348-149b5553ca43/4550707591531_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%9C%E3%81%A8%E5%B9%B8%E3%81%9B-feat-%E8%A9%A9%E3%81%AE%E5%87%BA%E7%B4%A0/1807457339?i=1807457343&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "夜のあいろに",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/34/28/78/34287820-c1a2-4807-678e-ac8a8d4395d9/mzaf_11999684233022213326.plus.aac.p.m4a",
+   "album": "夜のあいろに (feat. 初音ミク)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/16/07/02/160702a3-709f-d316-080b-34337cd9c67b/859759098758_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%9C%E3%81%AE%E3%81%82%E3%81%84%E3%82%8D%E3%81%AB-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1660694325?i=1660694628&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "夜明け前に飛び乗って",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a4/de/54/a4de54fd-fead-b69d-c456-d0e04402c7b4/mzaf_14931997464151080773.plus.aac.p.m4a",
+   "album": "夜明け前に飛び乗って",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7f/6e/90/7f6e905a-fec4-1dc8-52dc-ebe1126b2e58/859755963272_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91%E5%89%8D%E3%81%AB%E9%A3%9B%E3%81%B3%E4%B9%97%E3%81%A3%E3%81%A6/1522112682?i=1522112683&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "夜風に吹かれて口笛を",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/34/04/8a340485-ae28-9f11-82a4-de0733799205/mzaf_9265553643097977824.plus.aac.p.m4a",
+   "album": "夜風に吹かれて口笛を",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/c4/96/83c49622-28ad-0cbb-a08b-b97b2c02aeb0/0198448925679_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%9C%E9%A2%A8%E3%81%AB%E5%90%B9%E3%81%8B%E3%82%8C%E3%81%A6%E5%8F%A3%E7%AC%9B%E3%82%92/1766077247?i=1766077460&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "大丈夫だよ。",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/55/32/5755323b-17a8-365c-d154-8c9f88989380/mzaf_1956123170418239636.plus.aac.p.m4a",
+   "album": "大丈夫だよ。(feat. 可不)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/c7/f6/3cc7f6f8-2e6b-5f32-38db-2320f8b6a3f0/ANTCD-65084.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%A7%E4%B8%88%E5%A4%AB%E3%81%A0%E3%82%88-feat-%E5%8F%AF%E4%B8%8D/1801903399?i=1801903670&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "天使の涙",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/58/4f/84584f76-fa1d-36f2-3e40-3b624e7a3246/mzaf_10479119037507037344.plus.aac.p.m4a",
+   "album": "天使の涙 (feat. 初音ミク)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/7a/df/297adf7c-d81d-a768-edb3-a4a5312b0e45/4550706086540_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%BF%E3%81%AE%E6%B6%99-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1799128992?i=1799128995&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "妄想哀歌",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/6e/f3/526ef3fa-70ba-7870-8129-12e2602bbf9a/mzaf_1867906286087608717.plus.aac.p.m4a",
+   "album": "妄想哀歌 (feat. 初音ミク & 可不)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/40/2f/8b/402f8b4f-cef7-7134-44f8-1a9397306989/859759826290_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A6%84%E6%83%B3%E5%93%80%E6%AD%8C-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E5%8F%AF%E4%B8%8D/1692131070?i=1692131076&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "始点前夕暮れ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/95/95/9e/95959e5f-27c7-4cfc-9265-b49146b9e423/mzaf_10854733035532110764.plus.aac.p.m4a",
+   "album": "始点前夕暮れ (feat. 初音ミク)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/25/b4/7e/25b47e0b-ecbb-c4c3-02bb-61c02359b013/3617222199800_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A7%8B%E7%82%B9%E5%89%8D%E5%A4%95%E6%9A%AE%E3%82%8C-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1719395285?i=1719395486&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "宝石のエチュード",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/01/79/13017963-6a50-bdde-9492-fb5bf5e4ca6e/mzaf_2731518217048500894.plus.aac.p.m4a",
+   "album": "宝石のエチュード",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/21/f3/0721f324-b43c-2668-0324-c2b49e11fc56/4550759860005_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%AE%9D%E7%9F%B3%E3%81%AE%E3%82%A8%E3%83%81%E3%83%A5%E3%83%BC%E3%83%89/6804344643?i=6804344646&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "微熱のリリック",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/2a/bb/782abb39-2cb9-d4e8-b5f4-fcaf1a1458d4/mzaf_6131471882749284745.plus.aac.p.m4a",
+   "album": "微熱のリリック (feat. 重音テト)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/b4/37/e2b43733-1314-f34b-d281-04fae532eb02/0198448658249_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%BE%AE%E7%86%B1%E3%81%AE%E3%83%AA%E3%83%AA%E3%83%83%E3%82%AF-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1756557675?i=1756557812&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "心を刺す言葉だけ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/65/a0/5a65a0bc-68a3-6543-a602-4a8ec05102f8/mzaf_2086076106283256103.plus.aac.p.m4a",
+   "album": "心を刺す言葉だけ (feat. 初音ミク & 可不)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6e/5b/05/6e5b056d-28a2-356e-a436-813624cabe16/3617222006603_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%BF%83%E3%82%92%E5%88%BA%E3%81%99%E8%A8%80%E8%91%89%E3%81%A0%E3%81%91-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E5%8F%AF%E4%B8%8D/1712377678?i=1712377689&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "恋しくなったら手を叩こう",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/f3/04/7cf30432-fdf2-59c3-44a0-d14f9879a69a/mzaf_2542655354724278299.plus.aac.p.m4a",
+   "album": "恋しくなったら手を叩こう (feat. 重音テト)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/32/61/223261a4-f822-4cfe-2044-439367e17b55/4550709551113_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%97%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89%E6%89%8B%E3%82%92%E5%8F%A9%E3%81%93%E3%81%86-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1818515186?i=1818515187&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "息をするだけ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/07/d1/11/07d111eb-7247-46ce-dbec-a4c920c98c78/mzaf_12697011720819917452.plus.aac.p.m4a",
+   "album": "息をするだけ (feat. 可不)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/86/d1/23/86d12325-8f90-abe7-854a-cfeea9c9772c/859759999161_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%81%AF%E3%82%92%E3%81%99%E3%82%8B%E3%81%A0%E3%81%91-feat-%E5%8F%AF%E4%B8%8D/1698871704?i=1698871706&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "愛されたいって願ってる",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/6a/cd/186acd29-5e57-31be-eff9-075611cf7bc5/mzaf_15487665727197164632.plus.aac.p.m4a",
+   "album": "愛されたいって願ってる",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/46/d9/2246d9f8-9467-c781-d88a-d92ac8cf0c3b/4550711683765_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%95%E3%82%8C%E3%81%9F%E3%81%84%E3%81%A3%E3%81%A6%E9%A1%98%E3%81%A3%E3%81%A6%E3%82%8B/1833864586?i=1833864587&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "愛してランデブー",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/a3/6e/45a36eae-1616-149d-eb2f-3a17596346e1/mzaf_13729065871193436842.plus.aac.p.m4a",
+   "album": "愛してランデブー (feat. 初音ミク)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/1e/29/1a1e29f6-1907-8323-eea5-9bbf364db3f0/4550710914273_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%97%E3%81%A6%E3%83%A9%E3%83%B3%E3%83%87%E3%83%96%E3%83%BC-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1827163749?i=1827163752&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "愛し愛",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/34/6d/70/346d70e3-bbdd-c50d-9fb5-33833c63ff57/mzaf_5142494866077832364.plus.aac.p.m4a",
+   "album": "愛し愛 (feat. 初音ミク & 可不)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2b/51/c5/2b51c5b2-e2ad-372d-2026-ecf987e98e10/3617222425398_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%97%E6%84%9B-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E5%8F%AF%E4%B8%8D/1725779509?i=1725779687&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "愛するように",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/73/97/ca739780-647c-6f0b-e776-2feb5d9cb367/mzaf_4643051037494275304.plus.aac.p.m4a",
+   "album": "愛するように",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a9/59/ba/a959ba57-d957-7fa8-89f9-376459438ef9/PA00111699_0_160462_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%99%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB/1665511917?i=1665511919&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "星の対話",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/b2/69/f6b26903-f454-206f-ddc4-5fe58dc8c7c2/mzaf_9763055697026502502.plus.aac.p.m4a",
+   "album": "MIMI 10th Anniversary Album",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/6e/ad/616ead9b-6424-8ce9-079a-45216c556d66/4580879016396.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%98%9F%E3%81%AE%E5%AF%BE%E8%A9%B1/6775757827?i=6775758416&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "星恋歌",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/c0/1d/c1c01d88-7379-b311-96c5-1f8796af5364/mzaf_6713679273010494767.plus.aac.p.m4a",
+   "album": "星恋歌 (feat. 初音ミク)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/01/82/110182a7-7e6e-dc51-2a3e-1ba68cd99a8d/4571640473821_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%98%9F%E6%81%8B%E6%AD%8C-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1781205785?i=1781205996&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "星涙哀歌",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/df/e4/60dfe476-e09f-c4f8-816d-79f6bdce2ef6/mzaf_15589039060896323730.plus.aac.p.m4a",
+   "album": "よるつむぎ",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/1b/10/f51b1064-4910-2af5-df70-8a061e7fe3f5/ANTCD-50835.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%98%9F%E6%B6%99%E5%93%80%E6%AD%8C/1719924552?i=1719924559&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "星降るココロ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/c1/4e/1ac14ea5-3eed-578b-14a3-9e8267422f4f/mzaf_9264849959635166609.plus.aac.p.m4a",
+   "album": "星降るココロ (feat. 初音ミク)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/27/31/ca27311f-2d17-834d-0550-82d303335867/0198448660327_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%98%9F%E9%99%8D%E3%82%8B%E3%82%B3%E3%82%B3%E3%83%AD-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1756683691?i=1756683697&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "月夜",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/b6/ad/73b6adad-a4cf-9aac-54ff-13eb8683970a/mzaf_2808940403273152900.plus.aac.p.m4a",
+   "album": "月夜 (feat. 宵)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/a3/1c/22a31c22-ca21-e18a-4b38-978ba39f57d1/4550755708967_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%9C%88%E5%A4%9C-feat-%E5%AE%B5/1895092534?i=6762949605&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "柔く、ほどいて",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/d5/bb/fcd5bb2e-f278-edfd-84f4-b50581e9216d/mzaf_5791813874798884152.plus.aac.p.m4a",
+   "album": "柔く、ほどいて (feat. 初音ミク & 重音テト)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/b6/05/edb60534-b4d5-a0b1-d2d7-952ad03c381e/4550753268319_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%9F%94%E3%81%8F-%E3%81%BB%E3%81%A9%E3%81%84%E3%81%A6-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1876223836?i=1876224205&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "桜の戦略",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/1e/77/f81e773c-a41d-1ebd-1b34-20a40df7db9e/mzaf_15083510306760448995.plus.aac.p.m4a",
+   "album": "桜の戦略 (feat. マス)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/b1/3a/a6b13a48-9fac-ef9a-15d2-f349cad83055/4550708317291_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%A1%9C%E3%81%AE%E6%88%A6%E7%95%A5-feat-%E3%83%9E%E3%82%B9/1811762295?i=1811762297&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "水彩哀歌",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/f0/ee/91f0eef7-fc56-58ba-31c8-604a4af35b5a/mzaf_10034850672989296520.plus.aac.p.m4a",
+   "album": "MIMI 10th Anniversary Album",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/6e/ad/616ead9b-6424-8ce9-079a-45216c556d66/4580879016396.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B0%B4%E5%BD%A9%E5%93%80%E6%AD%8C/6775757827?i=6775758410&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "水流音楽",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/08/43/3c084303-55cf-a25b-1e77-0751228536e6/mzaf_13737887558807593547.plus.aac.p.m4a",
+   "album": "よるつむぎ",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/1b/10/f51b1064-4910-2af5-df70-8a061e7fe3f5/ANTCD-50835.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B0%B4%E6%B5%81%E9%9F%B3%E6%A5%BD/1719924552?i=1719924563&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "水音とカーテン",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6b/4b/aa/6b4baaac-ae0a-bb8d-a9a8-6e062b89e443/mzaf_8582184566510594770.plus.aac.p.m4a",
+   "album": "水音とカーテン",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ad/76/ba/ad76ba14-18cf-5fef-8173-f35bf450fe7d/859755215937_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B0%B4%E9%9F%B3%E3%81%A8%E3%82%AB%E3%83%BC%E3%83%86%E3%83%B3/1485967604?i=1485967606&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "氷点夏",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/fa/fd/3ffafd9d-ba70-6a5b-610c-c607224d507d/mzaf_985667352332041819.plus.aac.p.m4a",
+   "album": "MIMI 10th Anniversary Album",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/6e/ad/616ead9b-6424-8ce9-079a-45216c556d66/4580879016396.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B0%B7%E7%82%B9%E5%A4%8F/6775757827?i=6775758411&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "海辺の電話ボックス",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/01/ff/4401ffa0-100c-2e4c-30ec-1de9d90aa43b/mzaf_11417645995241096647.plus.aac.p.m4a",
+   "album": "海辺の電話ボックス (feat. 音街ウナ)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/9f/e0/f29fe0d4-ea79-0fff-e92a-e67e909dd25b/4550713316975_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B5%B7%E8%BE%BA%E3%81%AE%E9%9B%BB%E8%A9%B1%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9-feat-%E9%9F%B3%E8%A1%97%E3%82%A6%E3%83%8A/1848545625?i=1848545628&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "淡さと微睡む",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/09/81/1b0981cc-3e9f-fee9-a37c-a5b8689cd031/mzaf_2040963335142643273.plus.aac.p.m4a",
+   "album": "よるつむぎ",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/1b/10/f51b1064-4910-2af5-df70-8a061e7fe3f5/ANTCD-50835.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B7%A1%E3%81%95%E3%81%A8%E5%BE%AE%E7%9D%A1%E3%82%80/1719924552?i=1719924554&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "痛いの痛いの飛んでいけっ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/64/d1/fb64d1f2-d7eb-b25a-71e5-3c8ac2bccc0c/mzaf_1414061724062158874.plus.aac.p.m4a",
+   "album": "痛いの痛いの飛んでいけっ (feat. saewool)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/ee/e9/30eee9c6-5641-abb7-9292-4d07c72acac9/4550713475108_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%97%9B%E3%81%84%E3%81%AE%E7%97%9B%E3%81%84%E3%81%AE%E9%A3%9B%E3%82%93%E3%81%A7%E3%81%84%E3%81%91%E3%81%A3-feat-saewool/1851144058?i=1851144062&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "私、日常",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/8c/8a/d98c8a2b-ff8b-7f44-6e72-f44a71593d91/mzaf_8920506282323743056.plus.aac.p.m4a",
+   "album": "私、日常 (feat. 町田ちま)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/c7/ea/12c7ea2c-adf9-3643-8924-dc4e06b7103e/4550795066140_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%A7%81-%E6%97%A5%E5%B8%B8-feat-%E7%94%BA%E7%94%B0%E3%81%A1%E3%81%BE/6817682323?i=6817682330&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "花びら哀歌",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/1b/28/631b289b-6677-3b2d-209c-6ad04916aa8e/mzaf_8138025448535453068.plus.aac.p.m4a",
+   "album": "花びら哀歌 (feat. 重音テト)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/52/3f/4b523f2a-b374-023e-c7d0-de314e5a8834/4550753671775_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%8A%B1%E3%81%B3%E3%82%89%E5%93%80%E6%AD%8C-feat-%E9%87%8D%E9%9F%B3%E3%83%86%E3%83%88/1879033679?i=1879033681&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "茜の鼓動",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/9d/72/849d729f-b6a3-80fe-698b-aa71581ab721/mzaf_674497549484297439.plus.aac.p.m4a",
+   "album": "茜の鼓動 (feat. 初音ミク)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/cd/40/a6cd406a-3268-134e-b514-fc021f628776/4571640197499_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%8C%9C%E3%81%AE%E9%BC%93%E5%8B%95-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF/1773017080?i=1773017086&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "解答",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/01/58/85015855-bda0-0d23-f0d6-bef4a410f22a/mzaf_2613585726283916384.plus.aac.p.m4a",
+   "album": "解答 (feat. わん子)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/4a/80/134a80d5-fd10-419b-e034-b6aed5b3a700/0198448369886_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%A7%A3%E7%AD%94-feat-%E3%82%8F%E3%82%93%E5%AD%90/1746004897?i=1746004900&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "触れていたいだけ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/18/8c/5b188cb0-e1cf-afa4-c8d5-c32355f5c510/mzaf_9717448344944631690.plus.aac.p.m4a",
+   "album": "触れていたいだけ (feat. 月)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/df/52/09df52bf-a66d-a7dd-ead3-2cfffdc8f301/0198448019132_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%A7%A6%E3%82%8C%E3%81%A6%E3%81%84%E3%81%9F%E3%81%84%E3%81%A0%E3%81%91-feat-%E6%9C%88/1735205638?i=1735205642&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "透明夏",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/6a/bf/9b/6abf9b7e-91c9-e68b-9e70-1881746d6e5c/mzaf_7760190190131596640.plus.aac.p.m4a",
+   "album": "透明夏",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ce/6f/c7/ce6fc7f9-a84c-054e-d292-d1a9306e000b/859758884109_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%80%8F%E6%98%8E%E5%A4%8F/1651187436?i=1651187437&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "遠く夢の奥",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/21/5c/15215c16-fb9e-e5e6-9c43-bd6c36d51d7e/mzaf_17350770861382778702.plus.aac.p.m4a",
+   "album": "よるつむぎ",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/1b/10/f51b1064-4910-2af5-df70-8a061e7fe3f5/ANTCD-50835.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%81%A0%E3%81%8F%E5%A4%A2%E3%81%AE%E5%A5%A5/1719924552?i=1719924566&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "静寂に咲く",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7a/ba/29/7aba296f-08bf-45a7-052b-6c736e24a8a5/mzaf_4038692340015416898.plus.aac.p.m4a",
+   "album": "静寂に咲く",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/d7/d9/ddd7d93c-6998-af3a-072f-64c7e204a838/859755216156_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9D%99%E5%AF%82%E3%81%AB%E5%92%B2%E3%81%8F/1485987182?i=1485987185&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "音の灯火",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/e7/f4/4ae7f4e4-1cc7-53bf-da4c-62a3699cf831/mzaf_9461504876349866519.plus.aac.p.m4a",
+   "album": "音の灯火 (feat. 詩の出素。)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/00/0f/28000f2c-fe50-bc95-875c-1d8694a25bae/0198448822831_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9F%B3%E3%81%AE%E7%81%AF%E7%81%AB-feat-%E8%A9%A9%E3%81%AE%E5%87%BA%E7%B4%A0/1762342980?i=1762343089&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "頂戴な",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/e1/b1/a4e1b1dd-be79-f776-d786-10ea34631ce1/mzaf_11288196247043951761.plus.aac.p.m4a",
+   "album": "頂戴な (feat. 沖石)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f0/17/15/f0171518-9795-170f-83ff-629ed5e011dc/3617222462034_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%A0%82%E6%88%B4%E3%81%AA-feat-%E6%B2%96%E7%9F%B3/1727292201?i=1727292205&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "風の名前",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/d8/31/a2d831b6-5e00-80cc-37be-f5bece8931e9/mzaf_2776535462232237983.plus.aac.p.m4a",
+   "album": "風の名前 (feat. ヰ世界情緒)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/2b/59/032b5950-1344-08f8-4e5d-be2ad3cafd35/4550795527801_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E5%90%8D%E5%89%8D-feat-%E3%83%B0%E4%B8%96%E7%95%8C%E6%83%85%E7%B7%92/6821958199?i=6821958204&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "風鈴歌",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/c4/16/0a/c4160aec-95df-5e37-5666-89f3821e1701/mzaf_8020556225939773844.plus.aac.p.m4a",
+   "album": "風鈴歌",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/47/ab/48/47ab4812-5a3c-266d-b9fa-b515605a7276/859758527631_cover.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%A2%A8%E9%88%B4%E6%AD%8C/1637317370?i=1637317379&uo=4"
+  },
+  {
+   "artist": "mimi",
+   "title": "魔法に照らされたアンコール",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/3e/dd/f03eddce-eaef-f935-9955-becd4e0c07cc/mzaf_1672294582276452568.plus.aac.p.m4a",
+   "album": "CHUNITHM X-VERSE ORIGINAL SOUND TRACK",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/92/ed/d692ed59-705a-c1b6-6179-a14e0a9cff85/4550757579022_cover.png/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%AD%94%E6%B3%95%E3%81%AB%E7%85%A7%E3%82%89%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB-feat-wawa/6779233942?i=6779236003&uo=4"
+  },
+  {
    "artist": "miku",
    "title": "テレパシ",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/a7/d1/16a7d1df-3427-5b38-408a-aa65937b3a11/mzaf_2372826075664197843.plus.aac.p.m4a",
@@ -2151,6 +3289,7 @@
  "noPreview": {
   "yorushika": [],
   "reona": [],
+  "mimi": [],
   "miku": []
  }
 }

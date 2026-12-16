@@ -29,6 +29,14 @@ ARTISTS = [
         "itunes": {1401871894: "", 1401871891: "神崎エルザ starring ReoNa"},
         "exclude": set(),
     },
+    {
+        "id": "mimi", "name": "MIMI", "search": "MIMI",
+        "itunes": {1394342594: ""},
+        # 曲名裡的 (feat. 歌手)、[Cover]、remake 等標記拿掉，同曲不同歌手版本合併成一首（用最早的）
+        "strip": r"\s*\((feat\.|with)[^()]*\)|\s*\[(Cover|vocaloid ver\.)\]|\s+remake",
+        # 只有翻唱版、不是 MIMI 自己的歌
+        "exclude": {"消えない温度", "透明夜", "おやすみ泣き声、さよなら歌姫"},
+    },
     # 自訂歌單：從 YouTube 歌單挑出的初音ミク歌曲，逐首指定要用的原版（見 miku_list.json）
     {"id": "miku", "name": "初音ミク", "list": "miku_list.json"},
 ]
@@ -56,6 +64,14 @@ def base_title(name):
     return unicodedata.normalize("NFC", name)
 
 
+def clean(a, name):
+    if a.get("strip"):
+        prev = None
+        while prev != name:
+            prev, name = name, re.sub(rf"({a['strip']})\s*$", "", name, flags=re.I).strip()
+    return base_title(name)
+
+
 def build_artist(a):
     urls = [f"https://itunes.apple.com/lookup?id={i}&country={COUNTRY}&entity=song&limit=200" for i in a["itunes"]]
     urls.append("https://itunes.apple.com/search?" + urllib.parse.urlencode(
@@ -67,7 +83,7 @@ def build_artist(a):
 
     groups = {}
     for t in tracks:
-        groups.setdefault(base_title(t["trackName"]), []).append(t)
+        groups.setdefault(clean(a, t["trackName"]), []).append(t)
 
     songs, no_preview, excluded = [], [], []
     for title, ts in sorted(groups.items()):
@@ -79,7 +95,7 @@ def build_artist(a):
             no_preview.append(title)
             continue
         # 優先：原名的錄音室版本 → 不是現場/伴奏/TV 版 → 最早發行
-        with_prev.sort(key=lambda t: (t["trackName"] != title,
+        with_prev.sort(key=lambda t: (clean(a, re.sub(VERSION_TAIL, "", t["trackName"])) != title if a.get("strip") else t["trackName"] != title,
                                       bool(AVOID.search(t["trackName"])) or bool(AVOID.search(t.get("collectionName", ""))),
                                       t.get("releaseDate", "")[:10],
                                       title not in t.get("collectionName", "")))  # 同一天時優先用該曲的單曲

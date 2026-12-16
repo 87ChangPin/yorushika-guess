@@ -54,7 +54,7 @@ fetch("songs.json", { cache: "no-cache" })
   });
 
 /* ---------- 設定畫面 ---------- */
-const DOT = { yorushika: "#8ec5e6", reona: "#e6a3b8", miku: "#7fd6c8", all: "#f1dea0" };
+const DOT = { yorushika: "#8ec5e6", reona: "#e6a3b8", miku: "#7fd6c8", mimi: "#c9b6ef", all: "#f1dea0" };
 function buildMenu(artists) {
   const items = artists.map((a) => ({ id: a.id, name: a.name, n: SONGS.filter((x) => x.artist === a.id).length }));
   items.push({ id: "all", name: "全部混合", n: SONGS.length });
@@ -297,7 +297,7 @@ el.form.addEventListener("submit", (e) => {
   const match = picked && picked.key === q ? picked
     : POOL.find((s) => s.id === round[idx].id && s.key === q) || POOL.find((s) => s.key === q);
   if (!match) { el.msg.textContent = "清單裡沒有這首，請從建議清單選一首。"; openSuggest(); return; }
-  const correct = match.id === round[idx].id || (match.key === round[idx].key && !picked);
+  const correct = match.key === round[idx].key; // 同名歌（不同歌手的同一首）都算對
   finish(correct ? "ok" : "bad", match.title + (artist === "all" ? `（${ARTIST_NAME[match.artist]}）` : ""));
 });
 el.skipBtn.addEventListener("click", () => {
