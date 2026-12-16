@@ -6,7 +6,7 @@ const STEPS = [0.1, 0.5, 1, 2, 4, 8, 15, 30];
 const $ = (id) => document.getElementById(id);
 const el = {
   setup: $("setup"), game: $("game"), result: $("result"), counter: $("counter"),
-  chips: $("countChips"), countInput: $("countInput"), poolInfo: $("poolInfo"), startBtn: $("startBtn"),
+  artistChips: $("artistChips"), chips: $("countChips"), countInput: $("countInput"), poolInfo: $("poolInfo"), startBtn: $("startBtn"),
   playBtn: $("playBtn"), clipLabel: $("clipLabel"), bar: $("bar"), extendBtn: $("extendBtn"),
   form: $("guessForm"), input: $("guessInput"), suggest: $("suggest"), msg: $("msg"),
   skipBtn: $("skipBtn"), submitBtn: $("submitBtn"),
@@ -16,7 +16,10 @@ const el = {
   history: $("history"), againBtn: $("againBtn"),
 };
 
-let SONGS = [];
+let SONGS = [];      // 全部歌
+let POOL = [];       // 目前選的歌手的歌（也是歌名清單）
+let ARTIST_NAME = {};
+let artist = "yorushika";
 let round = [];      // 這一輪的歌
 let idx = 0;         // 目前第幾首
 let step = 0;        // 目前片段長度的索引
@@ -38,9 +41,9 @@ function norm(s) {
 fetch("songs.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((data) => {
-    SONGS = data.songs.map((s) => ({ ...s, key: norm(s.title) }));
-    el.countInput.max = SONGS.length;
-    el.poolInfo.textContent = `（共 ${SONGS.length} 首可選）`;
+    data.artists.forEach((a) => (ARTIST_NAME[a.id] = a.name));
+    SONGS = data.songs.map((s) => ({ ...s, key: norm(s.title), id: s.artist + ":" + norm(s.title) }));
+    setArtist(artist);
     el.startBtn.disabled = false;
     el.startBtn.textContent = "開始";
   })
@@ -49,15 +52,28 @@ fetch("songs.json", { cache: "no-cache" })
   });
 
 /* ---------- 設定畫面 ---------- */
+function setArtist(a) {
+  artist = a;
+  [...el.artistChips.children].forEach((c) => c.classList.toggle("on", c.dataset.a === a));
+  POOL = a === "all" ? SONGS : SONGS.filter((s) => s.artist === a);
+  el.countInput.max = POOL.length;
+  el.poolInfo.textContent = `（共 ${POOL.length} 首可選）`;
+  const allChip = el.chips.querySelector('[data-n="all"]');
+  if (allChip.classList.contains("on") || +el.countInput.value > POOL.length) el.countInput.value = POOL.length;
+}
+el.artistChips.addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (b && SONGS.length) setArtist(b.dataset.a);
+});
 el.chips.addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b) return;
   [...el.chips.children].forEach((c) => c.classList.toggle("on", c === b));
-  el.countInput.value = b.dataset.n === "all" ? SONGS.length || 1 : b.dataset.n;
+  el.countInput.value = b.dataset.n === "all" ? POOL.length || 1 : b.dataset.n;
 });
 el.countInput.addEventListener("input", () => {
   [...el.chips.children].forEach((c) => {
-    const n = c.dataset.n === "all" ? SONGS.length : +c.dataset.n;
+    const n = c.dataset.n === "all" ? POOL.length : +c.dataset.n;
     c.classList.toggle("on", n === +el.countInput.value);
   });
 });
@@ -80,8 +96,8 @@ function shuffle(a) {
 
 function startRound() {
   let n = Math.round(+el.countInput.value) || 10;
-  n = Math.max(1, Math.min(SONGS.length, n));
-  round = shuffle([...SONGS]).slice(0, n);
+  n = Math.max(1, Math.min(POOL.length, n));
+  round = shuffle([...POOL]).slice(0, n);
   results = [];
   idx = 0;
   show("game");
@@ -130,6 +146,7 @@ function loadSong() {
   el.reveal.hidden = true;
   el.form.hidden = false;
   el.input.value = "";
+  picked = null;
   el.msg.textContent = "";
   el.extendBtn.hidden = false;
   closeSuggest();
@@ -198,19 +215,20 @@ el.extendBtn.addEventListener("click", () => {
 
 /* ---------- 歌名建議清單 ---------- */
 let sugItems = [];
+let picked = null;   // 從清單點選的歌（同名歌手不同時用來區分）
 let sugAct = -1;
 function openSuggest() {
   const q = norm(el.input.value);
   if (!q) { closeSuggest(); return; }
   const starts = [], has = [];
-  for (const s of SONGS) {
+  for (const s of POOL) {
     if (s.key.startsWith(q)) starts.push(s);
     else if (s.key.includes(q)) has.push(s);
   }
   sugItems = starts.concat(has).slice(0, 12);
   sugAct = sugItems.length ? 0 : -1;
   el.suggest.innerHTML = sugItems.length
-    ? sugItems.map((s, i) => `<li role="option" data-i="${i}"${i === sugAct ? ' class="act"' : ""}>${esc(s.title)}</li>`).join("")
+    ? sugItems.map((s, i) => `<li role="option" data-i="${i}"${i === sugAct ? ' class="act"' : ""}>${esc(s.title)}${artist === "all" ? `<small>${esc(ARTIST_NAME[s.artist])}</small>` : ""}</li>`).join("")
     : `<li class="none" aria-disabled="true">找不到符合的歌名</li>`;
   el.suggest.hidden = false;
 }
@@ -219,11 +237,12 @@ function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;
 function pick(i) {
   if (!sugItems[i]) return;
   el.input.value = sugItems[i].title;
+  picked = sugItems[i];
   closeSuggest();
   el.msg.textContent = "";
 }
 
-el.input.addEventListener("input", () => { el.msg.textContent = ""; openSuggest(); });
+el.input.addEventListener("input", () => { el.msg.textContent = ""; picked = null; openSuggest(); });
 el.input.addEventListener("focus", openSuggest);
 el.input.addEventListener("blur", () => setTimeout(closeSuggest, 150));
 el.input.addEventListener("keydown", (e) => {
@@ -251,9 +270,11 @@ el.form.addEventListener("submit", (e) => {
   if (answered) return;
   const q = norm(el.input.value);
   if (!q) { el.msg.textContent = "請先輸入歌名，或按「跳過」。"; return; }
-  const match = SONGS.find((s) => s.key === q);
+  const match = picked && picked.key === q ? picked
+    : POOL.find((s) => s.id === round[idx].id && s.key === q) || POOL.find((s) => s.key === q);
   if (!match) { el.msg.textContent = "清單裡沒有這首，請從建議清單選一首。"; openSuggest(); return; }
-  finish(match.key === round[idx].key ? "ok" : "bad", match.title);
+  const correct = match.id === round[idx].id || (match.key === round[idx].key && !picked);
+  finish(correct ? "ok" : "bad", match.title + (artist === "all" ? `（${ARTIST_NAME[match.artist]}）` : ""));
 });
 el.skipBtn.addEventListener("click", () => {
   if (answered) return;
@@ -281,7 +302,7 @@ function finish(status, guess) {
   el.verdict.textContent = v[0];
   el.verdict.className = "verdict " + v[1];
   el.revArt.src = song.art;
-  el.revTitle.textContent = song.title;
+  el.revTitle.innerHTML = `${esc(song.title)}<span class="tag">${esc(ARTIST_NAME[song.artist] || "")}</span>`;
   el.revMeta.innerHTML = `${esc(song.album)}${song.year ? "・" + song.year : ""}${song.link ? `・<a href="${esc(song.link)}" target="_blank" rel="noopener">Apple Music</a>` : ""}`;
   el.revGuess.textContent = status === "bad" ? `你猜：${guess}` : status === "ok" ? `聽了 ${fmt(STEPS[step])} 秒就猜到` : "";
   el.fullBtn.hidden = status === "error";
@@ -294,6 +315,7 @@ el.fullBtn.addEventListener("click", () => {
   if (el.playBtn.classList.contains("playing")) stop(); else play(30);
 });
 el.nextBtn.addEventListener("click", () => {
+  if (!answered) return;
   idx++;
   if (idx < round.length) loadSong(); else showResult();
 });

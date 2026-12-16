@@ -1,6 +1,17 @@
 {
+ "artists": [
+  {
+   "id": "yorushika",
+   "name": "ヨルシカ"
+  },
+  {
+   "id": "reona",
+   "name": "ReoNa"
+  }
+ ],
  "songs": [
   {
+   "artist": "yorushika",
    "title": "451",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/92/f4/cc92f4c7-e905-b48d-2f9a-63a5ec99bbfd/mzaf_7538499066511587089.plus.aac.p.m4a",
    "album": "451",
@@ -9,6 +20,7 @@
    "link": "https://music.apple.com/jp/album/451/1674121396?i=1674121465&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "あの夏に咲け",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/35/b2/0435b233-37dc-0c0e-34dc-b6425d78b118/mzaf_9494369467984655938.plus.aac.p.m4a",
    "album": "夏草が邪魔をする",
@@ -17,6 +29,7 @@
    "link": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E5%A4%8F%E3%81%AB%E5%92%B2%E3%81%91/1648881903?i=1648882056&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "あぶく",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/87/c8/cf87c8e6-c284-384b-5d20-cff5281e808e/mzaf_15186015849231403211.plus.aac.p.m4a",
    "album": "あぶく",
@@ -25,6 +38,7 @@
    "link": "https://music.apple.com/jp/album/%E3%81%82%E3%81%B6%E3%81%8F/1889425900?i=1889425904&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "いさな",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/a5/3a/73a53a6e-6ac5-8385-5127-efdcbf31f99b/mzaf_4628561337520908646.plus.aac.p.m4a",
    "album": "幻燈",
@@ -33,6 +47,7 @@
    "link": "https://music.apple.com/jp/album/%E3%81%84%E3%81%95%E3%81%AA/6781645642?i=6781645787&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "うめき",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/f5/bd/e3f5bd1f-ee12-bccd-3403-19d54ef805e6/mzaf_6935234387085786607.plus.aac.p.m4a",
    "album": "二人称",
@@ -41,6 +56,7 @@
    "link": "https://music.apple.com/jp/album/%E3%81%86%E3%82%81%E3%81%8D/1876728371?i=1876728679&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "さよならモルテン",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/63/97/8b639730-a662-fa72-a92c-8c7c9810a272/mzaf_3080781545733592269.plus.aac.p.m4a",
    "album": "幻燈",
@@ -49,6 +65,7 @@
    "link": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%83%A2%E3%83%AB%E3%83%86%E3%83%B3/6781645642?i=6781645783&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "ただ君に晴れ",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/b4/94/49b49497-3ae8-51f1-52d3-1868b1817f6f/mzaf_9099826496007249015.plus.aac.p.m4a",
    "album": "負け犬にアンコールはいらない",
@@ -57,6 +74,7 @@
    "link": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E5%90%9B%E3%81%AB%E6%99%B4%E3%82%8C/1648875799?i=1648876333&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "だから僕は音楽を辞めた",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/af/c7/9dafc7cc-f128-3eeb-ecf1-856c8a1710ef/mzaf_5355670438520538794.plus.aac.p.m4a",
    "album": "だから僕は音楽を辞めた",
@@ -65,6 +83,7 @@
    "link": "https://music.apple.com/jp/album/%E3%81%A0%E3%81%8B%E3%82%89%E5%83%95%E3%81%AF%E9%9F%B3%E6%A5%BD%E3%82%92%E8%BE%9E%E3%82%81%E3%81%9F/1648876058?i=1648877323&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "へび",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/fd/1b/0dfd1b65-b588-d828-6bde-994915ce1ee5/mzaf_12556962805656230774.plus.aac.p.m4a",
    "album": "へび",
@@ -73,14 +92,16 @@
    "link": "https://music.apple.com/jp/album/%E3%81%B8%E3%81%B3/1787471125?i=1787471129&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "アポリア",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/87/88/09878851-f663-6dda-80f2-a9451895684d/mzaf_1125321615361191982.plus.aac.p.m4a",
-   "album": "二人称",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/c8/92/14c89274-425d-a602-d5ad-4ad4dc70e5cc/mzaf_12524411712770034831.plus.aac.p.m4a",
+   "album": "アポリア",
    "year": "2026",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%9D%E3%83%AA%E3%82%A2/1876728371?i=1876728676&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/5e/0e/975e0e7c-53df-4149-de67-2ef87447da51/24UM1IM02716.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%9D%E3%83%AA%E3%82%A2/1770905294?i=1770905295&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "アルジャーノン",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/ea/24/d4ea24d2-6625-fee8-c858-0641611a82ca/mzaf_15107998680566141022.plus.aac.p.m4a",
    "album": "アルジャーノン",
@@ -89,6 +110,7 @@
    "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8E%E3%83%B3/1674467565?i=1674467776&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "エイミー",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/69/a6/1969a68e-0c0b-86ca-d67c-f3843a43a13c/mzaf_16615250745097415157.plus.aac.p.m4a",
    "album": "エルマ",
@@ -97,6 +119,7 @@
    "link": "https://music.apple.com/jp/album/%E3%82%A8%E3%82%A4%E3%83%9F%E3%83%BC/1474061924?i=1474062398&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "エルマ",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/2d/72/e82d7252-5b91-b89b-4660-6863fab11339/mzaf_4028463421389609710.plus.aac.p.m4a",
    "album": "だから僕は音楽を辞めた",
@@ -105,6 +128,7 @@
    "link": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%AB%E3%83%9E/1648876058?i=1648877308&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "カトレア",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/5b/6e/1e5b6e0c-2d0c-b6f7-e719-1301787ba313/mzaf_5827553432330820482.plus.aac.p.m4a",
    "album": "夏草が邪魔をする",
@@ -113,6 +137,7 @@
    "link": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%88%E3%83%AC%E3%82%A2/1648881903?i=1648882052&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "チノカテ",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/41/ad/2141ad33-f962-8a38-b0c7-f2cd8f24446b/mzaf_3516160766053326928.plus.aac.p.m4a",
    "album": "チノカテ",
@@ -121,6 +146,7 @@
    "link": "https://music.apple.com/jp/album/%E3%83%81%E3%83%8E%E3%82%AB%E3%83%86/1674468457?i=1674468458&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "テレパス",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/b1/ac/e5b1ac2d-23ed-cd02-88a7-393df36c2fd7/mzaf_5588159207644365820.plus.aac.p.m4a",
    "album": "テレパス",
@@ -129,6 +155,7 @@
    "link": "https://music.apple.com/jp/album/%E3%83%86%E3%83%AC%E3%83%91%E3%82%B9/1660547751?i=1660547756&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "ノーチラス",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/b4/85/3cb485be-0595-16d7-9d61-00d50d429253/mzaf_1631436041911779777.plus.aac.p.m4a",
    "album": "エルマ",
@@ -137,6 +164,7 @@
    "link": "https://music.apple.com/jp/album/%E3%83%8E%E3%83%BC%E3%83%81%E3%83%A9%E3%82%B9/1474061924?i=1474062410&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "パドドゥ",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/96/fc/7396fc2e-ca1b-57f4-8cd0-a883e3837f6c/mzaf_12285892676557505472.plus.aac.p.m4a",
    "album": "幻燈",
@@ -145,14 +173,16 @@
    "link": "https://music.apple.com/jp/album/%E3%83%91%E3%83%89%E3%83%89%E3%82%A5/6781645642?i=6781645777&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "パレード",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/3f/d2/d73fd266-53e3-0c17-0675-27783577d518/mzaf_13681067469223713786.plus.aac.p.m4a",
-   "album": "だから僕は音楽を辞めた",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/67/e9/4867e956-e8ba-8a1e-2b83-e587b40ecfb9/mzaf_14133059842303870168.plus.aac.p.m4a",
+   "album": "パレード",
    "year": "2019",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89/1648876058?i=1648877301&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/95/8e/a7/958ea732-4756-d272-5197-9a409f9c6c55/PA00075651_0_91208_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89/1672216776?i=1672216854&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "ヒッチコック",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/f4/33/cff433fa-3554-1591-94cf-ae1851c414e7/mzaf_2032804188601176898.plus.aac.p.m4a",
    "album": "負け犬にアンコールはいらない",
@@ -161,6 +191,7 @@
    "link": "https://music.apple.com/jp/album/%E3%83%92%E3%83%83%E3%83%81%E3%82%B3%E3%83%83%E3%82%AF/1648875799?i=1648876084&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "ブレーメン",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/56/48/665648d3-3093-a540-7d27-1e0b073b243e/mzaf_10788175564623963261.plus.aac.p.m4a",
    "album": "ブレーメン",
@@ -169,14 +200,16 @@
    "link": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AC%E3%83%BC%E3%83%A1%E3%83%B3/1674468252?i=1674468254&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "プレイシック",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/8e/60/948e6024-6be7-7692-6c35-6e1e19ec5ad5/mzaf_5061719465439732525.plus.aac.p.m4a",
-   "album": "二人称",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/75/d7/8a75d77a-b326-1c0d-d193-7a7fcd40495d/mzaf_10067610210660450406.plus.aac.p.m4a",
+   "album": "プレイシック",
    "year": "2026",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B7%E3%83%83%E3%82%AF/1876728371?i=1876728648&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bd/db/44/bddb441a-b4ca-8315-33b7-37b762c141e6/25UM1IM87422.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AC%E3%82%A4%E3%82%B7%E3%83%83%E3%82%AF/1859572435?i=1859572448&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "ポスト春",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/11/e0/8811e05d-ea18-285c-fae0-d443f383e01e/mzaf_17056868936981967344.plus.aac.p.m4a",
    "album": "二人称",
@@ -185,6 +218,7 @@
    "link": "https://music.apple.com/jp/album/%E3%83%9D%E3%82%B9%E3%83%88%E6%98%A5/1876728371?i=1876728649&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "ルバート",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/48/c7/5a48c7df-feca-e4fc-c498-1228edd33423/mzaf_8266670790582256574.plus.aac.p.m4a",
    "album": "ルバート",
@@ -193,6 +227,7 @@
    "link": "https://music.apple.com/jp/album/%E3%83%AB%E3%83%90%E3%83%BC%E3%83%88/1745658499?i=1745658505&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "レプリカント",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/75/a3/4875a349-9e5b-8396-ba7a-30efbce7b623/mzaf_16319407854957703867.plus.aac.p.m4a",
    "album": "盗作",
@@ -201,6 +236,7 @@
    "link": "https://music.apple.com/jp/album/%E3%83%AC%E3%83%97%E3%83%AA%E3%82%AB%E3%83%B3%E3%83%88/1519740112?i=1519740249&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "五月は花緑青の窓辺から",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/44/de/e244de2a-ce3e-2da6-204d-fecd16c6d633/mzaf_9944841624000173195.plus.aac.p.m4a",
    "album": "だから僕は音楽を辞めた",
@@ -209,14 +245,16 @@
    "link": "https://music.apple.com/jp/album/%E4%BA%94%E6%9C%88%E3%81%AF%E8%8A%B1%E7%B7%91%E9%9D%92%E3%81%AE%E7%AA%93%E8%BE%BA%E3%81%8B%E3%82%89/1648876058?i=1648877033&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "修羅",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/e1/32/51e13246-6b1e-7e2b-ce4f-ce4d6e954f97/mzaf_8284327391777117767.plus.aac.p.m4a",
-   "album": "二人称",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/6e/64/8a6e6419-e576-2281-e745-289d9d6d7ec5/mzaf_16551552606245779057.plus.aac.p.m4a",
+   "album": "修羅",
    "year": "2026",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E4%BF%AE%E7%BE%85/1876728371?i=1876728653&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/76/b9/d576b975-c86f-9367-710d-fef077e25157/25UMGIM87424.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E4%BF%AE%E7%BE%85/1827439888?i=1827439890&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "八月、某、月明かり",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/45/5d/fe455d08-8aac-6106-1330-f5ec7835290e/mzaf_6299254588150624588.plus.aac.p.m4a",
    "album": "だから僕は音楽を辞めた",
@@ -225,6 +263,7 @@
    "link": "https://music.apple.com/jp/album/%E5%85%AB%E6%9C%88-%E6%9F%90-%E6%9C%88%E6%98%8E%E3%81%8B%E3%82%8A/1648876058?i=1648876473&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "六月は雨上がりの街を書く",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/71/94/e371949f-1122-a02b-a04f-cb55a9d42912/mzaf_10608958937898265571.plus.aac.p.m4a",
    "album": "だから僕は音楽を辞めた",
@@ -233,6 +272,7 @@
    "link": "https://music.apple.com/jp/album/%E5%85%AD%E6%9C%88%E3%81%AF%E9%9B%A8%E4%B8%8A%E3%81%8C%E3%82%8A%E3%81%AE%E8%A1%97%E3%82%92%E6%9B%B8%E3%81%8F/1648876058?i=1648876753&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "冬眠",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/c8/c3/2fc8c36a-3e29-c063-2bc6-dedf5d4d9d6f/mzaf_12835859531041430204.plus.aac.p.m4a",
    "album": "負け犬にアンコールはいらない",
@@ -241,6 +281,7 @@
    "link": "https://music.apple.com/jp/album/%E5%86%AC%E7%9C%A0/1648875799?i=1648876492&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "前世",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/f3/47/5af34769-0ba4-cd3e-1097-124296af1d50/mzaf_15912382107262704502.plus.aac.p.m4a",
    "album": "負け犬にアンコールはいらない",
@@ -249,6 +290,7 @@
    "link": "https://music.apple.com/jp/album/%E5%89%8D%E4%B8%96/1648875799?i=1648875815&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "創作",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/36/cf/2236cf1e-3d97-7052-ca46-aeb71b5233e2/mzaf_15353379807452923848.plus.aac.p.m4a",
    "album": "創作",
@@ -257,6 +299,7 @@
    "link": "https://music.apple.com/jp/album/%E5%89%B5%E4%BD%9C/1546186120?i=1546186123&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "千鳥",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/1d/e8/171de86a-2b0c-6658-05e0-d2b146131d8f/mzaf_15081834537143067712.plus.aac.p.m4a",
    "album": "二人称",
@@ -265,6 +308,7 @@
    "link": "https://music.apple.com/jp/album/%E5%8D%83%E9%B3%A5/1876728371?i=1876728685&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "又三郎",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/21/98/26219840-cb70-a943-7037-6eb33f1834bf/mzaf_15044822432486070847.plus.aac.p.m4a",
    "album": "又三郎",
@@ -273,6 +317,7 @@
    "link": "https://music.apple.com/jp/album/%E5%8F%88%E4%B8%89%E9%83%8E/1568980595?i=1568980896&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "啄木鳥",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/90/6e/22906e1d-4ba3-b74e-5048-cae7bdd8ac2c/mzaf_7763322528086336142.plus.aac.p.m4a",
    "album": "二人称",
@@ -281,6 +326,7 @@
    "link": "https://music.apple.com/jp/album/%E5%95%84%E6%9C%A8%E9%B3%A5/1876728371?i=1876728680&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "嘘月",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/a3/e5/d0a3e540-d5e4-07f3-ab42-92bb7764335c/mzaf_15447935497344980474.plus.aac.p.m4a",
    "album": "創作",
@@ -289,6 +335,7 @@
    "link": "https://music.apple.com/jp/album/%E5%98%98%E6%9C%88/1546186120?i=1546186126&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "声",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/ad/ab/61adab1c-f319-5cd9-c316-6b9d460ffac8/mzaf_18202989325101570894.plus.aac.p.m4a",
    "album": "エルマ",
@@ -297,6 +344,7 @@
    "link": "https://music.apple.com/jp/album/%E5%A3%B0/1474061924?i=1474062397&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "夏、バス停、君を待つ",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/e8/cc/c1e8cca3-7e78-4cb6-4f79-33a90aa15275/mzaf_4974208770371791617.plus.aac.p.m4a",
    "album": "負け犬にアンコールはいらない",
@@ -305,6 +353,7 @@
    "link": "https://music.apple.com/jp/album/%E5%A4%8F-%E3%83%90%E3%82%B9%E5%81%9C-%E5%90%9B%E3%82%92%E5%BE%85%E3%81%A4/1648875799?i=1648876499&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "夏の肖像",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/50/35/bb503595-bec3-18a3-6852-9f27f97d741e/mzaf_8715297373326816534.plus.aac.p.m4a",
    "album": "幻燈",
@@ -313,6 +362,7 @@
    "link": "https://music.apple.com/jp/album/%E5%A4%8F%E3%81%AE%E8%82%96%E5%83%8F/6781645642?i=6781645644&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "夕凪、某、花惑い",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/bf/b1/59bfb157-e292-3422-a32e-da4fa90f6fd0/mzaf_6705747707811839900.plus.aac.p.m4a",
    "album": "エルマ",
@@ -321,6 +371,7 @@
    "link": "https://music.apple.com/jp/album/%E5%A4%95%E5%87%AA-%E6%9F%90-%E8%8A%B1%E6%83%91%E3%81%84/1474061924?i=1474062329&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "夜紛い",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/66/ed/9466edc0-21c0-a038-8b18-2d28f1a0491f/mzaf_6659056323178573008.plus.aac.p.m4a",
    "album": "だから僕は音楽を辞めた",
@@ -329,22 +380,25 @@
    "link": "https://music.apple.com/jp/album/%E5%A4%9C%E7%B4%9B%E3%81%84/1648876058?i=1648877043&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "夜行",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/57/78/38577898-3517-f6bd-cd02-5e75cb869466/mzaf_11171212929845484901.plus.aac.p.m4a",
-   "album": "盗作",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/cc/fb/e8ccfbab-701f-d0cf-24a6-0372ab552860/mzaf_1674512150448729794.plus.aac.p.m4a",
+   "album": "夜行",
    "year": "2020",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E5%A4%9C%E8%A1%8C/1519740112?i=1519740263&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/cc/be/b3ccbe35-f29e-ff30-e845-559ec98c9522/20UMGIM00436.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%9C%E8%A1%8C/1498698109?i=1498698119&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "太陽",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/c7/ae/e2c7ae2f-432d-c0bb-88e2-b6d95697f01a/mzaf_14898616666874138635.plus.aac.p.m4a",
-   "album": "二人称",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/65/11/3465113b-feb0-641c-e831-d57e4a0ade65/mzaf_5891298188795696683.plus.aac.p.m4a",
+   "album": "太陽",
    "year": "2026",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD/1876728371?i=1876728650&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/8b/52/b88b5216-c684-53ad-03ee-1c7cd7276052/24UM1IM11660.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD/1777996537?i=1777996541&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "左右盲",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/16/6e/a1166e98-a5c5-11c6-362f-c1c9c571f4b9/mzaf_7997328139031054305.plus.aac.p.m4a",
    "album": "左右盲",
@@ -353,6 +407,7 @@
    "link": "https://music.apple.com/jp/album/%E5%B7%A6%E5%8F%B3%E7%9B%B2/1674468308?i=1674468314&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "強盗と花束",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/82/39/7182397c-3f28-d8e6-a94c-b782f1755b57/mzaf_16381971497182469342.plus.aac.p.m4a",
    "album": "創作",
@@ -361,6 +416,7 @@
    "link": "https://music.apple.com/jp/album/%E5%BC%B7%E7%9B%97%E3%81%A8%E8%8A%B1%E6%9D%9F/1546186120?i=1546186121&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "心に穴が空いた",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/b5/17/c4b51727-6932-5138-583b-c3bf59542d6b/mzaf_12957591736792324072.plus.aac.p.m4a",
    "album": "心に穴が空いた",
@@ -369,22 +425,25 @@
    "link": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%AB%E7%A9%B4%E3%81%8C%E7%A9%BA%E3%81%84%E3%81%9F/1468222675?i=1468222986&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "忘れてください",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/5a/56/885a5690-4c05-7c00-5ecd-9af393bc8360/mzaf_14110067329900502467.plus.aac.p.m4a",
-   "album": "二人称",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/69/85/8a698564-0762-ba62-fee7-806396e9d5e2/mzaf_3500183063494295170.plus.aac.p.m4a",
+   "album": "忘れてください",
    "year": "2026",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E5%BF%98%E3%82%8C%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/1876728371?i=1876728652&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/17/77/2d1777fe-9f3a-82db-d5a0-24b06f4a6a62/24UMGIM64777.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%BF%98%E3%82%8C%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/1755182641?i=1755182819&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "思想犯",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/19/72/b81972ce-46b5-fe85-78f8-b19e1f79e4cb/mzaf_16086243112451007536.plus.aac.p.m4a",
-   "album": "盗作",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/d5/e7/17d5e71d-7f86-44fc-be75-e6bf85d51369/mzaf_17763947152356019364.plus.aac.p.m4a",
+   "album": "思想犯",
    "year": "2020",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E6%80%9D%E6%83%B3%E7%8A%AF/1519740112?i=1519740257&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/21/bc/0a21bc24-fa85-935f-c782-9d57186eeadf/20UMGIM47216.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%80%9D%E6%83%B3%E7%8A%AF/1518908592?i=1518908593&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "憂、燦々",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/de/1c/3fde1c11-54e1-3725-1e30-74ab517b31ff/mzaf_13063398908290137566.plus.aac.p.m4a",
    "album": "憂、燦々",
@@ -393,6 +452,7 @@
    "link": "https://music.apple.com/jp/album/%E6%86%82-%E7%87%A6%E3%80%85/1763788599?i=1763788608&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "憂一乗",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/c3/58/c3c35809-5275-2e3a-816c-396d10eacea7/mzaf_10356424940940434024.plus.aac.p.m4a",
    "album": "エルマ",
@@ -401,6 +461,7 @@
    "link": "https://music.apple.com/jp/album/%E6%86%82%E4%B8%80%E4%B9%97/1474061924?i=1474061935&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "斜陽",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/ce/6a/2ace6aee-e439-48b7-0305-82c4a863eca4/mzaf_6157365985490152874.plus.aac.p.m4a",
    "album": "斜陽",
@@ -409,6 +470,7 @@
    "link": "https://music.apple.com/jp/album/%E6%96%9C%E9%99%BD/1684164647?i=1684164654&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "早朝、郵便受け",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/e8/59/abe859f7-1c16-db08-aca6-a51a4ccc73e8/mzaf_14651819359413495551.plus.aac.p.m4a",
    "album": "二人称",
@@ -417,22 +479,25 @@
    "link": "https://music.apple.com/jp/album/%E6%97%A9%E6%9C%9D-%E9%83%B5%E4%BE%BF%E5%8F%97%E3%81%91/1876728371?i=1876728642&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "春ひさぎ",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/61/c1/7d61c109-1d2b-4d5a-c9cd-7003f7cf18cf/mzaf_17207780602868599428.plus.aac.p.m4a",
-   "album": "盗作",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/e0/79/94e07929-585e-c5c0-c7b3-004012759f51/mzaf_16619323934999429640.plus.aac.p.m4a",
+   "album": "春ひさぎ",
    "year": "2020",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%B2%E3%81%95%E3%81%8E/1519740112?i=1519740122&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b6/ed/c8/b6edc817-94a8-b04a-0969-2eb73e85598d/20UMGIM31135.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%B2%E3%81%95%E3%81%8E/1514306949?i=1514306968&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "春泥棒",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/a3/d6/96a3d6b6-44b0-2072-5c4d-a2ba56d2172d/mzaf_5190097454058224468.plus.aac.p.m4a",
-   "album": "創作",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/53/80/a35380f5-6630-a9fb-b914-1f50e17762d0/mzaf_17081601509153327262.plus.aac.p.m4a",
+   "album": "春泥棒",
    "year": "2021",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/36/6b/fd366b00-bd68-b9ac-ca36-967f46ad8d5c/20UM1IM14768.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E6%98%A5%E6%B3%A5%E6%A3%92/1546186120?i=1546186122&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b5/41/ae/b541aecb-f51b-8760-a739-3b4cbcac18b8/20UM1IM10905.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%98%A5%E6%B3%A5%E6%A3%92/1545098070?i=1545098596&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "昼鳶",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/b0/db/68b0db9b-ba1e-7add-6d4a-e2827487b919/mzaf_10934179553347363459.plus.aac.p.m4a",
    "album": "盗作",
@@ -441,14 +506,16 @@
    "link": "https://music.apple.com/jp/album/%E6%98%BC%E9%B3%B6/1519740112?i=1519740120&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "晴る",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/15/be/b315beb7-1757-92e0-ae93-ea52d2039cf6/mzaf_16655090560202839184.plus.aac.p.m4a",
-   "album": "二人称",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/f1/7a/67f17aa9-2909-5a14-a949-31959c1d4d80/mzaf_13425942078361372642.plus.aac.p.m4a",
+   "album": "晴る",
    "year": "2024",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E6%99%B4%E3%82%8B/1876728371?i=1876728651&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9e/e4/3d/9ee43dd8-818c-c085-899c-c27a1e3b82cc/23UM1IM53496.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%99%B4%E3%82%8B/1721450220?i=1721450223&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "月に吠える",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/41/80/25418098-49f4-319e-c017-3ec09a3a3e74/mzaf_18214975909270777150.plus.aac.p.m4a",
    "album": "月に吠える",
@@ -457,6 +524,7 @@
    "link": "https://music.apple.com/jp/album/%E6%9C%88%E3%81%AB%E5%90%A0%E3%81%88%E3%82%8B/1587268634?i=1587268638&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "月光浴",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/e5/f7/fbe5f7d0-9993-be78-51bd-4ac8c6a75917/mzaf_3621672606763279607.plus.aac.p.m4a",
    "album": "月光浴",
@@ -465,6 +533,7 @@
    "link": "https://music.apple.com/jp/album/%E6%9C%88%E5%85%89%E6%B5%B4/1708517730?i=1708517990&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "櫂",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/f2/62/2bf26286-5d20-b122-fd1b-6cf4452b8994/mzaf_155945065443243972.plus.aac.p.m4a",
    "album": "二人称",
@@ -473,6 +542,7 @@
    "link": "https://music.apple.com/jp/album/%E6%AB%82/1876728371?i=1876728686&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "歩く",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/37/56/bb3756d4-adf1-7fa1-e1a0-890788a74308/mzaf_16889671112657730233.plus.aac.p.m4a",
    "album": "エルマ",
@@ -481,6 +551,7 @@
    "link": "https://music.apple.com/jp/album/%E6%AD%A9%E3%81%8F/1474061924?i=1474062340&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "海へ",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/e8/3a/cfe83aba-3227-61ba-26b5-bcc5ef1479c0/mzaf_4598650207087343221.plus.aac.p.m4a",
    "album": "二人称",
@@ -489,6 +560,7 @@
    "link": "https://music.apple.com/jp/album/%E6%B5%B7%E3%81%B8/1876728371?i=1876728687&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "湖の街",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/6d/33/556d3336-d08f-84e8-b731-348061ffe507/mzaf_14644518450790609434.plus.aac.p.m4a",
    "album": "エルマ",
@@ -497,6 +569,7 @@
    "link": "https://music.apple.com/jp/album/%E6%B9%96%E3%81%AE%E8%A1%97/1474061924?i=1474062332&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "準透明少年",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/a8/18/0aa818b7-1f1d-d2b7-fbe0-320f80bbe3ee/mzaf_8751963345005513899.plus.aac.p.m4a",
    "album": "負け犬にアンコールはいらない",
@@ -505,14 +578,16 @@
    "link": "https://music.apple.com/jp/album/%E6%BA%96%E9%80%8F%E6%98%8E%E5%B0%91%E5%B9%B4/1648875799?i=1648876321&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "火星人",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/f1/f2/f6f1f2b2-67ea-b67e-7d64-e72c8d917335/mzaf_15103542573764396037.plus.aac.p.m4a",
-   "album": "二人称",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/28/fa/5628fa71-cb9a-dd0d-d2a0-9576d7167b2d/mzaf_8748446539045741519.plus.aac.p.m4a",
+   "album": "火星人",
    "year": "2026",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E7%81%AB%E6%98%9F%E4%BA%BA/1876728371?i=1876728655&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/d3/6f/3dd36fd9-0da0-5fbc-2ef1-8cd91bc7fdf0/25UMGIM44240.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%81%AB%E6%98%9F%E4%BA%BA/1809266694?i=1809266711&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "火葬",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/6b/f3/9b6bf316-5e37-7dee-224f-1e34ff1fde9f/mzaf_6985604670298787585.plus.aac.p.m4a",
    "album": "二人称",
@@ -521,6 +596,7 @@
    "link": "https://music.apple.com/jp/album/%E7%81%AB%E8%91%AC/1876728371?i=1876728673&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "爆弾魔",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/f6/22/a1f6223a-b7d1-d47b-ab7b-5ed7cd2a1356/mzaf_685495957374384340.plus.aac.p.m4a",
    "album": "負け犬にアンコールはいらない",
@@ -529,6 +605,7 @@
    "link": "https://music.apple.com/jp/album/%E7%88%86%E5%BC%BE%E9%AD%94/1648875799?i=1648876075&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "盗作",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/b3/68/20b368ea-7257-dcd0-9d9b-a5ed6be87a3e/mzaf_13238634398079186106.plus.aac.p.m4a",
    "album": "盗作",
@@ -537,6 +614,7 @@
    "link": "https://music.apple.com/jp/album/%E7%9B%97%E4%BD%9C/1519740112?i=1519740256&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "神様のダンス",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/f1/6b/bcf16b6e-94a7-58e0-fd5f-7b3bc184be63/mzaf_10536380978303384918.plus.aac.p.m4a",
    "album": "エルマ",
@@ -545,6 +623,7 @@
    "link": "https://music.apple.com/jp/album/%E7%A5%9E%E6%A7%98%E3%81%AE%E3%83%80%E3%83%B3%E3%82%B9/1474061924?i=1474062334&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "第一夜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/d2/97/5fd297e0-5a74-a00f-a268-41067effe64b/mzaf_2060730261462653733.plus.aac.p.m4a",
    "album": "幻燈",
@@ -553,6 +632,7 @@
    "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%B8%80%E5%A4%9C/6781645642?i=6781645791&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "第七夜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/d6/a4/37d6a45c-e07e-eb26-b9aa-96c86153f409/mzaf_13429583104661630058.plus.aac.p.m4a",
    "album": "幻燈",
@@ -561,6 +641,7 @@
    "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%B8%83%E5%A4%9C/6781645642?i=6781645800&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "第三夜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/08/66/4a0866e6-2589-72af-af21-336cf5c2505c/mzaf_10260055572733749553.plus.aac.p.m4a",
    "album": "幻燈",
@@ -569,6 +650,7 @@
    "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%B8%89%E5%A4%9C/6781645642?i=6781645794&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "第九夜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/9b/21/de9b211a-552d-17a5-3ca0-94bbb5b4dc5b/mzaf_14059210942756244852.plus.aac.p.m4a",
    "album": "幻燈",
@@ -577,6 +659,7 @@
    "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%B9%9D%E5%A4%9C/6781645642?i=6781645805&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "第二夜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/8b/33/948b3341-fa1a-0d70-9d52-34803378ca67/mzaf_2007743481916033937.plus.aac.p.m4a",
    "album": "幻燈",
@@ -585,6 +668,7 @@
    "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%BA%8C%E5%A4%9C/6781645642?i=6781645793&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "第五夜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/2d/ea/3b2dea34-afb5-598f-8c47-0b4d97c04bc1/mzaf_4881736575490247297.plus.aac.p.m4a",
    "album": "幻燈",
@@ -593,6 +677,7 @@
    "link": "https://music.apple.com/jp/album/%E7%AC%AC%E4%BA%94%E5%A4%9C/6781645642?i=6781645797&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "第八夜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/18/90/331890bf-ad64-7f34-00d6-277ce687eb7e/mzaf_10248531935680907282.plus.aac.p.m4a",
    "album": "幻燈",
@@ -601,6 +686,7 @@
    "link": "https://music.apple.com/jp/album/%E7%AC%AC%E5%85%AB%E5%A4%9C/6781645642?i=6781645803&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "第六夜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/2e/42/aa2e425b-6009-9679-df17-40c7db5744bf/mzaf_17711636422868117484.plus.aac.p.m4a",
    "album": "幻燈",
@@ -609,6 +695,7 @@
    "link": "https://music.apple.com/jp/album/%E7%AC%AC%E5%85%AD%E5%A4%9C/6781645642?i=6781645799&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "第十夜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/5f/83/c75f8308-14a2-4cc9-5d24-64be7f32e92d/mzaf_11022900045851930370.plus.aac.p.m4a",
    "album": "幻燈",
@@ -617,6 +704,7 @@
    "link": "https://music.apple.com/jp/album/%E7%AC%AC%E5%8D%81%E5%A4%9C/6781645642?i=6781645986&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "第四夜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/d3/48/d9d3489a-d0c1-fe50-70af-df53062d4033/mzaf_2947042413158457224.plus.aac.p.m4a",
    "album": "幻燈",
@@ -625,6 +713,7 @@
    "link": "https://music.apple.com/jp/album/%E7%AC%AC%E5%9B%9B%E5%A4%9C/6781645642?i=6781645795&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "老人と海",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/5c/29/625c2925-b7d8-020f-c1de-96f3ccc0958f/mzaf_1636909761622859565.plus.aac.p.m4a",
    "album": "老人と海",
@@ -633,14 +722,16 @@
    "link": "https://music.apple.com/jp/album/%E8%80%81%E4%BA%BA%E3%81%A8%E6%B5%B7/1674467767?i=1674467772&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "花に亡霊",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/6d/d5/a56dd5ba-ceb7-9f86-566d-8acfc759d744/mzaf_6110809841220721211.plus.aac.p.m4a",
-   "album": "盗作",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/43/4f/b4434f85-1af0-24b4-c7fd-ae6087f47375/mzaf_14280959700190336424.plus.aac.p.m4a",
+   "album": "花に亡霊",
    "year": "2020",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/40/24/d0402416-addd-18e9-dd7f-4f93743e51b4/20UMGIM49946.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E8%8A%B1%E3%81%AB%E4%BA%A1%E9%9C%8A/1519740112?i=1519740266&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f4/d9/17/f4d917db-8c8c-1823-e9c3-3704d7e61881/20UMGIM22068.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%8A%B1%E3%81%AB%E4%BA%A1%E9%9C%8A/1506849808?i=1506849814&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "花も騒めく",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/92/99/8e929974-88ff-ff75-3100-adf3d50e1395/mzaf_17926168435346661303.plus.aac.p.m4a",
    "album": "二人称",
@@ -649,6 +740,7 @@
    "link": "https://music.apple.com/jp/album/%E8%8A%B1%E3%82%82%E9%A8%92%E3%82%81%E3%81%8F/1876728371?i=1876728646&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "花人局",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/45/49/4d454903-c975-4a0a-7bdd-b307ac260730/mzaf_2283966326394208438.plus.aac.p.m4a",
    "album": "盗作",
@@ -657,6 +749,7 @@
    "link": "https://music.apple.com/jp/album/%E8%8A%B1%E4%BA%BA%E5%B1%80/1519740112?i=1519740251&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "茜",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/21/13/f0211357-3653-3db1-339d-b6035a786d58/mzaf_17176968192979376765.plus.aac.p.m4a",
    "album": "茜",
@@ -665,6 +758,7 @@
    "link": "https://music.apple.com/jp/album/%E8%8C%9C/1869557597?i=1869557604&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "落下",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/37/9c/23379c83-eb37-179a-7e3d-74cd967193a7/mzaf_5618145252939468924.plus.aac.p.m4a",
    "album": "負け犬にアンコールはいらない",
@@ -673,14 +767,16 @@
    "link": "https://music.apple.com/jp/album/%E8%90%BD%E4%B8%8B/1648875799?i=1648876307&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "藍二乗",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/dc/d9/d9dcd9ea-f09d-ca08-bb1b-bf4ebd630ede/mzaf_6254279233344660048.plus.aac.p.m4a",
-   "album": "だから僕は音楽を辞めた",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/10/29/38/102938d1-b778-01ed-30f9-f8ce281014e2/mzaf_8795123388703469297.plus.aac.p.m4a",
+   "album": "藍二乗",
    "year": "2018",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/64/ab/ba/64abba45-d080-0e8a-c24b-313e597c63cb/PA00076158_0_91679_jacket.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E8%97%8D%E4%BA%8C%E4%B9%97/1648876058?i=1648876468&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e2/8a/ad/e28aad49-2e0e-8cf6-d6c4-cfe2c8e0c5f5/PA00076064_0_91593_jacket.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%97%8D%E4%BA%8C%E4%B9%97/1648875980?i=1648875997&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "言って。",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/0d/76/8b0d760a-072f-e937-1bf5-7b170f4c4ef2/mzaf_7924620984346799894.plus.aac.p.m4a",
    "album": "夏草が邪魔をする",
@@ -689,6 +785,7 @@
    "link": "https://music.apple.com/jp/album/%E8%A8%80%E3%81%A3%E3%81%A6/1648881903?i=1648882055&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "詩書きとコーヒー",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/a5/a4/73a5a4fa-334f-5c4a-ef6e-82b160f0d444/mzaf_18194104567421622049.plus.aac.p.m4a",
    "album": "だから僕は音楽を辞めた",
@@ -697,6 +794,7 @@
    "link": "https://music.apple.com/jp/album/%E8%A9%A9%E6%9B%B8%E3%81%8D%E3%81%A8%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC/1648876058?i=1648876485&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "負け犬にアンコールはいらない",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/be/82/9ebe8287-8909-cce9-04f0-685b592ea43d/mzaf_5097293304765030510.plus.aac.p.m4a",
    "album": "負け犬にアンコールはいらない",
@@ -705,6 +803,7 @@
    "link": "https://music.apple.com/jp/album/%E8%B2%A0%E3%81%91%E7%8A%AC%E3%81%AB%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84/1648875799?i=1648875825&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "踊ろうぜ",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/61/d3/3261d342-98a1-752e-93f4-c6b3a2cbacd8/mzaf_4798596316468812181.plus.aac.p.m4a",
    "album": "だから僕は音楽を辞めた",
@@ -713,6 +812,7 @@
    "link": "https://music.apple.com/jp/album/%E8%B8%8A%E3%82%8D%E3%81%86%E3%81%9C/1648876058?i=1648876743&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "車窓",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/e6/95/56e695a3-58d6-1112-886f-0d2529192543/mzaf_1010655995291205982.plus.aac.p.m4a",
    "album": "エルマ",
@@ -721,6 +821,7 @@
    "link": "https://music.apple.com/jp/album/%E8%BB%8A%E7%AA%93/1474061924?i=1474061931&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "逃亡",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/a9/9f/07a99ff4-4116-9c4a-16dd-0656a9bf7ad0/mzaf_11675533595633672867.plus.aac.p.m4a",
    "album": "盗作",
@@ -729,6 +830,7 @@
    "link": "https://music.apple.com/jp/album/%E9%80%83%E4%BA%A1/1519740112?i=1519740259&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "都落ち",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/9e/cb/c39ecbcd-4f7f-dc2b-689a-f6a03c26844c/mzaf_10661423657331371663.plus.aac.p.m4a",
    "album": "幻燈",
@@ -737,6 +839,7 @@
    "link": "https://music.apple.com/jp/album/%E9%83%BD%E8%90%BD%E3%81%A1/6781645642?i=6781645646&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "雨とカプチーノ",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/4d/20/c14d2059-d775-43d0-787b-02ad70f12c45/mzaf_17483091506519453428.plus.aac.p.m4a",
    "album": "エルマ",
@@ -745,6 +848,7 @@
    "link": "https://music.apple.com/jp/album/%E9%9B%A8%E3%81%A8%E3%82%AB%E3%83%97%E3%83%81%E3%83%BC%E3%83%8E/1474061924?i=1474062330&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "雨晴るる",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/81/75/d48175f6-18b6-d5cf-cd8b-d97f196616db/mzaf_370113668673655222.plus.aac.p.m4a",
    "album": "エルマ",
@@ -753,6 +857,7 @@
    "link": "https://music.apple.com/jp/album/%E9%9B%A8%E6%99%B4%E3%82%8B%E3%82%8B/1474061924?i=1474062339&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "雪国",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/3c/54/3a3c54db-0e6f-a4af-1b32-2dc7d7866711/mzaf_17073888982917689553.plus.aac.p.m4a",
    "album": "幻燈",
@@ -761,6 +866,7 @@
    "link": "https://music.apple.com/jp/album/%E9%9B%AA%E5%9B%BD/6781645642?i=6781645654&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "雲と幽霊",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/07/9a/45079abd-58cd-0974-4ef3-d7e34566ea7a/mzaf_9410845977161640731.plus.aac.p.m4a",
    "album": "夏草が邪魔をする",
@@ -769,6 +875,7 @@
    "link": "https://music.apple.com/jp/album/%E9%9B%B2%E3%81%A8%E5%B9%BD%E9%9C%8A/1648881903?i=1648882342&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "雲になる",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/b7/ad/87b7ad5d-7ce0-d471-be2d-146490bfc375/mzaf_17201312258640579364.plus.aac.p.m4a",
    "album": "二人称",
@@ -777,6 +884,7 @@
    "link": "https://music.apple.com/jp/album/%E9%9B%B2%E3%81%AB%E3%81%AA%E3%82%8B/1876728371?i=1876728645&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "雲を抜け風下へ私だけ",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/5d/5d/325d5d00-ce73-9a7a-6fb7-4761d7a5b029/mzaf_9142005700672317106.plus.aac.p.m4a",
    "album": "雲を抜け風下へ私だけ",
@@ -785,6 +893,7 @@
    "link": "https://music.apple.com/jp/album/%E9%9B%B2%E3%82%92%E6%8A%9C%E3%81%91%E9%A2%A8%E4%B8%8B%E3%81%B8%E7%A7%81%E3%81%A0%E3%81%91/6817316270?i=6817316271&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "靴の花火",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/37/09/1e37099e-777d-315c-6aff-513a0d095b10/mzaf_6783317977425554706.plus.aac.p.m4a",
    "album": "夏草が邪魔をする",
@@ -793,14 +902,16 @@
    "link": "https://music.apple.com/jp/album/%E9%9D%B4%E3%81%AE%E8%8A%B1%E7%81%AB/1648881903?i=1648882337&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "風を食む",
-   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/0f/f7/ae0ff7a9-ce6e-15f5-00d6-38a78c5fe096/mzaf_10952220940959189334.plus.aac.p.m4a",
-   "album": "創作",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/0c/07/a10c07e1-672a-c732-0864-9f0e00acf956/mzaf_138588852536502225.plus.aac.p.m4a",
+   "album": "風を食む",
    "year": "2020",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/36/6b/fd366b00-bd68-b9ac-ca36-967f46ad8d5c/20UM1IM14768.rgb.jpg/300x300bb.jpg",
-   "link": "https://music.apple.com/jp/album/%E9%A2%A8%E3%82%92%E9%A3%9F%E3%82%80/1546186120?i=1546186124&uo=4"
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/15/d2/fc/15d2fcee-d178-1981-6c9c-cb58f1a18971/20UMGIM79585.rgb.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%A2%A8%E3%82%92%E9%A3%9F%E3%82%80/1533203262?i=1533203274&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "飛行",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/f5/b1/a8f5b1e1-fb91-eef1-3aac-69e05fd1f755/mzaf_7466019799233259910.plus.aac.p.m4a",
    "album": "夏草が邪魔をする",
@@ -809,13 +920,908 @@
    "link": "https://music.apple.com/jp/album/%E9%A3%9B%E8%A1%8C/1648881903?i=1648882062&uo=4"
   },
   {
+   "artist": "yorushika",
    "title": "魔性",
    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/0c/4c/320c4ca3-a6a7-db35-eaf0-c6625ab3d5df/mzaf_10800563136493289803.plus.aac.p.m4a",
    "album": "二人称",
    "year": "2026",
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/8b/c3/2e8bc3b7-6f8e-f722-5fdb-b69a7c8c6ac4/26UMGIM18610.rgb.jpg/300x300bb.jpg",
    "link": "https://music.apple.com/jp/album/%E9%AD%94%E6%80%A7/1876728371?i=1876728647&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "3341よ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/7f/f6/d27ff62e-3419-2a4e-6013-c0a75b284551/mzaf_14542269291239073732.plus.aac.p.m4a",
+   "album": "ガジュマル ～Heaven in the Rain～(Special Edition)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a4/67/13/a4671367-adaa-6e59-d791-01d93da24053/4547366668469.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/3341%E3%82%88/1727997542?i=1727997546&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ALONE",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/c5/1b/42c51bfc-c8b1-5d57-3979-893bfc556b00/mzaf_13459467574375017648.plus.aac.p.m4a",
+   "album": "Prologue（神崎エルザ starring ReoNa）",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/a5/a6/e3a5a6bf-f87c-6ac1-1e6e-18b8a17d2c8b/jacket_VVXX00428B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/alone/1537908574?i=1537908846&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ANIMA",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/a4/fa/cda4faf3-ae49-ffea-f54f-3f453801dd8c/mzaf_16064982577069151502.plus.aac.p.m4a",
+   "album": "ANIMA (Special Edition)",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/c6/26/dbc62690-3295-500f-4ee6-c81c3c554046/jacket_VVXX00700B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/anima/1538287302?i=1538287303&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Alive",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/24/12/10241285-4e37-5fde-8734-95f662bce5c1/mzaf_2790247814658642652.plus.aac.p.m4a",
+   "album": "Alive",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/81/c5/b581c595-ed28-e639-78a3-bbb2096ce557/4547366591446.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/alive/1650726663?i=1650726665&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Amore",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/69/d5/7169d51f-d4ae-3960-572c-1fa4ba1b6d91/mzaf_11617598610684080035.plus.aac.p.m4a",
+   "album": "Amore",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/75/80/b37580a3-d29b-d27e-794d-1817e3ea3066/4547366835052.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/amore/6781591897?i=6781591910&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "BIRTHDAY",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/d8/d2/0bd8d2f2-02f5-637f-d601-2ee2c8395c21/mzaf_14186724388161692835.plus.aac.p.m4a",
+   "album": "unknown",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/ef/e7/68efe7d2-2493-269a-a29a-1fa4c042a9fe/4547366475357.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/birthday/1532050852?i=1532050860&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Believer",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/25/2a/bb252a80-cefd-c762-b7b0-96959d5e783e/mzaf_1560730733720935422.plus.aac.p.m4a",
+   "album": "月姫 -A piece of blue glass moon- THEME SONG E.P.",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/df/20/f5/df20f534-9b6d-ba62-9a8d-838c436e1455/4547366525489.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/believer/1580904295?i=1580904300&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "By myself",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/43/bf/8c43bfbd-d059-3008-4289-c2a2a58811eb/mzaf_14967218369326975945.plus.aac.p.m4a",
+   "album": "GG (Special Edition)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/00/f3/5500f3f4-06ff-7f7b-f9e8-e7aacbcd90db/4547366713510.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/by-myself/1773351105?i=1773351291&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "CLUTCH!",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/4e/0a/124e0af3-d1a4-57ec-3dc9-096166752f95/mzaf_13768927133775199943.plus.aac.p.m4a",
+   "album": "CLUTCH!",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/c0/4c/78c04ce2-1437-ad34-26e2-8992b377d7fa/4547366828863.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/clutch/6772083174?i=6772083176&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Dancer in the Discord",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/9f/7d/049f7dfa-5132-d942-3a90-a905a5ac4794/mzaf_14126770377327222878.plus.aac.p.m4a",
+   "album": "Prologue（神崎エルザ starring ReoNa）",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/a5/a6/e3a5a6bf-f87c-6ac1-1e6e-18b8a17d2c8b/jacket_VVXX00428B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/dancer-in-the-discord/1537908574?i=1537908847&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Debris",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/e0/45/13e0457f-f58f-d199-8107-209dd6cb0085/mzaf_53454397058132829.plus.aac.p.m4a",
+   "album": "Debris",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/e8/ed/7ee8ed7e-433c-ea8f-9220-8bea0271ee43/4547366726947.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/debris/1787510284?i=1787510286&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Disorder",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/32/ef/ad32effd-92e1-72ac-a9a2-92d2ee512d52/mzaf_1243010388977569239.plus.aac.p.m4a",
+   "album": "ELZA（神崎エルザ starring ReoNa）",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b9/ab/7f/b9ab7fc3-0938-7356-bc9d-3d45e59b11d1/jacket_VVCL01261B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/disorder/1538286134?i=1538286137&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "End of Days",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/8f/f3/538ff3b2-99d0-5d2b-b6d2-9c724a5dd9a5/mzaf_2988967318394312569.plus.aac.p.m4a",
+   "album": "End of Days",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/65/b0/c765b0a3-0a91-ba9b-4237-daecad509b92/4547366760859.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/end-of-days/1822979993?i=1822979994&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "FRIENDS",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/ca/52/1cca52f8-5c73-8c72-d44d-83de4c8290ef/mzaf_15089865269140609332.plus.aac.p.m4a",
+   "album": "HUMAN",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/32/58/5a32588b-e13f-b775-0014-a8d3308f4264/4547366608403.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/friends/1670577490?i=1670578698&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "GG",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/21/e1/c221e198-ff4f-15a9-49c4-457032c0ed26/mzaf_6937172336743001991.plus.aac.p.m4a",
+   "album": "GG",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/08/67/4f0867b2-3d82-9b22-ceb4-d41774823cba/4547366710786.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/gg/1770236397?i=1770236402&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Game of Love",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/e6/d6/8be6d62d-14e6-6b26-320a-9a74df80bc79/mzaf_1780269470319194670.plus.aac.p.m4a",
+   "album": "Game of Love（神崎エルザ starring ReoNa）",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/35/08/bc3508ae-b789-9e09-296b-cf15af63bb24/4547366711943.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/game-of-love/1770691722?i=1770691723&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Girls Don't Cry",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/bc/2c/b3bc2c47-0b32-d375-dabd-b0945bc35fb9/mzaf_12861340301724136987.plus.aac.p.m4a",
+   "album": "Girls Don't Cry（神崎エルザ starring ReoNa）",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/f3/e3/d3f3e345-dc6c-a98a-7ec8-a188aafe1532/4547366712896.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/girls-dont-cry/1773893123?i=1773893127&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "HEART",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/1b/8b/0d1b8b06-ac06-4014-2b0b-cb58ef63f3f9/mzaf_1054355958889985100.plus.aac.p.m4a",
+   "album": "HEART",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/26/be/d226be16-eff4-0744-fb0e-397b5e05ef20/4547366774955.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/heart/1839166271?i=1839166527&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "HUMAN",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/01/2c/07012c0b-c6d3-8c2f-0363-4bcdb22501d8/mzaf_3306414740823645125.plus.aac.p.m4a",
+   "album": "HUMAN",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/32/58/5a32588b-e13f-b775-0014-a8d3308f4264/4547366608403.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/human/1670577490?i=1670577491&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Independence",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/db/44/ce/db44ce6c-f281-3053-25f5-98c3079ca767/mzaf_14980115629770086721.plus.aac.p.m4a",
+   "album": "Independence（神崎エルザ starring ReoNa）",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c1/2a/d9/c12ad932-1332-5832-1439-3b7c3c71256d/jacket_VVXX00259B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/independence/1537907438?i=1537907439&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "JAMMER",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/a5/19/45a519ac-0a1d-b7bc-6377-7400ace7130e/mzaf_6112176590470585649.plus.aac.p.m4a",
+   "album": "シャル・ウィ・ダンス?(Special Edition)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e8/e9/0a/e8e90ae9-1cee-1352-b47e-677b39cab47f/4547366575590.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/jammer/1634188067?i=1634188528&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Let it Die",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/5e/0a/745e0ac0-4f5d-c377-db92-a614b3ce0a75/mzaf_3899786428536205050.plus.aac.p.m4a",
+   "album": "unknown",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/ef/e7/68efe7d2-2493-269a-a29a-1fa4c042a9fe/4547366475357.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/let-it-die/1532050852?i=1532050859&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Lost",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/39/1e/b6391e35-9ce9-7177-e061-2674a88061b5/mzaf_15625974321322270095.plus.aac.p.m4a",
+   "album": "月姫 -A piece of blue glass moon- THEME SONG E.P.",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/df/20/f5/df20f534-9b6d-ba62-9a8d-838c436e1455/4547366525489.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/lost/1580904295?i=1580904299&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Lotus",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/41/23/ed412385-b006-ac15-1cda-ed51ff0a36ad/mzaf_17018649709008445595.plus.aac.p.m4a",
+   "album": "Null",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d5/2f/15/d52f159a-6634-c512-33e4-ebc97c0ad6b0/jacket_VVCL01489B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/lotus/1537903938?i=1537903950&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Lv.1 職業:人間",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/d1/cf/d0d1cf57-8530-a333-4fbb-e596d2fb58af/mzaf_10191702813062462096.plus.aac.p.m4a",
+   "album": "Lv.1 職業:人間",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/6b/31/746b319a-4ca9-9b95-70b3-8aa33d28dd12/4547366833836.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/lv-1-%E8%81%B7%E6%A5%AD-%E4%BA%BA%E9%96%93/6782786763?i=6782786764&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Mosquito",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/d9/a9/57d9a9f4-08a8-1ff8-eb17-cc6d5a09400a/mzaf_8084424892482657152.plus.aac.p.m4a",
+   "album": "GG (Special Edition)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/00/f3/5500f3f4-06ff-7f7b-f9e8-e7aacbcd90db/4547366713510.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/mosquito/1773351105?i=1773351290&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Numb",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/8c/87/3f8c8794-c491-b6bc-9f83-6ad04076f4c8/mzaf_10952630647076119556.plus.aac.p.m4a",
+   "album": "Alive(Special Edition)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ca/8f/68/ca8f68b3-8abe-5b2b-4df3-2c6dd03955aa/4547366593631.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/numb/1653074316?i=1653074318&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Oh UnHappy Day",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/34/67/5834670a-5018-aac4-2ecf-d9300a07d7af/mzaf_2067496724080527952.plus.aac.p.m4a",
+   "album": "Oh UnHappy Day（神崎エルザ starring ReoNa）",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/3e/90/1e3e9073-d2b6-80b6-afdb-2b95fd1739d1/4547366723069.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/oh-unhappy-day/1782468464?i=1782468466&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "R.I.P.",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a3/57/56/a35756f5-00a6-b7bf-9758-d460c149ac03/mzaf_13970247016413486206.plus.aac.p.m4a",
+   "album": "R.I.P.",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/97/81/cf/9781cfec-ce39-0cdd-3a91-256084649d84/4547366647815.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/r-i-p/1708218113?i=1708218114&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Rea(s)oN",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/51/46/0b514675-1d62-99b9-dcf9-38cb47915ef7/mzaf_12524084482743903511.plus.aac.p.m4a",
+   "album": "ELZA（神崎エルザ starring ReoNa）",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b9/ab/7f/b9ab7fc3-0938-7356-bc9d-3d45e59b11d1/jacket_VVCL01261B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/rea-s-on/1538286134?i=1538286141&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Runaway",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/44/bc/6744bcc6-acfa-da82-737e-9bf2284563e3/mzaf_11418111570620821064.plus.aac.p.m4a",
+   "album": "Runaway",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/4b/d9/ba4bd9d3-7ddc-d6cb-2ebf-adcbbf281421/4547366723908.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/runaway/1785635419?i=1785635421&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "SACRA",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/dc/15/77dc153b-0403-8325-c415-e94ae79a313e/mzaf_17713822063062054882.plus.aac.p.m4a",
+   "album": "HUMAN",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/32/58/5a32588b-e13f-b775-0014-a8d3308f4264/4547366608403.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/sacra/1670577490?i=1670578704&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "SWEET HURT",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/2c/35/3b2c35fd-8949-ed67-e741-adb5df98cbbc/mzaf_14906026406801242063.plus.aac.p.m4a",
+   "album": "SWEET HURT",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/31/e7/5731e712-713d-4e73-634d-b4b221cdd9ab/jacket_VVCL01287B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/sweet-hurt/1537900986?i=1537900987&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Scar/let",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/29/38/01293876-ba06-a461-b5ad-a25d9cd51515/mzaf_14594686951947926568.plus.aac.p.m4a",
+   "album": "ANIMA (Special Edition)",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/c6/26/dbc62690-3295-500f-4ee6-c81c3c554046/jacket_VVXX00700B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/scar-let/1538287302?i=1538287306&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Simoom",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/71/d6/3171d6b0-666a-32a2-92b4-0e1c7bce575f/mzaf_3857057916088967696.plus.aac.p.m4a",
+   "album": "Alive(Special Edition)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ca/8f/68/ca8f68b3-8abe-5b2b-4df3-2c6dd03955aa/4547366593631.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/simoom/1653074316?i=1653074323&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Someday",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/1f/e4/0d1fe4b2-f15e-d472-6221-29a6c0f082b3/mzaf_14776218949209706882.plus.aac.p.m4a",
+   "album": "Naked",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/12/24/3b/12243b8a-76c7-5ed4-5f7e-73ca6f33c6d5/4547366560398.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/someday/1617038892?i=1617038911&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Starduster",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/6f/f4/fa6ff477-5074-0c9b-9721-4ba10725fdd0/mzaf_6466097073247589586.plus.aac.p.m4a",
+   "album": "End of Days (Special Edition)",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/18/cf/d018cf2a-74e6-eb37-2380-f8187658425c/4547366766790.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/starduster/1828471802?i=1828471818&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Till the End",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/66/84/34668483-9b92-1934-ab0d-9fe08e8d8527/mzaf_8940724279301111754.plus.aac.p.m4a",
+   "album": "Till the End",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/df/3b/e8df3bfd-18ab-7feb-2e5b-703eb4a417ba/jacket_VVXX00535B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/till-the-end/1538287175?i=1538287296&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Toxic",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/a4/13/8ea413cf-cf0c-ccd9-43ed-e55bc032773c/mzaf_7817156530519795080.plus.aac.p.m4a",
+   "album": "Toxic（神崎エルザ starring ReoNa）",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/d4/07/7ad40765-78a3-d7df-74eb-7d01d00f5d86/4547366718447.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/toxic/1778414090?i=1778414092&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Untitled world",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/56/4b/cb/564bcbdc-863b-0b51-7b87-51d6ccd2268a/mzaf_324363819911419592.plus.aac.p.m4a",
+   "album": "Untitled world",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/27/63/e12763e1-2e2f-40a3-6121-eab64c90c22d/jacket_VVXX00691B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/untitled-world/1537916074?i=1537916166&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "VITA",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/74/5a/93/745a93e7-bfff-d5af-d15f-74a1ff09d955/mzaf_15784660971852434670.plus.aac.p.m4a",
+   "album": "VITA",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6e/8e/58/6e8e58d8-e8dd-ddb4-e992-17d8dfc508e0/4547366604818.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/vita/1665049966?i=1665049972&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Wake Me Up",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/ef/30/98ef3044-de78-1e4c-e36c-17a6bb519bd3/mzaf_3233668096362153748.plus.aac.p.m4a",
+   "album": "Wake Me Up",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/c0/58/2ac0584b-4438-9e2f-ce42-aaf9e6026562/4547366862614.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/wake-me-up/6823578501?i=6823578505&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "Weaker",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/dc/77/09dc7722-8bb7-acfa-a876-48f599af230f/mzaf_4753197304463722190.plus.aac.p.m4a",
+   "album": "HUMAN",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/32/58/5a32588b-e13f-b775-0014-a8d3308f4264/4547366608403.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/weaker/1670577490?i=1670577492&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "YOU",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/5e/92/375e92d8-f4de-bee4-678c-dee4bf54a911/mzaf_15336313971612336792.plus.aac.p.m4a",
+   "album": "ELZA2（神崎エルザ starring ReoNa）",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/4c/6e/464c6ec1-8312-ca01-f6ae-01a3ec195668/4547366724844.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/you/1784233042?i=1784233058&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "forget-me-not",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/b2/7b/00b27b01-5e56-d8fb-42dc-e25548478935/mzaf_13005059599382103902.plus.aac.p.m4a",
+   "album": "forget-me-not",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c7/25/31/c7253132-13c9-764c-1e27-9f75895f65d8/jacket_VVXX00376B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/forget-me-not/1538286824?i=1538286825&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "step, step",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/d9/e2/11/d9e211b1-4307-6d1c-37ac-6f12fb22cbbc/mzaf_12375141398214319596.plus.aac.p.m4a",
+   "album": "step, step（神崎エルザ starring ReoNa）",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/71/fd/8871fd4c-95dc-5b55-2982-359a18473c84/jacket_VVXX00258B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/step-step/1537907356?i=1537907357&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "unknown",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/7b/f6/cf7bf6bf-87c2-590c-eb4b-b810d3dfcac5/mzaf_16464764374131359731.plus.aac.p.m4a",
+   "album": "unknown",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/ef/e7/68efe7d2-2493-269a-a29a-1fa4c042a9fe/4547366475357.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/unknown/1532050852?i=1532050855&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "あしたはハレルヤ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/e5/f9/66e5f99f-19df-e325-f535-45f0af7593a9/mzaf_18377622593392254380.plus.aac.p.m4a",
+   "album": "ないない (Special Edition)",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/54/b3/d154b3ba-0fd6-75f3-7c13-1173139703ed/4547366508550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%82%E3%81%97%E3%81%9F%E3%81%AF%E3%83%8F%E3%83%AC%E3%83%AB%E3%83%A4/1562120996?i=1562121005&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "あの頃死んでしまわなくてよかった",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/cd/9e/cdcd9e08-b7d0-b948-5d45-baf20ad9564e/mzaf_14150947465311160320.plus.aac.p.m4a",
+   "album": "あの頃死んでしまわなくてよかった",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/1a/be/fc1abe2b-90e4-4a15-67fb-a27a80075012/4547366868654.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E9%A0%83%E6%AD%BB%E3%82%93%E3%81%A7%E3%81%97%E3%81%BE%E3%82%8F%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%88%E3%81%8B%E3%81%A3%E3%81%9F/6840846744?i=6840846745&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "いかり",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/af/34/e5af34cf-7567-db09-25a9-c2f4371c5d34/mzaf_7207097705979564330.plus.aac.p.m4a",
+   "album": "unknown",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/ef/e7/68efe7d2-2493-269a-a29a-1fa4c042a9fe/4547366475357.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%84%E3%81%8B%E3%82%8A/1532050852?i=1532050861&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "おやすみの詩",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/8a/55/248a559c-0096-b324-5cf9-9e2c5a6bb93d/mzaf_16302570286021185049.plus.aac.p.m4a",
+   "album": "SWEET HURT",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/31/e7/5731e712-713d-4e73-634d-b4b221cdd9ab/jacket_VVCL01287B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF%E3%81%AE%E8%A9%A9/1537900986?i=1537900988&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "かたっぽの靴下",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/73/91/ec7391ef-188b-7f91-90dd-8252af73fc2c/mzaf_13920819115358595588.plus.aac.p.m4a",
+   "album": "HEART",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/26/be/d226be16-eff4-0744-fb0e-397b5e05ef20/4547366774955.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%8B%E3%81%9F%E3%81%A3%E3%81%BD%E3%81%AE%E9%9D%B4%E4%B8%8B/1839166271?i=1839166550&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "さよナラ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/0f/4a/dc0f4aa1-efc7-a575-7371-4ad08b00f3b7/mzaf_6199055323626401829.plus.aac.p.m4a",
+   "album": "HUMAN",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/32/58/5a32588b-e13f-b775-0014-a8d3308f4264/4547366608403.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%83%8A%E3%83%A9/1670577490?i=1670577495&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "じゃあな",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/13/d6/1b13d64e-b865-195c-ea7d-65208c9969fe/mzaf_11724290609056821246.plus.aac.p.m4a",
+   "album": "ガジュマル ～Heaven in the Rain～(Special Edition)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a4/67/13/a4671367-adaa-6e59-d791-01d93da24053/4547366668469.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%98%E3%82%83%E3%81%82%E3%81%AA/1727997542?i=1727997544&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "それは魔法でした",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/6e/da/ae6edaeb-92d4-0a57-27f6-4e0a2fbefc6f/mzaf_5462369075170003814.plus.aac.p.m4a",
+   "album": "Amore (Special Edition)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/c0/5c/d0c05ce3-28ba-545b-968c-bd0cea654e82/4547366835731.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%AF%E9%AD%94%E6%B3%95%E3%81%A7%E3%81%97%E3%81%9F/6788717424?i=6788717443&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ないない",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/97/26/58972694-897d-7062-4435-df4350f5554b/mzaf_10058790607772313805.plus.aac.p.m4a",
+   "album": "ないない (Special Edition)",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/54/b3/d154b3ba-0fd6-75f3-7c13-1173139703ed/4547366508550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%AA%E3%81%84%E3%81%AA%E3%81%84/1562120996?i=1562121001&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "まっさら",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/ac/2d/d9ac2df5-2d44-69d2-0374-92e25d9e5fd5/mzaf_10301140000182069850.plus.aac.p.m4a",
+   "album": "ないない (Special Edition)",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/54/b3/d154b3ba-0fd6-75f3-7c13-1173139703ed/4547366508550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%A3%E3%81%95%E3%82%89/1562120996?i=1562121002&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "アンナコト (with Annacoto)",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/f8/db/19f8dbe6-dd18-7937-badb-1a59b4685404/mzaf_1001552820525797062.plus.aac.p.m4a",
+   "album": "Lv.1 職業:人間 (Special Edition)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/95/f0/0b95f0f7-2a86-08d0-56c9-bc4b49132dbe/4547366843941.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%83%8A%E3%82%B3%E3%83%88-with-annacoto/6802137051?i=6802137363&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "オムライス",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/85/51/76855182-ca82-446d-28a4-73879e41f362/mzaf_4317598389956895535.plus.aac.p.m4a",
+   "album": "オムライス",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/0a/17/610a1727-1421-a0d9-5821-20a7949e333a/4547366684759.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%A0%E3%83%A9%E3%82%A4%E3%82%B9/1743928132?i=1743928144&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "オルタナティブ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/84/a6/3984a632-5eca-0490-6ea2-d7b4454532f3/mzaf_17972846470692702497.plus.aac.p.m4a",
+   "album": "HEART",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/26/be/d226be16-eff4-0744-fb0e-397b5e05ef20/4547366774955.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AB%E3%82%BF%E3%83%8A%E3%83%86%E3%82%A3%E3%83%96/1839166271?i=1839166538&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "カナリア",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/fa/e5/5dfae5b9-ef15-c50f-49ed-b961f9b6ee1e/mzaf_5025294829989196726.plus.aac.p.m4a",
+   "album": "SWEET HURT",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/57/31/e7/5731e712-713d-4e73-634d-b4b221cdd9ab/jacket_VVCL01287B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%8A%E3%83%AA%E3%82%A2/1537900986?i=1537900989&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ガジュマル ～Heaven in the Rain～",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/e5/97/afe59765-f310-521c-8706-0f09ac87fb8b/mzaf_2877831210288958026.plus.aac.p.m4a",
+   "album": "ガジュマル ～Heaven in the Rain～",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/86/6b/34866ba9-15b0-cf9e-36c7-e433c63706d3/4547366660753.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%AC%E3%82%B8%E3%83%A5%E3%83%9E%E3%83%AB-heaven-in-the-rain/1721508460?i=1721508564&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "コ・コ・ロ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/61/09/6e6109fd-a313-c079-5791-12f2be20d410/mzaf_7239505620400865795.plus.aac.p.m4a",
+   "album": "HEART",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/26/be/d226be16-eff4-0744-fb0e-397b5e05ef20/4547366774955.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%B3-%E3%82%B3-%E3%83%AD/1839166271?i=1839166765&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "シャル・ウィ・ダンス?",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/79/43/017943af-3fd7-4f0c-be38-b54e77a4e181/mzaf_5196181870686413281.plus.aac.p.m4a",
+   "album": "シャル・ウィ・ダンス?",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e6/5a/c7/e65ac77e-5360-84ac-0695-a0762d80cf8a/4547366572636.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A3%E3%83%AB-%E3%82%A6%E3%82%A3-%E3%83%80%E3%83%B3%E3%82%B9/1631500385?i=1631500777&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ジュブナイル",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/ad/08/60ad08f8-0bba-decb-32c7-af13e02fca65/mzaf_15708586774357580430.plus.aac.p.m4a",
+   "album": "月姫 -A piece of blue glass moon- THEME SONG E.P.",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/df/20/f5/df20f534-9b6d-ba62-9a8d-838c436e1455/4547366525489.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%82%B8%E3%83%A5%E3%83%96%E3%83%8A%E3%82%A4%E3%83%AB/1580904295?i=1580904298&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "テディ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/8b/38/858b38cb-0d69-7f55-b542-3124515cbd11/mzaf_7843206013530267482.plus.aac.p.m4a",
+   "album": "Naked",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/12/24/3b/12243b8a-76c7-5ed4-5f7e-73ca6f33c6d5/4547366560398.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%86%E3%83%87%E3%82%A3/1617038892?i=1617038907&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "トウシンダイ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/cc/76/8dcc761e-fcfe-7a8d-d2be-87ba38aa2416/mzaf_17444811353058794713.plus.aac.p.m4a",
+   "album": "forget-me-not",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c7/25/31/c7253132-13c9-764c-1e27-9f75895f65d8/jacket_VVXX00376B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%88%E3%82%A6%E3%82%B7%E3%83%B3%E3%83%80%E3%82%A4/1538286824?i=1538286826&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ネリヤカナヤ ～美ら奄美～",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/80/b7/66/80b7668d-7201-b025-97b5-2e1c03382b3b/mzaf_525483737564319831.plus.aac.p.m4a",
+   "album": "ネリヤカナヤ ～美ら奄美～",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/16/5a/51/165a516c-1a64-b4f0-9c99-fcd8e34af3a0/4547366574616.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%8D%E3%83%AA%E3%83%A4%E3%82%AB%E3%83%8A%E3%83%A4-%E7%BE%8E%E3%82%89%E5%A5%84%E7%BE%8E/1633045181?i=1633045185&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ハレルヤ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/cd/a5/35cda58b-4ebb-0ea3-1f86-8f17b0acde6c/mzaf_1074513432326984547.plus.aac.p.m4a",
+   "album": "ELZA2（神崎エルザ starring ReoNa）",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/4c/6e/464c6ec1-8312-ca01-f6ae-01a3ec195668/4547366724844.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AC%E3%83%AB%E3%83%A4/1784233042?i=1784233047&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ヒカリ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/e6/8d/cee68d16-815f-526d-6a8e-f774523ab635/mzaf_6174030239302134721.plus.aac.p.m4a",
+   "album": "ELZA（神崎エルザ starring ReoNa）",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b9/ab/7f/b9ab7fc3-0938-7356-bc9d-3d45e59b11d1/jacket_VVCL01261B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%92%E3%82%AB%E3%83%AA/1538286134?i=1538286140&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ピルグリム",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/f2/ef/29/f2ef2901-28dd-c29b-9a51-19b65f278b2e/mzaf_16111968301154045549.plus.aac.p.m4a",
+   "album": "ピルグリム（神崎エルザ starring ReoNa）",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/2d/8d/9d2d8d17-0649-67a0-1fa5-735f69811d64/jacket_VVXX00254B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%94%E3%83%AB%E3%82%B0%E3%83%AA%E3%83%A0/1537907294?i=1537907295&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ミミック",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/2a/80/4b2a8008-9b40-bbcb-0972-b4713c771fa6/mzaf_4879321962772493755.plus.aac.p.m4a",
+   "album": "ANIMA (Special Edition)",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/c6/26/dbc62690-3295-500f-4ee6-c81c3c554046/jacket_VVXX00700B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%9F%E3%83%83%E3%82%AF/1538287302?i=1538287305&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "メメント・モリ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/47/a2/7147a21b-b66f-5451-b773-703b4e8169e0/mzaf_2633241297353753354.plus.aac.p.m4a",
+   "album": "HUMAN",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/32/58/5a32588b-e13f-b775-0014-a8d3308f4264/4547366608403.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%A1%E3%83%B3%E3%83%88-%E3%83%A2%E3%83%AA/1670577490?i=1670578700&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "ライフ・イズ・ビューティフォー",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/9a/cf/739acf1f-e081-9e26-d7c8-093a38c1e0d1/mzaf_10634845668530680641.plus.aac.p.m4a",
+   "album": "HUMAN",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/32/58/5a32588b-e13f-b775-0014-a8d3308f4264/4547366608403.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%A4%E3%83%95-%E3%82%A4%E3%82%BA-%E3%83%93%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%95%E3%82%A9%E3%83%BC/1670577490?i=1670578699&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "レプリカ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/e3/6e/fde36e04-49a8-3f83-e1af-19ad5c8619c4/mzaf_1077434717918024153.plus.aac.p.m4a",
+   "album": "ELZA（神崎エルザ starring ReoNa）",
+   "year": "2018",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b9/ab/7f/b9ab7fc3-0938-7356-bc9d-3d45e59b11d1/jacket_VVCL01261B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E3%83%AC%E3%83%97%E3%83%AA%E3%82%AB/1538286134?i=1538286139&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "一番星",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/4d/ca/e64dca1b-8066-4c91-46d9-8df3df58b46e/mzaf_11516589126110147833.plus.aac.p.m4a",
+   "album": "Alive(Special Edition)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ca/8f/68/ca8f68b3-8abe-5b2b-4df3-2c6dd03955aa/4547366593631.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E4%B8%80%E7%95%AA%E6%98%9F/1653074316?i=1653074322&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "上をちょっとだけ向いて歩こう",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/6a/de/076adebc-1c5b-496d-5df0-c4879f88b87d/mzaf_9907410467042495999.plus.aac.p.m4a",
+   "album": "Lv.1 職業:人間 (Special Edition)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/95/f0/0b95f0f7-2a86-08d0-56c9-bc4b49132dbe/4547366843941.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E4%B8%8A%E3%82%92%E3%81%A1%E3%82%87%E3%81%A3%E3%81%A8%E3%81%A0%E3%81%91%E5%90%91%E3%81%84%E3%81%A6%E6%AD%A9%E3%81%93%E3%81%86/6802137051?i=6802137362&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "不良少女白書",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/f8/e8/9cf8e836-55ee-de66-8e6d-69a5d127dec7/mzaf_18325936838792904622.plus.aac.p.m4a",
+   "album": "ガジュマル ～Heaven in the Rain～(Special Edition)",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a4/67/13/a4671367-adaa-6e59-d791-01d93da24053/4547366668469.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E4%B8%8D%E8%89%AF%E5%B0%91%E5%A5%B3%E7%99%BD%E6%9B%B8/1727997542?i=1727997545&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "原作者",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/12/8a/99128a92-d82f-7ddb-6fa2-d51a6cb4851f/mzaf_15682368089735747934.plus.aac.p.m4a",
+   "album": "R.I.P.(Special Edition)",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/13/1c/67/131c6714-3abb-9995-4817-a29f4486cc9c/4547366654684.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%8E%9F%E4%BD%9C%E8%80%85/1714768184?i=1714768430&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "命という病",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/22/04/aa2204f7-5993-de66-7820-e54f8d0de4d7/mzaf_12750960842858125178.plus.aac.p.m4a",
+   "album": "HEART",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/26/be/d226be16-eff4-0744-fb0e-397b5e05ef20/4547366774955.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%91%BD%E3%81%A8%E3%81%84%E3%81%86%E7%97%85/1839166271?i=1839166535&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "地球が一枚の板だったら",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/d7/d3/c1d7d32b-fdaa-2fd8-bfb6-8505b76b2491/mzaf_840985003837247218.plus.aac.p.m4a",
+   "album": "地球が一枚の板だったら",
+   "year": "2023",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a9/fa/b9/a9fab91e-f8bc-19f2-948e-d6a39ab41796/4547366620948.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%9C%B0%E7%90%83%E3%81%8C%E4%B8%80%E6%9E%9A%E3%81%AE%E6%9D%BF%E3%81%A0%E3%81%A3%E3%81%9F%E3%82%89/1684888481?i=1684888939&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "心痛",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/c0/b5/9cc0b57b-5ff0-8eca-2753-ea5adfce7fad/mzaf_4349948929911260232.plus.aac.p.m4a",
+   "album": "Amore (Special Edition)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/c0/5c/d0c05ce3-28ba-545b-968c-bd0cea654e82/4547366835731.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%BF%83%E7%97%9B/6788717424?i=6788717445&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "心音",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/a5/a1/21a5a10c-c32e-6d39-8d8e-0810ef88a98d/mzaf_13038304610104874703.plus.aac.p.m4a",
+   "album": "unknown",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/ef/e7/68efe7d2-2493-269a-a29a-1fa4c042a9fe/4547366475357.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E5%BF%83%E9%9F%B3/1532050852?i=1532050862&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "怪物の詩",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/16/c7/d016c70e-206a-a2f0-27be-572ecbf7c874/mzaf_14959524032033539696.plus.aac.p.m4a",
+   "album": "unknown",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/ef/e7/68efe7d2-2493-269a-a29a-1fa4c042a9fe/4547366475357.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%80%AA%E7%89%A9%E3%81%AE%E8%A9%A9/1532050852?i=1532050858&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "敗走",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/eb/8e/4deb8e2c-5828-1d0d-5f25-500e6400d793/mzaf_2809838695808162812.plus.aac.p.m4a",
+   "album": "Lv.1 職業:人間 (Special Edition)",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/95/f0/0b95f0f7-2a86-08d0-56c9-bc4b49132dbe/4547366843941.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%95%97%E8%B5%B0/6802137051?i=6802137360&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "決意の朝に",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/96/c0/9e96c0af-1f8c-d0d0-58c8-c0aeb4e913af/mzaf_12252756705131139501.plus.aac.p.m4a",
+   "album": "Null",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d5/2f/15/d52f159a-6634-c512-33e4-ebc97c0ad6b0/jacket_VVCL01489B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E6%B1%BA%E6%84%8F%E3%81%AE%E6%9C%9D%E3%81%AB/1537903938?i=1537903951&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "猫失格",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/66/98/546698d9-4804-8be9-f681-7805bae3d456/mzaf_17375985898229079677.plus.aac.p.m4a",
+   "album": "シャル・ウィ・ダンス?(Special Edition)",
+   "year": "2022",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e8/e9/0a/e8e90ae9-1cee-1352-b47e-677b39cab47f/4547366575590.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%8C%AB%E5%A4%B1%E6%A0%BC/1634188067?i=1634188340&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "生きてるだけでえらいよ",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/83/e3/9983e3f7-74e7-abc1-797a-70c58604ec13/mzaf_5092363431881364532.plus.aac.p.m4a",
+   "album": "ないない (Special Edition)",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/54/b3/d154b3ba-0fd6-75f3-7c13-1173139703ed/4547366508550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%8D%E3%81%A6%E3%82%8B%E3%81%A0%E3%81%91%E3%81%A7%E3%81%88%E3%82%89%E3%81%84%E3%82%88/1562120996?i=1562121004&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "生命換装",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/e8/4a/7be84abc-4012-7e76-7e1c-38f458ab296e/mzaf_13438110614110320283.plus.aac.p.m4a",
+   "album": "生命換装",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/09/6d/6a096d8e-61f5-25b8-bd0b-ff073170abc7/4547366773064.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%94%9F%E5%91%BD%E6%8F%9B%E8%A3%85/1835368638?i=1835368640&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "生命線",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/6f/20/fc6f203b-7042-8629-367c-38497662a344/mzaf_16813596079014866444.plus.aac.p.m4a",
+   "album": "月姫 -A piece of blue glass moon- THEME SONG E.P.",
+   "year": "2021",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/df/20/f5/df20f534-9b6d-ba62-9a8d-838c436e1455/4547366525489.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%94%9F%E5%91%BD%E7%B7%9A/1580904295?i=1580904297&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "私たちの讃歌",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/a5/49/c5a549ea-8398-5e18-fbee-a32594c4f7c8/mzaf_411583726868031632.plus.aac.p.m4a",
+   "album": "私たちの讃歌",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/5a/07/db5a0701-58cc-e20a-a4fc-821d1624a09e/4547366708394.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%AE%E8%AE%83%E6%AD%8C/1767965846?i=1767965848&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "結々の唄",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/23/23/a32323c5-44d7-8011-bf3a-93ac52636bfb/mzaf_13132673422753725062.plus.aac.p.m4a",
+   "album": "結々の唄",
+   "year": "2026",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/0d/06/f70d06a8-5eef-3c63-1848-0a78ca664c5f/4547366809237.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%B5%90%E3%80%85%E3%81%AE%E5%94%84/1878048608?i=1878048614&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "絶望年表",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/b2/a6/5cb2a618-c952-3834-29f1-99a7d1f12dcc/mzaf_5968072732353080897.plus.aac.p.m4a",
+   "album": "unknown",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/ef/e7/68efe7d2-2493-269a-a29a-1fa4c042a9fe/4547366475357.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E7%B5%B6%E6%9C%9B%E5%B9%B4%E8%A1%A8/1532050852?i=1532050864&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "芥",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/75/a7/c375a736-37c0-758f-ba41-5fdff77d488b/mzaf_7694599908083707776.plus.aac.p.m4a",
+   "album": "HEART",
+   "year": "2025",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/26/be/d226be16-eff4-0744-fb0e-397b5e05ef20/4547366774955.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%8A%A5/1839166271?i=1839166539&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "葬送の儀",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/42/7a/ae427ae3-a911-8b31-97b2-25960ab27e26/mzaf_11654279334581221721.plus.aac.p.m4a",
+   "album": "Prologue（神崎エルザ starring ReoNa）",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/a5/a6/e3a5a6bf-f87c-6ac1-1e6e-18b8a17d2c8b/jacket_VVXX00428B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%91%AC%E9%80%81%E3%81%AE%E5%84%80/1537908574?i=1537908848&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "虹の彼方に",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/d8/6e/a5d86eab-69e1-9c80-ff23-e0f2d6774bb9/mzaf_8699199419339528234.plus.aac.p.m4a",
+   "album": "forget-me-not",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c7/25/31/c7253132-13c9-764c-1e27-9f75895f65d8/jacket_VVXX00376B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E8%99%B9%E3%81%AE%E5%BD%BC%E6%96%B9%E3%81%AB/1538286824?i=1538286827&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "雨に唄えば",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/65/2b/d8652be2-f40e-c3db-cf17-51a482b6a7e3/mzaf_13650412225249662838.plus.aac.p.m4a",
+   "album": "ANIMA (Special Edition)",
+   "year": "2020",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/c6/26/dbc62690-3295-500f-4ee6-c81c3c554046/jacket_VVXX00700B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9B%A8%E3%81%AB%E5%94%84%E3%81%88%E3%81%B0/1538287302?i=1538287304&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "革命",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/8d/e8/3b8de818-655c-2dfe-6319-5f1d588fa946/mzaf_7286243617366959871.plus.aac.p.m4a",
+   "album": "ELZA2（神崎エルザ starring ReoNa）",
+   "year": "2024",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/4c/6e/464c6ec1-8312-ca01-f6ae-01a3ec195668/4547366724844.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%9D%A9%E5%91%BD/1784233042?i=1784233046&uo=4"
+  },
+  {
+   "artist": "reona",
+   "title": "黄金の輝き",
+   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/e3/c9/fde3c934-a06d-74f0-00a5-a195d0d33beb/mzaf_861822360699163468.plus.aac.p.m4a",
+   "album": "黄金の輝き",
+   "year": "2019",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/14/c9/18/14c91869-cfb7-792d-7621-eb40e04d0ad2/jacket_ANXX00958B00Z_550.jpg/300x300bb.jpg",
+   "link": "https://music.apple.com/jp/album/%E9%BB%84%E9%87%91%E3%81%AE%E8%BC%9D%E3%81%8D/1535802476?i=1535802477&uo=4"
   }
  ],
- "noPreview": []
+ "noPreview": {
+  "yorushika": [],
+  "reona": []
+ }
 }

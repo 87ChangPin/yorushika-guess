@@ -1,4 +1,4 @@
-"""從 iTunes Search API 取得 ヨルシカ 的歌曲與 30 秒試聽網址，輸出 songs.json。
+"""從 iTunes Search API 取得歌曲與 30 秒試聽網址，輸出 songs.json。
 
 只存試聽「網址」，不下載音檔。用法：python build_songs.py
 """
@@ -9,20 +9,36 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
-ARTIST_ID = 1250709916  # ヨルシカ
 COUNTRY = "jp"
 
-# 純音樂的過場曲（沒有歌聲，幾乎猜不出來）
-INSTRUMENTALS = {
-    "4/10", "5/6", "7/13", "8/31",
-    "森の教会", "海底、月明かり",
-    "夏陰、ピアノを弾く",
-    "青年期、空き巣", "幼年期、思い出の中", "朱夏期、音楽泥棒", "音楽泥棒の自白",
-}
-# 翻唱別人的歌（致敬專輯）
-COVERS = {"DARMA GRAND PRIX", "Make-up Shadow"}
+ARTISTS = [
+    {
+        "id": "yorushika", "name": "ヨルシカ", "search": "ヨルシカ",
+        "itunes": {1250709916: ""},
+        # 純音樂過場曲（沒有歌聲，幾乎猜不出來）與翻唱曲
+        "exclude": {
+            "4/10", "5/6", "7/13", "8/31",
+            "森の教会", "海底、月明かり", "夏陰、ピアノを弾く",
+            "青年期、空き巣", "幼年期、思い出の中", "朱夏期、音楽泥棒", "音楽泥棒の自白",
+            "DARMA GRAND PRIX", "Make-up Shadow",
+        },
+    },
+    {
+        "id": "reona", "name": "ReoNa", "search": "ReoNa",
+        # 神崎エルザ starring ReoNa 的歌也是 ReoNa 唱的，一起算
+        "itunes": {1401871894: "", 1401871891: "神崎エルザ starring ReoNa"},
+        "exclude": set(),
+    },
+]
 
-VERSION_RE = re.compile(r"\s*[\(（\[]([^)）\]]*(re-?recording|ver\.?|version|remix|live|edit|instrumental|inst\.?)[^)）\]]*)[\)）\]]\s*$", re.I)
+# 版本標記：會被拿掉，同一首歌的各種版本合併成一首
+VERSION_WORDS = (r"re-?recording|instrumental|inst\.?|tv\s*(ver|size)|game\s*size|live|concert|remix|"
+                 r"first take|monster siren|english|naked|acoustic|mix|plus unknown|the days|ver\.?|version|edit")
+VERSION_TAIL = re.compile(
+    rf"(\s+\([^()]*({VERSION_WORDS})[^()]*\)|\s+-[^-]*({VERSION_WORDS})[^-]*-|\s+-\s+From THE FIRST TAKE|"
+    rf"\s+-\s+SACRA BEATS Singles|\s+\"[^\"]*\")\s*$", re.I)
+# 選試聽時避開的版本
+AVOID = re.compile(r"instrumental|live|concert|remix|tv|size|english|naked|acoustic|mix|first take|plus|the days|re-?recording", re.I)
 
 
 def fetch(url):
@@ -32,52 +48,69 @@ def fetch(url):
 
 
 def base_title(name):
-    return VERSION_RE.sub("", name).strip()
+    prev = None
+    while prev != name:
+        prev, name = name, VERSION_TAIL.sub("", name).strip()
+    return unicodedata.normalize("NFC", name)
 
 
-def main():
-    sys.stdout.reconfigure(encoding="utf-8")
-    urls = [
-        f"https://itunes.apple.com/lookup?id={ARTIST_ID}&country={COUNTRY}&entity=song&limit=200",
-        "https://itunes.apple.com/search?" + urllib.parse.urlencode(
-            {"term": "ヨルシカ", "country": COUNTRY, "media": "music", "entity": "song", "limit": 200}),
-    ]
+def build_artist(a):
+    urls = [f"https://itunes.apple.com/lookup?id={i}&country={COUNTRY}&entity=song&limit=200" for i in a["itunes"]]
+    urls.append("https://itunes.apple.com/search?" + urllib.parse.urlencode(
+        {"term": a["search"], "country": COUNTRY, "media": "music", "entity": "song", "limit": 200}))
     tracks = []
     for u in urls:
         tracks += [r for r in fetch(u)["results"]
-                   if r.get("wrapperType") == "track" and r.get("artistId") == ARTIST_ID]
+                   if r.get("wrapperType") == "track" and r.get("artistId") in a["itunes"]]
 
     groups = {}
     for t in tracks:
-        title = unicodedata.normalize("NFC", base_title(t["trackName"]))
-        groups.setdefault(title, []).append(t)
+        groups.setdefault(base_title(t["trackName"]), []).append(t)
 
     songs, no_preview, excluded = [], [], []
     for title, ts in sorted(groups.items()):
-        if title in INSTRUMENTALS or title in COVERS:
+        if title in a["exclude"]:
             excluded.append(title)
             continue
         with_prev = [t for t in ts if t.get("previewUrl")]
         if not with_prev:
             no_preview.append(title)
             continue
-        # 優先用原始版本（不是 Re-Recording），再挑最早發行的
-        with_prev.sort(key=lambda t: (t["trackName"] != title, t.get("releaseDate", "")))
+        # 優先：原名的錄音室版本 → 不是現場/伴奏/TV 版 → 最早發行
+        with_prev.sort(key=lambda t: (t["trackName"] != title,
+                                      bool(AVOID.search(t["trackName"])) or bool(AVOID.search(t.get("collectionName", ""))),
+                                      t.get("releaseDate", "")[:10],
+                                      title not in t.get("collectionName", "")))  # 同一天時優先用該曲的單曲
         t = with_prev[0]
+        if AVOID.search(t["trackName"]) and re.search("instrumental", t["trackName"], re.I):
+            no_preview.append(title)  # 只有伴奏版，沒有歌聲版
+            continue
+        album = re.sub(r" - (Single|EP)$", "", t.get("collectionName", ""))
+        credit = a["itunes"][t["artistId"]]
         songs.append({
+            "artist": a["id"],
             "title": title,
             "preview": t["previewUrl"],
-            "album": re.sub(r" - (Single|EP)$", "", t.get("collectionName", "")),
+            "album": f"{album}（{credit}）" if credit else album,
             "year": t.get("releaseDate", "")[:4],
             "art": t.get("artworkUrl100", "").replace("100x100bb", "300x300bb"),
             "link": t.get("trackViewUrl", ""),
         })
+    return songs, no_preview, excluded
 
-    out = {"songs": songs, "noPreview": no_preview}
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    out = {"artists": [], "songs": [], "noPreview": {}}
+    for a in ARTISTS:
+        songs, no_preview, excluded = build_artist(a)
+        out["artists"].append({"id": a["id"], "name": a["name"]})
+        out["songs"] += songs
+        out["noPreview"][a["id"]] = no_preview
+        print(f"[{a['name']}] 可玩 {len(songs)} 首；沒有試聽 {len(no_preview)} 首：{no_preview}")
+        print(f"[{a['name']}] 排除 {len(excluded)} 首：{excluded}")
     with open("songs.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
-    print(f"可玩 {len(songs)} 首；沒有試聽 {len(no_preview)} 首：{no_preview}")
-    print(f"排除（純音樂/翻唱）{len(excluded)} 首：{excluded}")
 
 
 if __name__ == "__main__":

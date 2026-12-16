@@ -64,6 +64,8 @@ h1 { font-size: 1.35rem; margin: 18px 0 8px; font-weight: 700; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
 .field-label { display: block; font-size: .9rem; color: var(--dim); margin-bottom: 10px; }
 .chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.chips3 { grid-template-columns: repeat(3, 1fr); }
+.field-label.gap { margin-top: 18px; }
 .chips button {
   padding: 10px 0; border-radius: 12px; border: 1px solid var(--line); background: transparent; transition: .15s;
 }
@@ -133,7 +135,7 @@ h1 { font-size: 1.35rem; margin: 18px 0 8px; font-weight: 700; }
 }
 .suggest li { padding: 10px 12px; border-radius: 10px; cursor: pointer; }
 .suggest li.act, .suggest li:hover { background: rgba(142, 197, 230, .18); }
-.suggest li small { color: var(--dim); margin-left: 8px; font-size: .75rem; }
+.suggest li small, .tag { color: var(--dim); margin-left: 8px; font-size: .75rem; }
 .msg { min-height: 1.3em; margin: 8px 2px; font-size: .88rem; color: var(--bad); }
 .guess-actions { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; }
 
@@ -174,3 +176,6 @@ h1 { font-size: 1.35rem; margin: 18px 0 8px; font-weight: 700; }
   .seg-lab { font-size: .6rem; }
   .play { width: 100px; height: 100px; }
 }
+
+.tag { display: inline-block; }
+.song-title .tag { font-size: .72rem; font-weight: 400; color: var(--dim); margin-left: 8px; }
