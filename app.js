@@ -21,10 +21,12 @@ const el = {
   modeMenu: $("modeMenu"), artistBlock: $("artistBlock"), coverNote: $("coverNote"), coverCount: $("coverCount"),
   coverBox: $("coverBox"), coverImg: $("coverImg"), setupTitle: $("setupTitle"), setupLead: $("setupLead"),
   setupNote: $("setupNote"), nowArtistLine: $("nowArtistLine"),
+  diffToggle: $("diffToggle"), choices: $("choices"),
 };
 let mode = "song";   // song = 聽歌猜歌名；cover = 猜封面
 let COVERS = [];     // 猜封面用的影片
 let focus = [50, 50];
+let diff = localStorage.getItem("yorune-diff") === "easy" ? "easy" : "hard"; // easy = 六選一；hard = 打字
 
 let SONGS = [];      // 全部歌
 let POOL = [];       // 目前選的歌手的歌（也是歌名清單）
@@ -276,6 +278,38 @@ function applyZoom(z) {
   el.coverImg.style.transform = `scale(${z})`;
 }
 
+/* ---------- 簡單（六選一）／困難（打字） ---------- */
+function setDiff(d) {
+  diff = d;
+  localStorage.setItem("yorune-diff", d);
+  document.body.classList.toggle("easy", d === "easy");
+  el.diffToggle.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.d === d));
+  el.choices.hidden = d !== "easy";
+  if (d === "easy" && !el.game.hidden && !answered && round[idx]) buildChoices();
+}
+function buildChoices() {
+  const song = round[idx];
+  const seen = new Set([song.key]);
+  const wrong = [];
+  for (const s of shuffle([...POOL])) {
+    if (wrong.length >= 5) break;
+    if (!seen.has(s.key)) { seen.add(s.key); wrong.push(s); }
+  }
+  const opts = shuffle([song, ...wrong]);
+  el.choices.innerHTML = opts.map((s, i) =>
+    `<button type="button" data-i="${i}">${esc(s.title)}${tagOf(s) ? `<small>${esc(tagOf(s))}</small>` : ""}</button>`).join("");
+  el.choices.onclick = (e) => {
+    const b = e.target.closest("button");
+    if (!b || answered) return;
+    const s = opts[+b.dataset.i];
+    finish(s.key === song.key ? "ok" : "bad", s.title + (tagOf(s) ? `（${tagOf(s)}）` : ""));
+  };
+}
+el.diffToggle.addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (b) setDiff(b.dataset.d);
+});
+
 /* ---------- 每一首 ---------- */
 function loadSong() {
   stop();
@@ -291,6 +325,7 @@ function loadSong() {
   el.msg.textContent = "";
   el.extendBtn.hidden = false;
   closeSuggest();
+  if (diff === "easy") buildChoices();
   if (mode === "cover") {
     focus = [15 + Math.random() * 70, 15 + Math.random() * 70];
     el.coverImg.style.transition = "none";
@@ -471,6 +506,7 @@ function finish(status, guess) {
     el.revMeta.innerHTML = `${esc(song.album)}${song.year ? "・" + song.year : ""}${song.link ? `・<a href="${esc(song.link)}" target="_blank" rel="noopener">Apple Music</a>` : ""}`;
     el.revGuess.textContent = status === "bad" ? `你猜：${guess}` : status === "ok" ? `聽了 ${fmt(STEPS[step])} 秒就猜到` : "";
     el.fullBtn.hidden = status === "error";
+    if (status !== "error") play(30); // 送出（或跳過）後直接從頭播完整 30 秒
   }
   const unit = mode === "cover" ? "部" : "首";
   el.nextBtn.textContent = idx === round.length - 1 ? "看結果" : `下一${unit}`;
@@ -481,6 +517,10 @@ function finish(status, guess) {
 el.fullBtn.addEventListener("click", () => {
   if (el.playBtn.classList.contains("playing")) stop(); else play(30);
 });
+// 播放中時，按鈕顯示「停止」
+new MutationObserver(() => {
+  el.fullBtn.textContent = el.playBtn.classList.contains("playing") ? "■ 停止播放" : "▶ 再播一次完整試聽";
+}).observe(el.playBtn, { attributes: true, attributeFilter: ["class"] });
 el.nextBtn.addEventListener("click", () => {
   if (!answered) return;
   idx++;
@@ -507,3 +547,5 @@ function showResult() {
   }).join("");
   show("result");
 }
+
+setDiff(diff);

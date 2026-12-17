@@ -45,6 +45,8 @@ button { cursor: pointer; }
   width: 100%; padding: 16px 18px 6px;
 }
 .top .counter { margin-left: auto; }
+.top .diff { margin-left: 10px; }
+.top .counter[hidden] + .diff { margin-left: auto; }
 .menu-btn {
   display: none; width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--line);
   background: transparent; place-items: center; flex: none;
@@ -231,3 +233,26 @@ h1 { font-size: 1.35rem; margin: 18px 0 8px; font-weight: 700; }
 }
 body.cover-mode .play { display: none; }
 body.cover-mode .clip-label { margin-top: 12px; }
+
+/* ---------- 簡單／困難 ---------- */
+.diff { display: inline-flex; border: 1px solid var(--line); border-radius: 99px; overflow: hidden; flex: none; }
+.diff button { background: none; border: 0; color: var(--dim); padding: 5px 12px; font: inherit; font-size: .85rem; cursor: pointer; }
+.diff button.on { background: var(--moon); color: #1a2233; font-weight: 700; }
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+.choices button {
+  background: var(--card); border: 1px solid var(--line); color: inherit; border-radius: 12px;
+  padding: 12px 10px; font: inherit; text-align: left; cursor: pointer; line-height: 1.35;
+}
+.choices button:hover { border-color: var(--sky); }
+.choices button small { display: block; color: var(--dim); font-size: .75rem; margin-top: 2px; }
+body.easy #combo, body.easy #submitBtn { display: none; }
+body.easy .guess-actions { grid-template-columns: 1fr; }
+.counter { white-space: nowrap; }
+@media (max-width: 520px) {
+  .brand-text small { display: none; }
+  .brand-text b { white-space: nowrap; }
+  .counter { padding: 4px 9px; font-size: .8rem; }
+  .diff button { padding: 5px 9px; }
+  .choices button { padding: 10px 9px; font-size: .92rem; }
+}
+@media (max-width: 330px) { .choices { grid-template-columns: 1fr; } }

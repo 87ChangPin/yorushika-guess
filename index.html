@@ -24,6 +24,10 @@
     <span class="brand-text"><b>夜音</b><small>Yorune · 聽片段猜歌</small></span>
   </a>
   <span id="counter" class="counter" hidden></span>
+  <div id="diffToggle" class="diff" role="group" aria-label="難度">
+    <button type="button" data-d="easy">簡單</button>
+    <button type="button" data-d="hard" class="on">困難</button>
+  </div>
 </header>
 
 <div class="layout">
@@ -85,7 +89,8 @@
     </div>
 
     <form id="guessForm" class="guess" autocomplete="off">
-      <div class="combo">
+      <div id="choices" class="choices" hidden></div>
+      <div class="combo" id="combo">
         <input id="guessInput" type="text" placeholder="輸入歌名搜尋…" aria-label="歌名" spellcheck="false">
         <ul id="suggest" class="suggest" role="listbox" hidden></ul>
       </div>
