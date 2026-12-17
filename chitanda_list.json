@@ -1,0 +1,628 @@
+{
+"_說明": "Chitanda 的 YouTube Music 歌單（list=PL70qtIZkXN4OHWeztJwkPH85wLL_wK2FD）。沒有 track 的條目會自動找歌名相同、歌手包含 artist 的最早錄音室版本；有 track 的照 miku_list 的寫法。",
+"songs": [
+{
+"title": "Be My Star",
+"term": "Be My Star LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "iDl163WeekA"
+},
+{
+"title": "All Eyes On Me",
+"term": "All Eyes On Me LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "2kYFsRa0-Ko"
+},
+{
+"title": "Accelerate",
+"term": "Accelerate LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "CWDelrgmpvg"
+},
+{
+"title": "Clickbait",
+"term": "Clickbait LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "iUvurMSlBPg"
+},
+{
+"title": "ハゼ馳せる果てるまで",
+"term": "ハゼ馳せる果てるまで ずっと真夜中でいいのに",
+"artist": "ずっと真夜中でいいのに",
+"vid": "SUnmX5-oHlw"
+},
+{
+"title": "Satellites",
+"term": "Satellites NieN",
+"artist": "NieN",
+"vid": "zD1flCtGy-Q"
+},
+{
+"title": "Goddess of Victory",
+"term": "Goddess of Victory Cosmograph",
+"artist": "Cosmograph",
+"vid": "UbqmOcrXv6I"
+},
+{
+"title": "星座になれたら",
+"term": "星座になれたら 結束バンド",
+"artist": "結束バンド",
+"vid": "-LwBbLa_Vhc"
+},
+{
+"title": "Spoken For",
+"term": "Spoken For FLAVOR FOLEY",
+"vid": "WT40PbrSRnk",
+"artist": "FLAVOR FOLEY"
+},
+{
+"title": "マジック・メイド",
+"term": "マジック・メイド MIMI",
+"artist": "MIMI",
+"vid": "qfwAaXD1Ml4"
+},
+{
+"title": "星屑ビーナス",
+"term": "星屑ビーナス Aimer",
+"artist": "Aimer",
+"vid": "QFryFamyq4U"
+},
+{
+"title": "Ref:rain",
+"term": "Ref:rain Aimer",
+"artist": "Aimer",
+"vid": "XF1Cblkt3Ic"
+},
+{
+"title": "Last Stardust",
+"term": "Last Stardust Aimer",
+"artist": "Aimer",
+"vid": "ngm99aJh7ig"
+},
+{
+"title": "Brave Shine",
+"term": "Brave Shine Aimer",
+"artist": "Aimer",
+"vid": "hvVN2i6o4A4"
+},
+{
+"title": "I beg you",
+"term": "I beg you Aimer",
+"artist": "Aimer",
+"vid": "_aJgYCANh_o"
+},
+{
+"title": "After Rain",
+"term": "After Rain Aimer",
+"artist": "Aimer",
+"vid": "g4IEhywhzIs"
+},
+{
+"title": "花びらたちのマーチ",
+"term": "花びらたちのマーチ Aimer",
+"artist": "Aimer",
+"vid": "WvCzb1zSkfM"
+},
+{
+"title": "Black Bird",
+"term": "Black Bird Aimer",
+"artist": "Aimer",
+"vid": "DNCN1II0G-4"
+},
+{
+"title": "April Showers",
+"term": "April Showers Aimer",
+"artist": "Aimer",
+"vid": "b9v63hkj024"
+},
+{
+"title": "悲しみはオーロラに",
+"term": "悲しみはオーロラに Aimer",
+"artist": "Aimer",
+"vid": "qeEIfm6FXxg"
+},
+{
+"title": "六等星の夜",
+"term": "六等星の夜 Aimer",
+"artist": "Aimer",
+"vid": "ar9Q4VRp71Y"
+},
+{
+"title": "AM02:00",
+"term": "AM02:00 Aimer",
+"artist": "Aimer",
+"vid": "-Hn6O-WvD7o"
+},
+{
+"title": "夜行列車〜nothing to lose〜",
+"term": "夜行列車〜nothing to lose〜 Aimer",
+"artist": "Aimer",
+"vid": "p-6v_Wfvw5E"
+},
+{
+"title": "寂しくて眠れない夜は",
+"term": "寂しくて眠れない夜は Aimer",
+"artist": "Aimer",
+"vid": "IEhDTlBjJFw"
+},
+{
+"title": "ギターと孤独と蒼い惑星",
+"term": "ギターと孤独と蒼い惑星 結束バンド",
+"artist": "結束バンド",
+"vid": "fYBQJfPBmRg"
+},
+{
+"title": "カラカラ",
+"term": "カラカラ 結束バンド",
+"artist": "結束バンド",
+"vid": "3RWMMNsULsA"
+},
+{
+"title": "青春コンプレックス",
+"term": "青春コンプレックス 結束バンド",
+"artist": "結束バンド",
+"vid": "RWFW1OSlMkM"
+},
+{
+"title": "勘冴えて悔しいわ",
+"term": "勘冴えて悔しいわ ずっと真夜中でいいのに",
+"artist": "ずっと真夜中でいいのに",
+"vid": "TRdnYZtnNis"
+},
+{
+"title": "秒針を噛む",
+"term": "秒針を噛む ずっと真夜中でいいのに",
+"artist": "ずっと真夜中でいいのに",
+"vid": "0ad7f0H5wmY"
+},
+{
+"title": "THE REDHOOD",
+"term": "THE REDHOOD Cosmograph",
+"artist": "Cosmograph",
+"vid": "rErd6UAXgBU"
+},
+{
+"title": "Hurricanes",
+"term": "Hurricanes LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "JtoRB2XZpsY"
+},
+{
+"title": "Rising Higher",
+"term": "Rising Higher LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "-vWyKUrYyJw"
+},
+{
+"title": "Unbreakable",
+"term": "Unbreakable LEVEL NINE",
+"artist": "LEVEL NINE",
+"exact": true,
+"vid": "OFzl-NJLqw8"
+},
+{
+"title": "Yes, my commander",
+"term": "Yes, my commander LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "kmISel3nFuk"
+},
+{
+"title": "Into the Fire",
+"term": "Into the Fire LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "zyau_YFlkuo"
+},
+{
+"title": "Unbreakable Sphere",
+"term": "Unbreakable Sphere LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "NGx-E5Ma8c0"
+},
+{
+"title": "The Clarion Call",
+"term": "The Clarion Call LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "_hYyAldml5A"
+},
+{
+"title": "Archemy",
+"term": "Archemy LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "ib-_HvkeLEY"
+},
+{
+"title": "Lucky Night",
+"term": "Lucky Night LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "t_bdUyIkn_c"
+},
+{
+"title": "BOOM THE GHOST!",
+"term": "BOOM THE GHOST! LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "-WaIe0IGexQ"
+},
+{
+"title": "Arkis - Only One -",
+"term": "Arkis - Only One - LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "W32OW0dT3IM"
+},
+{
+"title": "Nothin' on You",
+"term": "Nothin' on You Bruno Mars B.o.B",
+"artist": "B.o.B|ビー・オー・ビー",
+"vid": "YVev0EXDSm0",
+"track": "Nothin' On You (feat. Bruno Mars)", "album": "Bobby Ray"
+},
+{
+"title": "Machine",
+"term": "Machine Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "pvw_6NiF1f8"
+},
+{
+"title": "Friction",
+"term": "Friction Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "qzNGoiVrXNk"
+},
+{
+"title": "Demons",
+"term": "Demons Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "y4FiCl-tUJc"
+},
+{
+"title": "Birds",
+"term": "Birds Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "Sa-dxgZt4rY"
+},
+{
+"title": "I'm So Sorry",
+"term": "I'm So Sorry Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "MzK09EuJnwE"
+},
+{
+"title": "Shots",
+"term": "Shots Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "ZHq86umoPr8"
+},
+{
+"title": "Roots",
+"term": "Roots Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "dWznTIKG26k"
+},
+{
+"title": "Bleeding Out",
+"term": "Bleeding Out Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "kcMU_iT9aDM"
+},
+{
+"title": "Gold",
+"term": "Gold Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "Q5duRwIpsd8"
+},
+{
+"title": "狂乱 Hey Kids!!",
+"term": "狂乱 Hey Kids!! THE ORAL CIGARETTES",
+"artist": "THE ORAL CIGARETTES",
+"vid": "IHaUGQVrBa8"
+},
+{
+"title": "Cadmium Colors",
+"term": "Cadmium Colors Jamie Paige",
+"artist": "Jamie Paige",
+"vid": "qjEGMvJgv0E"
+},
+{
+"title": "サイエンス",
+"term": "サイエンス MIMI",
+"artist": "MIMI",
+"vid": "HFYhFpdE10E"
+},
+{
+"title": "BIRDBRAIN",
+"term": "BIRDBRAIN Jamie Paige",
+"artist": "Jamie Paige",
+"vid": "dBLzh47wdrU"
+},
+{
+"title": "テレパシ",
+"term": "テレパシ DECO*27",
+"track": "テレパシ",
+"artist": "初音ミク",
+"vid": "AVIo9K-DrcY"
+},
+{
+"title": "ヴァンパイア",
+"term": "ヴァンパイア DECO*27",
+"track": "ヴァンパイア",
+"album": "ヴァンパイア - Single",
+"vid": "LzwAnMLnwS4"
+},
+{
+"title": "39",
+"term": "39 sasakure.UK",
+"track": "39 (feat. 初音ミク)",
+"vid": "sbPUmI4rgsY"
+},
+{
+"title": "Machine Love",
+"term": "Machine Love Jamie Paige",
+"artist": "Jamie Paige",
+"vid": "NKSqoIGYzGY"
+},
+{
+"title": "メルト",
+"term": "メルト supercell",
+"track": "メルト (CPK! Remix)",
+"artist": "ryo (supercell) & 初音ミク",
+"exact": true,
+"allowRemix": true,
+"vid": "4u7FTSfCcmg"
+},
+{
+"title": "ブラック★ロックシューター",
+"term": "ブラック★ロックシューター",
+"track": "ブラック★ロックシューター (Cover)",
+"artist": "カグラナナ",
+"exact": true,
+"vid": "g7TCluDVbBE"
+},
+{
+"title": "君の体温",
+"term": "君の体温 クワガタP",
+"track": "君の体温",
+"artist": "初音ミク",
+"vid": "tdVxy-D6jTM"
+},
+{
+"title": "初めての恋が終わる時",
+"term": "初めての恋が終わる時 supercell",
+"artist": "supercell",
+"vid": "zC7dLE_mZCg"
+},
+{
+"title": "深海少女",
+"term": "深海少女 ゆうゆ",
+"track": "深海少女 -deep sea girl- (feat. 初音ミク)",
+"vid": "46ULnljsIlE"
+},
+{
+"title": "Artifact",
+"term": "Artifact buzzG",
+"track": "Artifact",
+"artist": "初音ミク",
+"vid": "DvF3T0wPvRI"
+},
+{
+"title": "ローリンガール",
+"term": "ローリンガール アンハッピーリフレイン",
+"track": "ローリンガール",
+"artist": "wowaka",
+"exact": true,
+"vid": "vnw8zURAxkU"
+},
+{
+"title": "Radiant Revival",
+"term": "Radiant Revival Jamie Paige",
+"track": "Radiant Revival",
+"artist": "初音ミク",
+"vid": "aoD1ViXjmW8"
+},
+{
+"title": "トリプルバカ",
+"term": "トリプルバカ",
+"track": "とりぷるばか (feat. Hatsune Miku)",
+"vid": "HYKLZOo3DM4"
+},
+{
+"title": "ダダダダ天使",
+"term": "ダダダダ天使 ナナヲアカリ",
+"artist": "ナナヲアカリ",
+"vid": "G4x9nsBTHJM"
+},
+{
+"title": "チューリングラブ",
+"term": "チューリングラブ ナナヲアカリ",
+"artist": "ナナヲアカリ",
+"vid": "npSw6gt4PqI"
+},
+{
+"title": "ディスコミュ星人",
+"term": "ディスコミュ星人 ナナヲアカリ",
+"artist": "ナナヲアカリ",
+"vid": "vnwWUdgRm78"
+},
+{
+"title": "メルヘル小惑星",
+"term": "メルヘル小惑星 ナナヲアカリ",
+"artist": "ナナヲアカリ",
+"vid": "4_zGFSbj1Hk"
+},
+{
+"title": "逆走少女",
+"term": "逆走少女 ナナヲアカリ",
+"artist": "ナナヲアカリ",
+"vid": "zqXdyjs90xI"
+},
+{
+"title": "完全放棄宣言",
+"term": "完全放棄宣言 ナナヲアカリ",
+"artist": "ナナヲアカリ",
+"vid": "O1EiRHQtCeE"
+},
+{
+"title": "All Star",
+"term": "All Star Smash Mouth",
+"artist": "スマッシュ・マウス|Smash Mouth",
+"vid": "8ay_BkRuv-o"
+},
+{
+"title": "I'm a Believer",
+"term": "I'm a Believer Smash Mouth",
+"artist": "スマッシュ・マウス|Smash Mouth",
+"vid": "t-oGdkl8YEc"
+},
+{
+"title": "Catch the Moment",
+"term": "Catch the Moment LiSA",
+"artist": "LiSA",
+"vid": "GWysc_zFTIA"
+},
+{
+"title": "DAYS of DASH",
+"term": "DAYS of DASH 鈴木このみ",
+"artist": "鈴木このみ",
+"vid": "asSqfb7YP4Y"
+},
+{
+"title": "Break Beat Bark!",
+"term": "Break Beat Bark! 神田沙也加",
+"artist": "神田沙也加",
+"vid": "LuVIdzfWF0o"
+},
+{
+"title": "Ubiquitous dB",
+"term": "Ubiquitous dB 神田沙也加",
+"artist": "神田沙也加",
+"vid": "ozx4R6usDbw"
+},
+{
+"title": "未完成ストライド",
+"term": "未完成ストライド こだまさおり",
+"artist": "こだまさおり",
+"vid": "B0cwHF2C6E4"
+},
+{
+"title": "Amsterdam",
+"term": "Amsterdam Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "KL8a3VxWtf0"
+},
+{
+"title": "Wake Me Up When September Ends",
+"term": "Wake Me Up When September Ends Green Day",
+"artist": "グリーン・デイ|Green Day",
+"vid": "ulRXvH8VOl8"
+},
+{
+"title": "Boulevard of Broken Dreams",
+"term": "Boulevard of Broken Dreams Green Day",
+"artist": "グリーン・デイ|Green Day",
+"vid": "J0xe5DcnYSA"
+},
+{
+"title": "エブリデイワールド",
+"term": "エブリデイワールド 雪ノ下雪乃",
+"artist": "雪ノ下雪乃",
+"vid": "cQYVMq99PR8"
+},
+{
+"title": "Hello Alone",
+"term": "Hello Alone 雪ノ下雪乃",
+"artist": "雪ノ下雪乃",
+"vid": "QdpUhlgfW7k"
+},
+{
+"title": "奇縁ロマンス",
+"term": "奇縁ロマンス ナナヲアカリ",
+"artist": "ナナヲアカリ",
+"vid": "9GGDbVHz3yU"
+},
+{
+"title": "mede:mede",
+"term": "mede:mede Reol",
+"artist": "れをる|Reol",
+"vid": "yslFMoZVx7k"
+},
+{
+"title": "M@GICAL☆CURE! LOVE SHOT!",
+"term": "MAGICAL CURE LOVE SHOT SAWTOWNE",
+"track": "M@GICAL CURE! LOVE SHOT!",
+"album": "Single",
+"vid": "17JZKJlx5uI"
+},
+{
+"title": "モニタリング",
+"term": "モニタリング DECO*27",
+"artist": "DECO*27",
+"vid": "OjoLYGcbJcI"
+},
+{
+"title": "ワールドイズマイン",
+"term": "ワールドイズマイン supercell",
+"artist": "ryo (supercell) & 初音ミク",
+"vid": "OG8iL8UEksM",
+"track": "ワールドイズマイン (CPK! Remix)",
+"exact": true,
+"allowRemix": true
+},
+{
+"title": "POTETO CHIP",
+"term": "POTETO CHIP ROMA",
+"artist": "ROMA",
+"vid": "lrcBNLmcAlU"
+},
+{
+"title": "愛の詩",
+"term": "愛の詩 ラマーズP",
+"track": "愛の詩 (feat. 初音ミク)",
+"vid": "E2oRrLUxWKo"
+},
+{
+"title": "Tell Your World",
+"term": "Tell Your World livetune",
+"artist": "livetune",
+"vid": "4n94ukt15qg"
+},
+{
+"title": "ライアーダンサー",
+"term": "ライアーダンサー マサラダ",
+"artist": "マサラダ",
+"vid": "jblCQkH1lA4"
+},
+{
+"title": "太陽系デスコ",
+"term": "太陽系デスコ ナユタン星人",
+"track": "太陽系デスコ",
+"album": "ナユタン星からの物体Y",
+"exact": true,
+"vid": "oTQUont8VhQ"
+},
+{
+"title": "エイリアンエイリアン",
+"term": "エイリアンエイリアン ナユタン星人",
+"track": "エイリアンエイリアン",
+"album": "ナユタン星からの物体Y",
+"exact": true,
+"vid": "-GqkIivCsfQ"
+},
+{
+"title": "アンテナ39",
+"term": "アンテナ39 柊マグネタイト",
+"artist": "柊マグネタイト",
+"vid": "JOKOz-LHdzw"
+},
+{
+"title": "知らんけど",
+"term": "知らんけど あくたり",
+"artist": "あくたり",
+"vid": "UOXo38H5Ld8"
+},
+{
+"title": "アンコールダンス",
+"term": "アンコールダンス MIMI",
+"artist": "MIMI",
+"vid": "lJpg08iifTg"
+}
+],
+"noOriginal": {}
+}

@@ -39,6 +39,8 @@ ARTISTS = [
     },
     # 自訂歌單：從 YouTube 歌單挑出的初音ミク歌曲，逐首指定要用的原版（見 miku_list.json）
     {"id": "miku", "name": "初音ミク", "list": "miku_list.json"},
+    # Chitanda 的 YouTube Music 歌單（見 chitanda_list.json）
+    {"id": "chitanda", "name": "Chitanda", "list": "chitanda_list.json"},
 ]
 
 # 版本標記：會被拿掉，同一首歌的各種版本合併成一首
@@ -58,7 +60,7 @@ def fetch(url):
 
 
 def norm_title(s):
-    return re.sub(r"[\s・、。!！?？()（）\-]", "", unicodedata.normalize("NFKC", s)).lower()
+    return re.sub(r"[\s・、。!！?？()（）\-'’]", "", unicodedata.normalize("NFKC", s)).lower()
 
 
 def base_title(name):
@@ -127,21 +129,39 @@ def build_list(a):
     cfg = json.load(open(a["list"], encoding="utf-8"))
     songs, no_preview = [], []
     for e in cfg["songs"]:
-        rs = fetch("https://itunes.apple.com/search?" + urllib.parse.urlencode(
-            {"term": e["term"], "country": COUNTRY, "media": "music", "entity": "song", "limit": 50}))["results"]
+        def search(country):
+            time.sleep(0.3)
+            return fetch("https://itunes.apple.com/search?" + urllib.parse.urlencode(
+                {"term": e["term"], "country": country, "media": "music", "entity": "song", "limit": 50}))["results"]
         def ok(t):
             name = t.get("trackName", "")
-            if e.get("exact") and name != e["track"]:
-                return False
-            if not name.startswith(e["track"]) or re.search(r"instrumental|off vocal|カラオケ|live" + ("" if e.get("allowRemix") else "|remix"), name, re.I):
-                return False
-            if e.get("artist") and e["artist"] not in t.get("artistName", ""):
+            remix = "" if e.get("allowRemix") else "|remix"
+            if "track" in e:  # 手動指定的版本：只擋伴奏、現場版
+                if re.search(r"instrumental|off vocal|カラオケ|live" + remix, name, re.I):
+                    return False
+            else:  # 自動找：連翻唱、八音盒、鋼琴版、卡拉 OK 都擋（曲名或專輯名有這些字）
+                bad = r"instrumental|off vocal|カラオケ|karaoke|\blive\b|オルゴール|music box|piano|原曲歌手|cover|カバー|8-bit|acoustic|歌ってみた|tv\s*size|tvサイズ|tv\s*ver"
+                if re.search(bad + remix, name + " " + t.get("collectionName", ""), re.I):
+                    return False
+            if "track" in e:
+                if e.get("exact") and name != e["track"]:
+                    return False
+                if not name.startswith(e["track"]):
+                    return False
+            else:  # 沒指定 track：曲名（拿掉括號標記後）和 title 相同
+                core = norm_title(re.sub(r"\s*[(\[（].*?[)\]）]", "", name))
+                if core != norm_title(e["title"]) and not (not e.get("exact") and core.startswith(norm_title(e["title"])) and len(core) - len(norm_title(e["title"])) <= 2):
+                    return False
+            if e.get("artist") and not any(norm_title(x) in norm_title(t.get("artistName", "")) for x in e["artist"].split("|")):
                 return False
             if e.get("album") and e["album"] not in t.get("collectionName", ""):
                 return False
             return bool(t.get("previewUrl"))
-        hits = sorted([t for t in rs if ok(t)], key=lambda t: t.get("releaseDate", ""))
-        time.sleep(0.3)
+        hits = []
+        for country in (COUNTRY, "us"):  # 日本區找不到就找美國區（試聽網址在哪一區都能播）
+            hits = sorted([t for t in search(country) if ok(t)], key=lambda t: t.get("releaseDate", ""))
+            if hits:
+                break
         if not hits:
             no_preview.append(e["title"])
             continue
