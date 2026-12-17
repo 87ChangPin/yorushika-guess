@@ -549,3 +549,25 @@ function showResult() {
 }
 
 setDiff(diff);
+
+// 猜下一句歌詞的入口：只有這個瀏覽器讀過歌詞檔才顯示（把歌詞檔拖到頁面上也能讀）
+const LYR_KEY = "yorune-lyrics-pack";
+const updLyricsEntry = () => ($("lyricsEntry").hidden = !localStorage.getItem(LYR_KEY));
+updLyricsEntry();
+window.addEventListener("storage", updLyricsEntry);
+const hasFile = (e) => [...(e.dataTransfer?.types || [])].includes("Files");
+document.addEventListener("dragover", (e) => { if (hasFile(e)) e.preventDefault(); });
+document.addEventListener("drop", (e) => {
+  if (!hasFile(e)) return;
+  e.preventDefault();
+  const f = e.dataTransfer.files[0];
+  if (!f || f.size > 20e6) return;
+  f.text().then((t) => {
+    try {
+      const p = JSON.parse(t);
+      if (p && p.format === "yorune-lyrics" && Array.isArray(p.items) && p.items.length) {
+        localStorage.setItem(LYR_KEY, t); updLyricsEntry();
+      }
+    } catch { /* 不是歌詞檔就忽略 */ }
+  });
+});
