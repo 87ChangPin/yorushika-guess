@@ -253,7 +253,8 @@
 "term": "Nothin' on You Bruno Mars B.o.B",
 "artist": "B.o.B|ビー・オー・ビー",
 "vid": "YVev0EXDSm0",
-"track": "Nothin' On You (feat. Bruno Mars)", "album": "Bobby Ray"
+"track": "Nothin' On You (feat. Bruno Mars)",
+"album": "Bobby Ray"
 },
 {
 "title": "Machine",
@@ -622,6 +623,292 @@
 "term": "アンコールダンス MIMI",
 "artist": "MIMI",
 "vid": "lJpg08iifTg"
+},
+{
+"title": "Miku",
+"term": "Miku Anamanaguchi",
+"artist": "Anamanaguchi",
+"vid": "G2PDJTkFiA8"
+},
+{
+"title": "千本桜",
+"term": "千本桜 feat. 初音ミク",
+"track": "千本桜 feat.初音ミク",
+"artist": "黒うさP",
+"vid": "nHGW_wUfqkQ"
+},
+{
+"title": "チェリーポップ",
+"term": "チェリーポップ DECO*27",
+"artist": "DECO*27",
+"vid": "4ZUPu4n_PYU"
+},
+{
+"title": "春擬き",
+"term": "春擬き やなぎなぎ",
+"artist": "やなぎなぎ",
+"vid": "OqpVlp-efzM"
+},
+{
+"title": "ユキトキ",
+"term": "ユキトキ やなぎなぎ",
+"artist": "やなぎなぎ",
+"vid": "rbgLbOssILo"
+},
+{
+"title": "ダブルラリアット",
+"term": "ダブルラリアット アゴアニキ",
+"artist": "アゴアニキ",
+"vid": "UFPexxx8zvI"
+},
+{
+"title": "Just Be Friends",
+"term": "Just Be Friends dixie flatline",
+"artist": "dixie flatline",
+"vid": "rLYtecBVHrs"
+},
+{
+"title": "芽ぐみの雨",
+"term": "芽ぐみの雨 やなぎなぎ",
+"artist": "やなぎなぎ",
+"vid": "kFEN7uCd5to"
+},
+{
+"title": "ダイヤモンドの純度",
+"term": "ダイヤモンドの純度 雪ノ下雪乃",
+"artist": "雪ノ下雪乃",
+"vid": "vgxQHeDv1bg"
+},
+{
+"title": "In Neverland",
+"term": "In Neverland Cosmograph",
+"artist": "Cosmograph",
+"vid": "eG1mMdivK7M"
+},
+{
+"title": "PPPP",
+"term": "PPPP TAK",
+"track": "PPPP (feat. 初音ミク & 重音テト)",
+"exact": true,
+"vid": "-NkWKRm2Dg0"
+},
+{
+"title": "トリックハート",
+"term": "トリックハート MIMI",
+"artist": "MIMI",
+"vid": "zuueT6bBrz0"
+},
+{
+"title": "ただ君に晴れ",
+"term": "ただ君に晴れ ヨルシカ",
+"artist": "ヨルシカ",
+"vid": "ZdzoLCLliW0"
+},
+{
+"title": "ミラーチューン",
+"term": "ミラーチューン ずっと真夜中でいいのに",
+"artist": "ずっと真夜中でいいのに",
+"vid": "mYUKb84KT14"
+},
+{
+"title": "残響散歌",
+"term": "残響散歌 Aimer",
+"artist": "Aimer",
+"vid": "d6NPs3OQIAU"
+},
+{
+"title": "クローバー♧クラブ",
+"term": "クローバークラブ ゆうゆ",
+"artist": "ゆうゆ",
+"vid": "70gvgaCrA88",
+"track": "クローバー♧クラブ -C♧C-",
+"exact": true
+},
+{
+"title": "オドループ",
+"term": "オドループ フレデリック",
+"artist": "フレデリック",
+"vid": "9mWbCPJuoIo"
+},
+{
+"title": "夜に駆ける",
+"term": "夜に駆ける YOASOBI",
+"artist": "YOASOBI",
+"vid": "mJ1N7-HyH1A"
+},
+{
+"title": "ドゥーマー",
+"term": "ドゥーマー 東京真中",
+"artist": "東京真中",
+"vid": "WIFEi2OhLjM"
+},
+{
+"title": "言って。",
+"term": "言って。 ヨルシカ",
+"artist": "ヨルシカ",
+"vid": "WHdL2vstvL8"
+},
+{
+"title": "Rally Go Round",
+"term": "Rally Go Round LiSA",
+"artist": "LiSA",
+"vid": "n9e9AcM4fj0"
+},
+{
+"title": "CLICK",
+"term": "CLICK ClariS",
+"artist": "ClariS",
+"vid": "7wkj5NCSzbU"
+},
+{
+"title": "STEP",
+"term": "STEP ClariS",
+"artist": "ClariS",
+"vid": "Yqz_G25CjrE"
+},
+{
+"title": "Re:pray",
+"term": "Re:pray Aimer",
+"artist": "Aimer",
+"vid": "JGJSdgX1DtU"
+},
+{
+"title": "Mo Sho Chu☆it",
+"term": "Mo Sho Chu☆it LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "_54HbDwVs6Q"
+},
+{
+"title": "It's Time",
+"term": "It's Time Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "l9EhLOvxUSI"
+},
+{
+"title": "Beautiful Me",
+"term": "Beautiful Me LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "YNRKYNd_lv4"
+},
+{
+"title": "Monster",
+"term": "Monster Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "jpuxopYX3Yw"
+},
+{
+"title": "オレンジ",
+"term": "オレンジ 釘宮理恵",
+"artist": "釘宮理恵",
+"vid": "s2bECQLBPdg"
+},
+{
+"title": "花びら哀歌",
+"term": "花びら哀歌 MIMI",
+"artist": "MIMI",
+"vid": "9cUsBvosOOc"
+},
+{
+"title": "晴る",
+"term": "晴る ヨルシカ",
+"artist": "ヨルシカ",
+"vid": "PXkHAlskFAM"
+},
+{
+"title": "忘れてやらない",
+"term": "忘れてやらない 結束バンド",
+"artist": "結束バンド",
+"vid": "8Selo-P1Ovc"
+},
+{
+"title": "あなたに出会わなければ〜夏雪冬花〜",
+"term": "あなたに出会わなければ〜夏雪冬花〜 Aimer",
+"artist": "Aimer",
+"vid": "knI5nQkiPtI"
+},
+{
+"title": "ムリムリ進化論",
+"term": "ムリムリ進化論 ナナヲアカリ",
+"artist": "ナナヲアカリ",
+"vid": "lBIyB8w-bwQ"
+},
+{
+"title": "Tiptoe",
+"term": "Tiptoe Imagine Dragons",
+"artist": "イマジン・ドラゴンズ|Imagine Dragons",
+"vid": "tvewCDvWMIY"
+},
+{
+"title": "MILABO",
+"term": "MILABO ずっと真夜中でいいのに",
+"artist": "ずっと真夜中でいいのに",
+"vid": "JOB4t0k4fd4"
+},
+{
+"title": "DIVA",
+"term": "DIVA Aiobahn",
+"artist": "Aiobahn",
+"vid": "pYYBWQNBFgg"
+},
+{
+"title": "雑魚",
+"term": "雑魚 柊マグネタイト",
+"artist": "柊マグネタイト",
+"vid": "SRF8d_wPXSI"
+},
+{
+"title": "我ら！ゴミ分別団",
+"term": "我ら！ゴミ分別団 かてらざわ",
+"artist": "かてらざわ",
+"vid": "4ceIcV5PrTI"
+},
+{
+"title": "重音テトはこんなパーティ二人で抜け出せるのか",
+"term": "重音テトはこんなパーティ二人で抜け出せるのか かてらざわ",
+"artist": "かてらざわ",
+"vid": "FerTtvZME4E"
+},
+{
+"title": "終わってる料理番組",
+"term": "終わってる料理番組 かてらざわ",
+"artist": "かてらざわ",
+"vid": "ZgmubhPnhcg"
+},
+{
+"title": "愛言葉",
+"term": "愛言葉 DECO*27",
+"artist": "DECO*27",
+"vid": "I0eeS5wYGzI"
+},
+{
+"title": "ひとりぼっち東京",
+"term": "ひとりぼっち東京 結束バンド",
+"artist": "結束バンド",
+"vid": "7TovqLDCosk"
+},
+{
+"title": "ミステリー",
+"term": "ミステリー MIMI",
+"artist": "MIMI",
+"vid": "NOALi6_dlFA"
+},
+{
+"title": "ハナタバ",
+"term": "ハナタバ MIMI",
+"artist": "MIMI",
+"vid": "WXol0pbH4oM"
+},
+{
+"title": "Hands up High",
+"term": "Hands up High LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "LBH6NuITto8"
+},
+{
+"title": "Call my name, Again",
+"term": "Call my name, Again LEVEL NINE",
+"artist": "LEVEL NINE",
+"vid": "IBoK1BipoiU"
 }
 ],
 "noOriginal": {}
