@@ -46,7 +46,7 @@
 <body>
 <main>
   <div class="top"><h1>猜下一句歌詞</h1><a href="./">← 回夜音</a></div>
-  <p class="sub">試聽會停在某一句開唱之前，猜接下來唱的是哪一句。</p>
+  <p class="sub">試聽會隨機停在某一句開唱之前，猜接下來唱的是哪一句。</p>
 
   <section id="loader" class="card">
     <label class="drop" id="drop">
@@ -110,7 +110,7 @@ function usePack(text) {
   try { pack = JSON.parse(text); } catch { throw new Error("這不是歌詞檔（讀不出內容）。"); }
   if (!pack || pack.format !== "yorune-lyrics" || !Array.isArray(pack.items) || !pack.items.length)
     throw new Error("這不是夜音的歌詞檔。");
-  DATA = pack.items.filter((d) => d.preview && d.answer && typeof d.stop === "number");
+  DATA = pack.items.filter((d) => d.preview && (d.stops?.length || (d.answer && typeof d.stop === "number")));
   if (!DATA.length) throw new Error("歌詞檔裡沒有可以出的題目。");
   initSetup();
   $("loader").hidden = true; show("setup");
@@ -221,8 +221,11 @@ function playFrom(t) {
 $("playBtn").onclick = () => { if (!audio.paused) { audio.pause(); tick(); } else playFrom(0); };
 
 // ---------- 出題 ----------
+let cur = null;   // 這一題實際用的停點
 function load() {
-  const q = round[idx];
+  const song = round[idx];
+  // 每首歌有好幾個停點，每次隨機挑一個（舊格式只有一個停點）
+  const q = cur = song.stops ? { ...song, ...song.stops[rnd(song.stops.length)] } : song;
   answered = false;
   stopAt = q.stop;
   $("counter").textContent = `第 ${idx + 1} / ${round.length} 題`;
