@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>猜下一句歌詞｜夜音 Yorune</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314203a'/%3E%3Cpath d='M40 14a17 17 0 1 0 10 30 14 14 0 1 1-10-30z' fill='%23f1dea0'/%3E%3C/svg%3E">
+<style>
+  :root { --bg:#0f1a30; --card:#1a2742; --line:#2c3d60; --moon:#f1dea0; --sky:#8ec5e6; --dim:#93a3c2; --ok:#8fd9a8; --bad:#f19a9a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Noto Sans JP","Noto Sans TC",system-ui,sans-serif; background: radial-gradient(ellipse at top,#1c2b4d,var(--bg) 60%); color:#e9eefb; min-height:100vh; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 1.4rem; color: var(--moon); margin: 0 0 4px; }
+  .sub { color: var(--dim); margin: 0 0 20px; font-size: .9rem; }
+  .card { background: var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin-bottom:16px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  button { font: inherit; cursor: pointer; border-radius: 12px; border:1px solid var(--line); background: #13203a; color: inherit; padding: 10px 14px; }
+  button.on, button.primary { background: var(--moon); color:#1a2233; border-color: var(--moon); font-weight:700; }
+  button:disabled { opacity:.5; cursor: default; }
+  .bar { height: 8px; background:#13203a; border-radius: 99px; overflow:hidden; margin: 14px 0 6px; position: relative; }
+  .bar i { position:absolute; inset:0 auto 0 0; width:0; background: var(--sky); border-radius: 99px; }
+  .bar b { position:absolute; top:-3px; bottom:-3px; width:3px; background: var(--moon); }
+  .prompt { font-size: 1.05rem; margin: 10px 0 0; color: var(--sky); }
+  .opts { display:grid; gap:10px; margin-top: 12px; }
+  .opts button { text-align:left; line-height:1.6; font-size: 1.08rem; }
+  .opts button.ok { border-color: var(--ok); color: var(--ok); }
+  .opts button.bad { border-color: var(--bad); color: var(--bad); }
+  .lyrics p { margin: 6px 0; font-size: 1.05rem; line-height:1.6; }
+  .lyrics p.dim { color: var(--dim); }
+  .lyrics p.ans { color: var(--moon); font-weight:700; }
+  .meta { display:flex; gap:12px; align-items:center; margin-top:12px; }
+  .meta img { width:64px; height:64px; border-radius:10px; }
+  .meta b { color: var(--moon); }
+  .big { font-size: 3rem; color: var(--moon); text-align:center; margin: 10px 0; }
+  .note { color: var(--dim); font-size:.8rem; }
+  .drop { display:block; line-height:1.8; border:2px dashed var(--line); border-radius:14px; padding:26px 16px; text-align:center; cursor:pointer; transition:.15s; }
+  .drop.hover, .drop:hover { border-color: var(--sky); background:#13203a; }
+  .drop b { color: var(--moon); }
+  .err { color: var(--bad); font-size:.85rem; }
+  a { color: var(--sky); }
+  .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:4px; }
+  .link-btn { background:none; border:none; color:var(--sky); padding:0; text-decoration:underline; font-size:.85rem; }
+  select { font: inherit; background:#13203a; color:inherit; border:1px solid var(--line); border-radius:10px; padding:8px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><h1>猜下一句歌詞</h1><a href="./">← 回夜音</a></div>
+  <p class="sub">試聽會停在某一句開唱之前，猜接下來唱的是哪一句。</p>
+
+  <section id="loader" class="card">
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept=".json,application/json" hidden>
+      <b>選擇歌詞檔</b>（或把檔案拖到這裡）<br>
+      <span class="note">檔名像 yorune_lyrics.json</span>
+    </label>
+    <p class="err" id="loadErr" hidden></p>
+    <p class="note">網站本身沒有歌詞。這個檔案只在你的瀏覽器裡讀取，不會上傳到任何地方；
+      讀過一次後會記在這個瀏覽器裡，下次打開不用再選。</p>
+  </section>
+
+  <section id="setup" class="card">
+    <div class="row">歌手：<select id="artistSel"></select></div>
+    <div class="row" style="margin-top:12px">題數：
+      <button data-n="5">5</button><button data-n="10" class="on">10</button><button data-n="20">20</button>
+    </div>
+    <div class="row" style="margin-top:12px">難度：
+      <button data-d="normal">普通</button><button data-d="hard">困難</button>
+    </div>
+    <p class="note" id="diffNote"></p>
+    <p class="note" id="poolNote"></p>
+    <p class="note">已讀入歌詞檔 <button class="link-btn" id="forgetBtn">移除／換一個</button></p>
+    <button id="startBtn" class="primary">開始</button>
+  </section>
+
+  <section id="game" class="card" hidden>
+    <div class="row"><span id="counter" class="note"></span><button id="playBtn">▶ 再聽一次</button></div>
+    <div class="bar"><i id="barFill"></i><b id="barStop"></b></div>
+    <p class="prompt" id="prompt">接下來唱的是？</p>
+    <div class="opts" id="opts"></div>
+    <div id="after" hidden>
+      <div class="lyrics" id="lyrics"></div>
+      <div class="meta"><img id="art" alt=""><div><b id="songTitle"></b><div class="note" id="songAlbum"></div></div></div>
+      <button id="nextBtn" class="primary" style="margin-top:12px">下一題</button>
+    </div>
+  </section>
+
+  <section id="result" class="card" hidden>
+    <p class="sub" style="text-align:center">這一輪答對</p>
+    <p class="big" id="score"></p>
+    <button id="againBtn" class="primary">再玩一輪</button>
+  </section>
+</main>
+<script>
+"use strict";
+let DATA = [], pool = () => DATA;
+const NAMES = { yorushika: "ヨルシカ", reona: "ReoNa", mimi: "MIMI", miku: "初音ミク", chitanda: "Chitanda" };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const rnd = (n) => Math.floor(Math.random() * n);
+const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let n = 10, diff = localStorage.getItem("lyric-diff") || "normal";
+let round = [], idx = 0, ok = 0, answered = false, stopAt = 0, raf = 0;
+const audio = new Audio();
+
+// ---------- 讀歌詞檔 ----------
+const KEY = "yorune-lyrics-pack";
+function usePack(text) {
+  let pack;
+  try { pack = JSON.parse(text); } catch { throw new Error("這不是歌詞檔（讀不出內容）。"); }
+  if (!pack || pack.format !== "yorune-lyrics" || !Array.isArray(pack.items) || !pack.items.length)
+    throw new Error("這不是夜音的歌詞檔。");
+  DATA = pack.items.filter((d) => d.preview && d.answer && typeof d.stop === "number");
+  if (!DATA.length) throw new Error("歌詞檔裡沒有可以出的題目。");
+  initSetup();
+  $("loader").hidden = true; show("setup");
+}
+function readFile(f) {
+  if (!f) return;
+  f.text().then((t) => {
+    try { usePack(t); localStorage.setItem(KEY, t); $("loadErr").hidden = true; }
+    catch (e) { $("loadErr").textContent = e.message; $("loadErr").hidden = false; }
+  });
+}
+$("file").onchange = (e) => readFile(e.target.files[0]);
+const drop = $("drop");
+drop.ondragover = (e) => { e.preventDefault(); drop.classList.add("hover"); };
+drop.ondragleave = () => drop.classList.remove("hover");
+drop.ondrop = (e) => { e.preventDefault(); drop.classList.remove("hover"); readFile(e.dataTransfer.files[0]); };
+$("forgetBtn").onclick = () => {
+  localStorage.removeItem(KEY); DATA = []; audio.pause();
+  for (const s of ["setup", "game", "result"]) $(s).hidden = true;
+  $("file").value = ""; $("loader").hidden = false;
+};
+
+// ---------- 設定 ----------
+function initSetup() {
+const artists = [...new Set(DATA.map((d) => d.artist))];
+$("artistSel").innerHTML = (artists.length > 1 ? `<option value="all">全部（${DATA.length}）</option>` : "") +
+  artists.map((a) => `<option value="${a}">${NAMES[a] || a}（${DATA.filter((d) => d.artist === a).length}）</option>`).join("");
+pool = () => ($("artistSel").value === "all" ? DATA : DATA.filter((d) => d.artist === $("artistSel").value));
+const updNote = () => ($("poolNote").textContent = `可出的題目：${pool().length} 首`);
+$("artistSel").onchange = updNote; updNote();
+}
+document.querySelectorAll("[data-n]").forEach((b) => (b.onclick = () => {
+  document.querySelectorAll("[data-n]").forEach((x) => x.classList.toggle("on", x === b)); n = +b.dataset.n;
+}));
+const DIFF_NOTE = {
+  normal: "普通：四個選項是這首歌裡不同的四句。",
+  hard: "困難：四個選項幾乎一樣，只有一句完全正確；其他句少了拗音（ゃゅょっ）或多了一個字。",
+};
+function setDiff(d) {
+  diff = d; localStorage.setItem("lyric-diff", d);
+  document.querySelectorAll("[data-d]").forEach((x) => x.classList.toggle("on", x.dataset.d === d));
+  $("diffNote").textContent = DIFF_NOTE[d];
+}
+document.querySelectorAll("[data-d]").forEach((b) => (b.onclick = () => setDiff(b.dataset.d)));
+setDiff(diff);
+
+for (const s of ["setup", "game", "result"]) $(s).hidden = true;
+function show(id) { for (const s of ["setup", "game", "result"]) $(s).hidden = s !== id; }
+$("startBtn").onclick = () => { round = shuffle([...pool()]).slice(0, n); idx = 0; ok = 0; show("game"); load(); };
+$("againBtn").onclick = () => show("setup");
+
+// ---------- 困難模式：做出「差一點點」的假句子 ----------
+const SMALL = "ゃゅょぁぃぅぇぉっゎャュョァィゥェォッヮ", BIG = "やゆよあいうえおつわヤユヨアイウエオツワ";
+const isHira = (c) => c >= "ぁ" && c <= "ゖ";
+const isKata = (c) => c >= "ァ" && c <= "ヺ";
+const isKanji = (c) => /[一-鿿々]/.test(c);
+const isLatin = (c) => /[A-Za-z]/.test(c);
+const INS_HIRA = ["っ", "う", "い", "ん", "の", "ょ", "ゅ", "て"];
+const toKata = (c) => String.fromCharCode(c.charCodeAt(0) + 0x60);
+const OPS = {
+  big(s) {   // 拗音／促音變成大字：きょう → きよう
+    const at = [...s].map((c, i) => (SMALL.includes(c) ? i : -1)).filter((i) => i >= 0);
+    if (!at.length) return null; const i = at[rnd(at.length)], a = [...s];
+    a[i] = BIG[SMALL.indexOf(a[i])]; return a.join("");
+  },
+  drop(s) {  // 少了拗音／促音／長音：きょう → きう、待って → 待て
+    const at = [...s].map((c, i) => (SMALL.includes(c) || c === "ー" ? i : -1)).filter((i) => i >= 0);
+    if (!at.length) return null; const a = [...s]; a.splice(at[rnd(at.length)], 1); return a.join("");
+  },
+  add(s) {   // 多一個假名
+    const a = [...s];
+    const at = a.map((c, i) => (isHira(c) || isKata(c) || isKanji(c) ? i : -1)).filter((i) => i >= 0);
+    if (!at.length) return null;
+    const i = at[rnd(at.length)], prev = a[i];
+    let ch = Math.random() < 0.35 && (isHira(prev) || isKata(prev)) && !SMALL.includes(prev) ? prev : INS_HIRA[rnd(INS_HIRA.length)];
+    if (isKata(prev) && isHira(ch)) ch = toKata(ch);
+    a.splice(i + 1, 0, ch); return a.join("");
+  },
+  latin(s) { // 英文句：多一個或少一個字母
+    const a = [...s], at = a.map((c, i) => (isLatin(c) ? i : -1)).filter((i) => i >= 0);
+    if (!at.length) return null; const i = at[rnd(at.length)];
+    if (Math.random() < 0.5) a.splice(i, 1); else a.splice(i, 0, a[i]); return a.join("");
+  },
+};
+function nearMisses(ans) {
+  const out = new Set();
+  const names = Object.keys(OPS);
+  for (let t = 0; t < 300 && out.size < 3; t++) {
+    const v = OPS[names[t % names.length]](ans);
+    if (v && v !== ans && v.trim()) out.add(v);
+  }
+  return [...out];
+}
+
+// ---------- 播放：從頭播到 stop 秒就停 ----------
+function tick() {
+  const lim = answered ? audio.duration || 30 : stopAt;
+  $("barFill").style.width = `${Math.min(100, (audio.currentTime / 30) * 100)}%`;
+  if (!answered && audio.currentTime >= stopAt) { audio.pause(); audio.currentTime = stopAt; }
+  if (!audio.paused && audio.currentTime < lim) raf = requestAnimationFrame(tick);
+  else $("playBtn").textContent = answered ? "▶ 從頭聽一次" : "▶ 再聽一次";
+}
+function playFrom(t) {
+  cancelAnimationFrame(raf);
+  audio.currentTime = t;
+  audio.play().then(() => { $("playBtn").textContent = "■ 停止"; raf = requestAnimationFrame(tick); }).catch(() => {});
+}
+$("playBtn").onclick = () => { if (!audio.paused) { audio.pause(); tick(); } else playFrom(0); };
+
+// ---------- 出題 ----------
+function load() {
+  const q = round[idx];
+  answered = false;
+  stopAt = q.stop;
+  $("counter").textContent = `第 ${idx + 1} / ${round.length} 題`;
+  $("barStop").style.left = `${(q.stop / 30) * 100}%`;
+  $("prompt").hidden = false;
+  let opts = diff === "hard" ? nearMisses(q.answer) : q.wrong.slice(0, 3);
+  if (opts.length < 3) opts = opts.concat(q.wrong.filter((w) => !opts.includes(w))).slice(0, 3);
+  opts = shuffle([q.answer, ...opts]);
+  $("opts").innerHTML = opts.map((t, i) => `<button data-i="${i}">${esc(t)}</button>`).join("");
+  $("opts").onclick = (e) => {
+    const b = e.target.closest("button"); if (!b || answered) return;
+    answered = true;
+    if (opts[+b.dataset.i] === q.answer) ok++;
+    [...$("opts").children].forEach((x, i) => { if (opts[i] === q.answer) x.classList.add("ok"); else if (x === b) x.classList.add("bad"); });
+    $("prompt").hidden = true;
+    $("lyrics").innerHTML = `<p class="ans">${esc(q.answer)}</p>` + q.after.map((t) => `<p class="dim">${esc(t)}</p>`).join("");
+    $("art").src = q.art; $("songTitle").textContent = `${q.title}（${NAMES[q.artist] || q.artist}）`; $("songAlbum").textContent = q.album;
+    $("nextBtn").textContent = idx === round.length - 1 ? "看結果" : "下一題";
+    $("after").hidden = false;
+    playFrom(q.stop);          // 答完接著播下去，聽答案
+  };
+  $("after").hidden = true;
+  audio.pause();
+  audio.src = q.preview;
+  playFrom(0);
+}
+$("nextBtn").onclick = () => {
+  idx++;
+  if (idx < round.length) load();
+  else { audio.pause(); $("score").textContent = `${ok} / ${round.length}`; show("result"); }
+};
+
+const saved = localStorage.getItem(KEY);
+if (saved) { try { usePack(saved); } catch { localStorage.removeItem(KEY); } }
+</script>
+</body>
+</html>

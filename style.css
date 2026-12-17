@@ -64,6 +64,11 @@ button { cursor: pointer; }
   width: 100%; display: flex; align-items: center; gap: 10px; text-align: left;
   padding: 11px 12px; border-radius: 12px; border: 1px solid transparent; background: transparent; transition: .15s;
 }
+.artist-menu .menu-link {
+  display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-radius: 12px;
+  border: 1px solid transparent; color: inherit; text-decoration: none; transition: .15s;
+}
+.artist-menu .menu-link:hover { background: var(--card); }
 .artist-menu button:hover { background: var(--card); }
 .artist-menu button.on { background: var(--card); border-color: var(--line); color: var(--moon); font-weight: 700; }
 .artist-menu small { margin-left: auto; color: var(--dim); font-size: .75rem; font-weight: 400; }
