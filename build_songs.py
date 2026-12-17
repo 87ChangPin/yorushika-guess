@@ -57,6 +57,10 @@ def fetch(url):
         return json.load(r)
 
 
+def norm_title(s):
+    return re.sub(r"[\s・、。!！?？()（）\-]", "", unicodedata.normalize("NFKC", s)).lower()
+
+
 def base_title(name):
     prev = None
     while prev != name:
@@ -113,6 +117,7 @@ def build_artist(a):
             "year": t.get("releaseDate", "")[:4],
             "art": t.get("artworkUrl100", "").replace("100x100bb", "300x300bb"),
             "link": t.get("trackViewUrl", ""),
+            "tid": t["trackId"],
         })
     return songs, no_preview, excluded
 
@@ -150,9 +155,44 @@ def build_list(a):
             "year": t.get("releaseDate", "")[:4],
             "art": t.get("artworkUrl100", "").replace("100x100bb", "300x300bb"),
             "link": t.get("trackViewUrl", ""),
+            "tid": t["trackId"],
         })
     no_preview += list(cfg.get("noOriginal", {}))
     return songs, no_preview, []
+
+
+_KAKASI = None
+
+
+def to_romaji(text):
+    """pykakasi 轉羅馬拼音（々 先換成前一個字）。"""
+    global _KAKASI
+    if _KAKASI is None:
+        import pykakasi
+        _KAKASI = pykakasi.kakasi()
+    text = re.sub(r"(.)々", r"\1\1", text)
+    return "".join(x["hepburn"] for x in _KAKASI.convert(text))
+
+
+def add_romaji(songs):
+    """每首歌加 romaji 清單：Apple 美國區的歌名（多半是羅馬拼音）＋ pykakasi 轉的拼音。"""
+    us = {}
+    ids = [s["tid"] for s in songs]
+    for i in range(0, len(ids), 150):
+        for r in fetch(f"https://itunes.apple.com/lookup?id={','.join(map(str, ids[i:i + 150]))}&country=us")["results"]:
+            us[r["trackId"]] = r["trackName"]
+    for s in songs:
+        names = []
+        u = us.get(s.pop("tid"))
+        if u:
+            u = base_title(re.sub(r"\s*[(\[](feat\.|with)[^()\[\]]*[)\]]", "", u, flags=re.I))
+            if u != s["title"]:
+                names.append(u)
+        r = to_romaji(s["title"])
+        if r != s["title"]:
+            names.append(r)
+        if names:
+            s["romaji"] = names
 
 
 def main():
@@ -165,6 +205,7 @@ def main():
         out["noPreview"][a["id"]] = no_preview
         print(f"[{a['name']}] 可玩 {len(songs)} 首；沒有試聽 {len(no_preview)} 首：{no_preview}")
         print(f"[{a['name']}] 排除 {len(excluded)} 首：{excluded}")
+    add_romaji(out["songs"])
     with open("songs.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 

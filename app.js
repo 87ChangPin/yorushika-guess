@@ -47,12 +47,51 @@ function norm(s) {
     .replace(/[\s、。，,.・!！?？「」『』()（）\-‐/／~〜…'"]/g, "");
 }
 
+// 羅馬拼音比對：不分大小寫、忽略空格／符號／長音，清濁音、は/わ、を/お 視為相同
+function romaKey(s) {
+  return s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/[^a-z0-9]/g, "")
+    .replace(/wo/g, "o").replace(/w/g, "h")
+    .replace(/sh/g, "s").replace(/ch/g, "t").replace(/ts/g, "t").replace(/j/g, "s").replace(/z/g, "s")
+    .replace(/g/g, "k").replace(/d/g, "t").replace(/[bpfv]/g, "h")
+    .replace(/ou|oo/g, "o").replace(/uu/g, "u").replace(/aa/g, "a").replace(/ii/g, "i").replace(/ee/g, "e");
+}
+// 假名轉羅馬拼音（讓打平假名也能找到漢字歌名，例如 はる → 晴る）
+const KANA = (() => {
+  const rows = "あいうえお|かきくけこ|さしすせそ|たちつてと|なにぬねの|はひふへほ|まみむめも|や ゆ よ|らりるれろ|わ   を|がぎぐげご|ざじずぜぞ|だぢづでど|ばびぶべぼ|ぱぴぷぺぽ".split("|");
+  const cons = ["", "k", "s", "t", "n", "h", "m", "y", "r", "w", "g", "z", "d", "b", "p"];
+  const m = { ん: "n", ゃ: "ya", ゅ: "yu", ょ: "yo", ぁ: "a", ぃ: "i", ぅ: "u", ぇ: "e", ぉ: "o", ゎ: "wa", ゔ: "vu" };
+  rows.forEach((r, i) => [...r].forEach((c, j) => { if (c !== " ") m[c] = cons[i] + "aiueo"[j]; }));
+  Object.assign(m, { し: "shi", ち: "chi", つ: "tsu", ふ: "fu", じ: "ji", ぢ: "ji", づ: "zu", を: "o" });
+  return m;
+})();
+function kanaToRoma(s) {
+  const h = s.normalize("NFKC").replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+  let out = "", dbl = false;
+  for (const c of h) {
+    if (c === "っ") { dbl = true; continue; }
+    let r = KANA[c];
+    if (r === undefined) { out += c === "ー" ? "" : c; dbl = false; continue; }
+    if ("ゃゅょぁぃぅぇぉ".includes(c) && out) out = out.replace(/i$/, "");
+    if (dbl) { r = r[0] + r; dbl = false; }
+    out += r;
+  }
+  return out;
+}
+function queryRoma(s) {
+  const t = s.normalize("NFKC").trim();
+  if (/^[ぁ-ゖァ-ヶー\s]+$/.test(t)) return romaKey(kanaToRoma(t)); // 全部是假名
+  if (/^[\x20-\x7e]+$/.test(t)) return romaKey(t);                  // 全部是英數
+  return "";                                                          // 有漢字就只用原文比對
+}
+function romaKeysOf(s) { return [romaKey(s.title), ...(s.romaji || []).map(romaKey)].filter(Boolean); }
+
 /* ---------- 載入歌單 ---------- */
 fetch("songs.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((data) => {
     data.artists.forEach((a) => (ARTIST_NAME[a.id] = a.name));
-    SONGS = data.songs.map((s) => ({ ...s, key: norm(s.title), id: s.artist + ":" + norm(s.title) }));
+    SONGS = data.songs.map((s) => ({ ...s, key: norm(s.title), id: s.artist + ":" + norm(s.title), rk: romaKeysOf(s) }));
     buildMenu(data.artists);
     setArtist(artist);
     el.startBtn.disabled = false;
@@ -65,7 +104,7 @@ fetch("covers.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((data) => {
     COVERS = data.covers.map((c) => ({
-      title: c.title, by: c.by, key: norm(c.title), id: "yt:" + c.vid,
+      title: c.title, by: c.by, key: norm(c.title), id: "yt:" + c.vid, rk: romaKeysOf(c),
       img: `https://i.ytimg.com/vi/${c.vid}/${c.hd ? "maxresdefault" : "sddefault"}.jpg`,
       art: `https://i.ytimg.com/vi/${c.vid}/mqdefault.jpg`,
       link: `https://www.youtube.com/watch?v=${c.vid}`,
@@ -334,10 +373,11 @@ let sugAct = -1;
 function openSuggest() {
   const q = norm(el.input.value);
   if (!q) { closeSuggest(); return; }
+  const qr = queryRoma(el.input.value);
   const starts = [], has = [];
   for (const s of POOL) {
-    if (s.key.startsWith(q)) starts.push(s);
-    else if (s.key.includes(q)) has.push(s);
+    if (s.key.startsWith(q) || (qr.length >= 2 && s.rk.some((k) => k.startsWith(qr)))) starts.push(s);
+    else if (s.key.includes(q) || (qr.length >= 3 && s.rk.some((k) => k.includes(qr)))) has.push(s);
   }
   sugItems = starts.concat(has).slice(0, 12);
   sugAct = sugItems.length ? 0 : -1;
@@ -385,8 +425,11 @@ el.form.addEventListener("submit", (e) => {
   if (answered) return;
   const q = norm(el.input.value);
   if (!q) { el.msg.textContent = "請先輸入歌名，或按「跳過」。"; return; }
+  const qr = queryRoma(el.input.value);
+  const byRoma = qr ? POOL.filter((s) => s.rk.includes(qr)) : [];
   const match = picked && picked.key === q ? picked
-    : POOL.find((s) => s.id === round[idx].id && s.key === q) || POOL.find((s) => s.key === q);
+    : POOL.find((s) => s.id === round[idx].id && s.key === q) || POOL.find((s) => s.key === q)
+    || byRoma.find((s) => s.key === round[idx].key) || byRoma[0];
   if (!match) { el.msg.textContent = "清單裡沒有這首，請從建議清單選一首。"; openSuggest(); return; }
   const correct = match.key === round[idx].key; // 同名歌（不同歌手的同一首）都算對
   finish(correct ? "ok" : "bad", match.title + (tagOf(match) ? `（${tagOf(match)}）` : ""));

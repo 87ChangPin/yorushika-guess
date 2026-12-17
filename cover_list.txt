@@ -1,31 +1,31 @@
 # 猜封面用：YouTube 歌單「啊我就不想聽中文歌咩」每部影片的歌名｜演唱者（手動整理）。
-# 格式：YouTube 影片 ID|歌名|演唱者。拿掉一行就不出那部。封面用 https://i.ytimg.com/vi/<ID>/hqdefault.jpg
+# 格式：YouTube 影片 ID|歌名|演唱者|羅馬拼音（可省略）。拿掉一行就不出那部。
 MURua52_YPg|My Ordinary Life|The Living Tombstone
 f7P5Q2IIT4U|Dragostea din tei|O-Zone
 vx2u5uUu3DE|It's My Life|Bon Jovi
-v2eSQwpCOho|雪唄|Myuk
-zySlbZ8JVAM|心という名の不可解|Ado
+v2eSQwpCOho|雪唄|Myuk|yukiuta
+zySlbZ8JVAM|心という名の不可解|Ado|KokoroToIuNaNoFukakai
 -jsN9aU9BQA|ダーリン|須田景凪（9Lana cover）
 uncUvSn4i-I|Cry For Me|MICHITA feat. 愛海
-YLG1yiWkZM0|千鳥|ヨルシカ
+YLG1yiWkZM0|千鳥|ヨルシカ|Plover
 IYyjVCrjLVs|Speed|yutori
 _2ugHgjtSCo|A Splash of True Colors|鳴潮（Yxelixi）
 P3HiFyh_Ikk|Petals|Orangestar
-KYXRCjS-1Tk|結果オーライ|こっちのけんと
+KYXRCjS-1Tk|結果オーライ|こっちのけんと|Kekka Orai - My Hero Academia: Vigilantes Opening Theme Song
 --zACCrlmFQ|Overdose|なとり
-215H46OjbWs|絶対零度|なとり
+215H46OjbWs|絶対零度|なとり|Absolute zero
 iDl163WeekA|Be My Star|LEVEL NINE
 2kYFsRa0-Ko|All Eyes On Me|LEVEL NINE
-SUnmX5-oHlw|ハゼ馳せる果てるまで|ずっと真夜中でいいのに。
-ar9Q4VRp71Y|六等星の夜|Aimer
+SUnmX5-oHlw|ハゼ馳せる果てるまで|ずっと真夜中でいいのに。|Haze Haseru Haterumade
+ar9Q4VRp71Y|六等星の夜|Aimer|Rokutouseino Yoru
 DNCN1II0G-4|Black Bird|Aimer
 -Hn6O-WvD7o|AM02:00|Aimer
 p-6v_Wfvw5E|夜行列車〜nothing to lose〜|Aimer
-IEhDTlBjJFw|寂しくて眠れない夜は|Aimer
-fYBQJfPBmRg|ギターと孤独と蒼い惑星|結束バンド
-3RWMMNsULsA|カラカラ|結束バンド
-RWFW1OSlMkM|青春コンプレックス|結束バンド
-TRdnYZtnNis|勘冴えて悔しいわ|ずっと真夜中でいいのに。
+IEhDTlBjJFw|寂しくて眠れない夜は|Aimer|Samishikute Nemurenai Yoruha
+fYBQJfPBmRg|ギターと孤独と蒼い惑星|結束バンド|Guitar, Loneliness and Blue Planet
+3RWMMNsULsA|カラカラ|結束バンド|Karakara
+RWFW1OSlMkM|青春コンプレックス|結束バンド|seisyun complex
+TRdnYZtnNis|勘冴えて悔しいわ|ずっと真夜中でいいのに。|Kan Saete Kuyashiiwa
 HFYhFpdE10E|サイエンス|MIMI
 dBLzh47wdrU|BIRDBRAIN|Jamie Paige
 qjEGMvJgv0E|Cadmium Colors|Jamie Paige
@@ -33,26 +33,26 @@ AVIo9K-DrcY|テレパシ|DECO*27
 LzwAnMLnwS4|ヴァンパイア|DECO*27
 sbPUmI4rgsY|39|sasakure.UK
 NKSqoIGYzGY|Machine Love|Jamie Paige
-4u7FTSfCcmg|メルト|supercell
-g7TCluDVbBE|ブラック★ロックシューター|supercell
+4u7FTSfCcmg|メルト|supercell|Supercell - Melt
+g7TCluDVbBE|ブラック★ロックシューター|supercell|Supercell - Black Rock Shooter
 tdVxy-D6jTM|君の体温|クワガタP
 46ULnljsIlE|深海少女|ゆうゆ
 DvF3T0wPvRI|Artifact|buzzG
 vnw8zURAxkU|ローリンガール|wowaka
 aoD1ViXjmW8|Radiant Revival|Jamie Paige
-HYKLZOo3DM4|トリプルバカ|初音ミク
-G4x9nsBTHJM|ダダダダ天使|ナナヲアカリ
-vnwWUdgRm78|ディスコミュ星人|ナナヲアカリ
-4_zGFSbj1Hk|メルヘル小惑星|ナナヲアカリ
-zqXdyjs90xI|逆走少女|ナナヲアカリ
-O1EiRHQtCeE|完全放棄宣言|ナナヲアカリ
+HYKLZOo3DM4|トリプルバカ|初音ミク|Hatsune Miku - Triple Baka
+G4x9nsBTHJM|ダダダダ天使|ナナヲアカリ|Dadadada Tenshi
+vnwWUdgRm78|ディスコミュ星人|ナナヲアカリ|Dhiscommyu seijin
+4_zGFSbj1Hk|メルヘル小惑星|ナナヲアカリ|Meruheru Shouwakusei
+zqXdyjs90xI|逆走少女|ナナヲアカリ|Gyakusou Girl
+O1EiRHQtCeE|完全放棄宣言|ナナヲアカリ|Kanzen Houki Sengen
 GWysc_zFTIA|Catch the Moment|LiSA
 LuVIdzfWF0o|Break Beat Bark!|神田沙也加
 ozx4R6usDbw|Ubiquitous dB|神田沙也加
 B0cwHF2C6E4|未完成ストライド|こだまさおり（氷菓）
 cQYVMq99PR8|エブリデイワールド|雪ノ下雪乃（CV.早見沙織）
 QdpUhlgfW7k|Hello Alone|雪ノ下雪乃（CV.早見沙織）
-9GGDbVHz3yU|奇縁ロマンス|ナナヲアカリ
+9GGDbVHz3yU|奇縁ロマンス|ナナヲアカリ|Kien Romance
 br-s1f-aWgM|doroの小曲|Lethal Company-Hong Kong branch
 hT_nvWreIhg|Counting Stars|OneRepublic
 R5yfM_UlucY|い〜やい〜やい〜や|Takanashi Kiara & Ninomae Ina'nis（cover）
@@ -96,18 +96,18 @@ TBoBfT-_sfM|アンダーキッズ|ツユ
 GfDXqY-V0EY|嘘じゃない|ずっと真夜中でいいのに。
 Jjzbr_73ifc|スマイルあげない|ano
 EjaQdBcF6K4|オリオン|YOASOBI
-pHsaIsUTHdc|六等星の夜|Aimer
-NFHPLE4Tl0I|カタオモイ|Aimer
+pHsaIsUTHdc|六等星の夜|Aimer|Rokutouseino Yoru
+NFHPLE4Tl0I|カタオモイ|Aimer|Kataomoi
 XF1Cblkt3Ic|Ref:rain|Aimer
-Nc0sB1Bmf-A|残響散歌|Aimer
-oy38OnO9hDY|今日から思い出|Aimer
-T5CSBkuHDBc|雪の降る街|Aimer
-MbHmuTgj-yY|遥か|Aimer
+Nc0sB1Bmf-A|残響散歌|Aimer|Zankyosanka
+oy38OnO9hDY|今日から思い出|Aimer|Kyoukara Omoide
+T5CSBkuHDBc|雪の降る街|Aimer|Yuki No Furu Machi
+MbHmuTgj-yY|遥か|Aimer|haruka
 lTQDa_t6x4s|SPARK-AGAIN|Aimer
-JR8F-Eov418|花の唄|Aimer
+JR8F-Eov418|花の唄|Aimer|Hana No Uta
 qiLO9YDOxYg|closer|Aimer
-qeEIfm6FXxg|悲しみはオーロラに|Aimer
-0x231B0CNt0|コイワズライ|Aimer
+qeEIfm6FXxg|悲しみはオーロラに|Aimer|Kanashimiha Aurorani
+0x231B0CNt0|コイワズライ|Aimer|Koiwazurai
 hNbgo3VFJNo|SCOPE|Aimer
 hvVN2i6o4A4|Brave Shine|Aimer
 E2oRrLUxWKo|愛の詩|ラマーズP
@@ -128,17 +128,17 @@ oZ5KePFkY4s|Teto territory|Lil Miner
 CWDelrgmpvg|Accelerate|LEVEL NINE
 tdzsOODJiX8|悪魔の子|ヒグチアイ
 iUvurMSlBPg|Clickbait|LEVEL NINE
-QFryFamyq4U|星屑ビーナス|Aimer
-fR8iPh9S9qg|絆ノ奇跡|MAN WITH A MISSION × milet
+QFryFamyq4U|星屑ビーナス|Aimer|Hoshikuzu Venus
+fR8iPh9S9qg|絆ノ奇跡|MAN WITH A MISSION × milet|Kizuna No Kiseki
 JtoRB2XZpsY|Hurricanes|LEVEL NINE
 OqQAFmkrzew|Anytime Anywhere|milet
 OFzl-NJLqw8|Unbreakable|LEVEL NINE
 eDpiKwdf-wQ|The Story of Us|milet
-PXkHAlskFAM|晴る|ヨルシカ
+PXkHAlskFAM|晴る|ヨルシカ|Sunny
 ulRXvH8VOl8|Wake Me up When September Ends|Green Day
 J0xe5DcnYSA|Boulevard of Broken Dreams|Green Day
-7EqdN8jppSo|六等星|ざらめ
--LwBbLa_Vhc|星座になれたら|結束バンド
+7EqdN8jppSo|六等星|ざらめ|Sixth Magnitude Star
+-LwBbLa_Vhc|星座になれたら|結束バンド|If I could be a constellation
 lb8ykprY3gE|zero|tuki.
 ZRYSOwz5r5A|地獄恋文|tuki.
 8W8-iXYNwys|Song of Life|tuki.
@@ -163,10 +163,10 @@ cA9vBAQWVs0|ビューティフル・アグリー・ワールド|NICHIMEZO
 TnV3cPTxN2I|ハートマーク|礼衣
 x0u_gTGSiMw|アイズ|NICHIMEZO
 wth6gPmjGzE|泡沫少女|ミセカイ
-Sdy5fSHz6t4|境界線|amazarashi
-MUGYErw8QU0|空に歌えば|amazarashi
-HPMwDxi9-e0|季節は次々死んでいく|amazarashi
-vIXnzeYcJC0|アンチノミー|amazarashi
+Sdy5fSHz6t4|境界線|amazarashi|kyoukaisen
+MUGYErw8QU0|空に歌えば|amazarashi|Sora Ni Utaeba
+HPMwDxi9-e0|季節は次々死んでいく|amazarashi|Kisetsu Wa Tsugitsugi Shindeiku
+vIXnzeYcJC0|アンチノミー|amazarashi|antinomy
 mWxP-sQmNMU|Running For Your Life|鳴潮
 oKhBqFYbfqk|The Boys|少女時代
 9piDtCdMtTA|切り咲く|幸祜
@@ -365,17 +365,17 @@ t8YXut6_56c|Expect|GIRL'S DAY
 yEVEKekvbFo|葛飾ラプソディー|堂島孝平
 oisKs2G_zcg|心絵|ロードオブメジャー
 pJJrhNeXiU0|ヒッチコック|ヨルシカ
-n9GWKPu9Fh8|あぶく|ヨルシカ
-k480n7NBXP4|夏の肖像|ヨルシカ
-MP4iEK_btKU|さよならモルテン|ヨルシカ
-Q-s6lSQK_I4|靴の花火|ヨルシカ
+n9GWKPu9Fh8|あぶく|ヨルシカ|Bubble
+k480n7NBXP4|夏の肖像|ヨルシカ|Portrait of Summer
+MP4iEK_btKU|さよならモルテン|ヨルシカ|Goodbye Molten
+Q-s6lSQK_I4|靴の花火|ヨルシカ|Fireworks of shoes
 j83OVgv6woA|ノーチラス|ヨルシカ
 _9_rUFrgLI8|アルジャーノン|ヨルシカ
 Dsk3DTdTY3Y|Weight of the World/壊レタ世界ノ歌|岡部啓一
 ukYEgbe2QPw|怪獣|サカナクション
 ENQANfv2ANQ|怪獣の花唄|Vaundy
 LVCwdZoUFQ8|飛ぶ時|Vaundy
-6xZWW8ZQvVs|僕が死のうと思ったのは|中島美嘉
+6xZWW8ZQvVs|僕が死のうと思ったのは|中島美嘉|Boku Ga Shinou To Omottanowa
 lzyDD8bMDKs|ファンサ|mona（CV：夏川椎菜）
 wpVcrP18y6k|ホントノワタシ|mona（CV：夏川椎菜）
 gOFO6PsIO0w|祈っているだけ|カリギュラ2（リグレット）
@@ -390,7 +390,7 @@ dXhzyLmQ6Vc|キュンってさせて！|Hanon×Kotoha
 mnjxW-k5vxE|Baby Sweet Berry Love|小倉 唯
 YVUvF5u0Zsk|トリセツ|西野カナ
 NDLsmKPOPyE|キセキ|高橋李依
-Dk5E7oayqWs|ヤキモチ|高橋優
+Dk5E7oayqWs|ヤキモチ|高橋優|Yakimochi
 thgL2etFkTo|いけないボーダーライン|ワルキューレ
 fMicIH6mcWI|Yaranaika|Layllian
 Cer5B3DPr4k|Lily|Alan Walker
@@ -420,7 +420,7 @@ eTplxWaAD8o|天天天国地獄国|Aiobahn feat. ななひら & P丸様。
 eXRWHzV72sU|What I've Done|Linkin Park
 xtYdo3HteYU|キズナトキセキ|湊あくあ with hololive JP
 H-aAoSrm-js|1年2ヶ月20日|BRIGHT
-bqrI5m7MDnA|ハルウタ|いきものがかり
+bqrI5m7MDnA|ハルウタ|いきものがかり|Haruuta
 Q7NQIlr1bLU|No one|トゲナシトゲアリ
 CWp2ZDMWn2g|水曜日の約束-another story-|HoneyWorks feat. 成海聖奈
 YWDe5n_EwRw|幸せ。|CHiCO with HoneyWorks
@@ -438,22 +438,22 @@ CpTr4USXjQw|Don't Let Me Down|The Chainsmokers
 lLwuuLIs-H0|Takeaway|The Chainsmokers
 Dfiw7EmRTC4|Paris|The Chainsmokers
 9LxNbCb1WsA|This Feeling|The Chainsmokers
-qXAn7ce7cnA|愛の唄|Myuk
+qXAn7ce7cnA|愛の唄|Myuk|Ai no uta
 Ju9OLNOBxeg|Black Sheep|Myuk
-XifmeRdJCjo|爆弾魔|ヨルシカ
+XifmeRdJCjo|爆弾魔|ヨルシカ|Bomber
 qKanI9MZkzY|ビビッド|tayori
-s-pOep1o98Y|過学習|Ado
-wpkgN3Ny_P0|夕凪、某、花惑い|ヨルシカ
+s-pOep1o98Y|過学習|Ado|Kagakushu
+wpkgN3Ny_P0|夕凪、某、花惑い|ヨルシカ|Evening calm,Somewhere,Fireworks
 Pm3jV_Qeiwc|ばいばいまたあした|ロクデナシ
-Xfi9h83lumU|思想犯|ヨルシカ
-IcwiVzA-oas|じゃあな|ReoNa
+Xfi9h83lumU|思想犯|ヨルシカ|Thoughtcrime
+IcwiVzA-oas|じゃあな|ReoNa|Jana
 7OFnADlJvlQ|Amore|ReoNa
 IlMGSgrwabk|YOU|ReoNa
 2kTB5CvHoys|Debris|ReoNa
 LUi7wakao1M|VITA|ReoNa
 ylYL2rDyIHc|Lv.1 職業:人間|ReoNa
 pBQwIQqfw4M|Toxic|ReoNa
-M5mqLU5VbE4|結々の唄|ReoNa
+M5mqLU5VbE4|結々の唄|ReoNa|Yuiyuinouta
 j3r8fi-inbU|Game of Love|ReoNa
 HeclSBC35rY|Girls Don't Cry|ReoNa
 XWNKHOyaskI|拂曉|HOYO-MiX
@@ -469,7 +469,7 @@ yslFMoZVx7k|mede:mede|Reol
 rbgLbOssILo|ユキトキ|やなぎなぎ
 OqpVlp-efzM|春擬き|やなぎなぎ
 k3NwKLjfEOw|Catdays|suis from ヨルシカ
-iBt9yhgho6Y|星とボクらと|Lyn
+iBt9yhgho6Y|星とボクらと|Lyn|Hoshi To Bokura To
 qPvx5xpG2lY|Jojo Pose|Apollo Fresh
 xmvPKQ-fhEg|STUCK INSIDE|FNaF Movie
 MDcfP97NVpY|Alice in 冷凍庫|Orangestar（ウォルピスカーター cover）
@@ -491,7 +491,7 @@ eMv2Fk2ABTk|冒険の書|*Luna
 qR2pggPX_Sc|Wishing Umbrella|しぐれうい
 tRS9u2YlqdM|愛は衝動|夢限大みゅーたいぷ
 UnhtcRJVLlo|Recollect|鈴木このみ
-c_mVwBCLBCE|水平線|back number
+c_mVwBCLBCE|水平線|back number|Suiheisen
 Vyuer2ovBY8|透明夜|Kotoha
 qbK18D6DgA4|Ender Ember|MYTH & ROID
 GRZnz3vwGwE|天ノ弱|164（Akie Piano cover）
@@ -504,19 +504,19 @@ P6ZLs39MBlk|永遠の銀|大神ミオ（cover）
 C-7TIDIKc98|ボルテッカー|DECO*27
 wRroEVXmXW4|大好き♡ずっと永遠に♡|Rentaro Family
 AuRNbKRVV-Y|つよがるガール|ぼっちぼろまる feat. もっさ
-y0z69ZYiXkU|アイがあるようでないようである|ナナヲアカリ
+y0z69ZYiXkU|アイがあるようでないようである|ナナヲアカリ|Aigaaruyoudenaiyoudearu
 5_WRbdJlxNQ|深淵|ヰ世界情緒
 KGqtKTZ2rKw|pupa|なとり
 ZrrrEdCFFYI|Stella|SEKAI NO OWARI
 m4UuJWVt4Zc|ラストダンスあなたと|MISIA
 sxqDXLXquWE|Sunny|milet
-CFZKYvBVTmQ|ハレの日に|汐れいら
+CFZKYvBVTmQ|ハレの日に|汐れいら|Harenohini
 xohFzfeeOiw|戀愛邱比特|Penthouse
-nMPQoiZoN2U|レプリカント|ヨルシカ
+nMPQoiZoN2U|レプリカント|ヨルシカ|Replicant
 HtwalwReKY0|ライラ|esoragoto
 ufLKDNlLrAQ|リテラチュア|上田麗奈
 8QUlf_JHHKU|ふかいです！|理芽
-wyz1uyeRvBg|茜|ヨルシカ
+wyz1uyeRvBg|茜|ヨルシカ|Madder
 g-rL4skq4K4|星を巡る|ロクデナシ
 075raB27CW8|ray|超かぐや姫！
 Uq0-EtbI-tM|永久のキズナ|Daisy×Daisy feat. Another Infinity

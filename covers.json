@@ -23,18 +23,29 @@
 "vid": "v2eSQwpCOho",
 "title": "雪唄",
 "by": "Myuk",
+"romaji": [
+"yukiuta"
+],
 "hd": 1
 },
 {
 "vid": "zySlbZ8JVAM",
 "title": "心という名の不可解",
 "by": "Ado",
+"romaji": [
+"KokoroToIuNaNoFukakai",
+"kokorotoiumeinofukakai"
+],
 "hd": 1
 },
 {
 "vid": "-jsN9aU9BQA",
 "title": "ダーリン",
 "by": "須田景凪（9Lana cover）",
+"romaji": [
+"Darling",
+"daarin"
+],
 "hd": 1
 },
 {
@@ -47,6 +58,10 @@
 "vid": "YLG1yiWkZM0",
 "title": "千鳥",
 "by": "ヨルシカ",
+"romaji": [
+"Plover",
+"chidori"
+],
 "hd": 1
 },
 {
@@ -71,6 +86,11 @@
 "vid": "KYXRCjS-1Tk",
 "title": "結果オーライ",
 "by": "こっちのけんと",
+"romaji": [
+"Kekka Orai - My Hero Academia: Vigilantes Opening Theme Song",
+"Kekka Alright",
+"kekkaoorai"
+],
 "hd": 1
 },
 {
@@ -83,6 +103,10 @@
 "vid": "215H46OjbWs",
 "title": "絶対零度",
 "by": "なとり",
+"romaji": [
+"Absolute zero",
+"zettaireido"
+],
 "hd": 1
 },
 {
@@ -101,12 +125,20 @@
 "vid": "SUnmX5-oHlw",
 "title": "ハゼ馳せる果てるまで",
 "by": "ずっと真夜中でいいのに。",
+"romaji": [
+"Haze Haseru Haterumade",
+"hazehaseruhaterumade"
+],
 "hd": 1
 },
 {
 "vid": "ar9Q4VRp71Y",
 "title": "六等星の夜",
 "by": "Aimer",
+"romaji": [
+"Rokutouseino Yoru",
+"rokunadohoshinoyoru"
+],
 "hd": 1
 },
 {
@@ -125,42 +157,70 @@
 "vid": "p-6v_Wfvw5E",
 "title": "夜行列車〜nothing to lose〜",
 "by": "Aimer",
+"romaji": [
+"Yako Ressha Nothing to Lose",
+"yakouressha~nothing to lose~"
+],
 "hd": 1
 },
 {
 "vid": "IEhDTlBjJFw",
 "title": "寂しくて眠れない夜は",
 "by": "Aimer",
+"romaji": [
+"Samishikute Nemurenai Yoruha",
+"sabishikutenemurenaiyoruha"
+],
 "hd": 1
 },
 {
 "vid": "fYBQJfPBmRg",
 "title": "ギターと孤独と蒼い惑星",
 "by": "結束バンド",
+"romaji": [
+"Guitar, Loneliness and Blue Planet",
+"gitaatokodokutoaoiwakusei"
+],
 "hd": 1
 },
 {
 "vid": "3RWMMNsULsA",
 "title": "カラカラ",
 "by": "結束バンド",
+"romaji": [
+"Karakara",
+"karakara"
+],
 "hd": 1
 },
 {
 "vid": "RWFW1OSlMkM",
 "title": "青春コンプレックス",
 "by": "結束バンド",
+"romaji": [
+"seisyun complex",
+"seishunkonpurekkusu"
+],
 "hd": 1
 },
 {
 "vid": "TRdnYZtnNis",
 "title": "勘冴えて悔しいわ",
 "by": "ずっと真夜中でいいのに。",
+"romaji": [
+"Kan Saete Kuyashiiwa",
+"kansaetekuyashiiwa"
+],
 "hd": 1
 },
 {
 "vid": "HFYhFpdE10E",
 "title": "サイエンス",
 "by": "MIMI",
+"romaji": [
+"Science",
+"saiensu"
+],
 "hd": 1
 },
 {
@@ -179,12 +239,20 @@
 "vid": "AVIo9K-DrcY",
 "title": "テレパシ",
 "by": "DECO*27",
+"romaji": [
+"Telepathy",
+"terepashi"
+],
 "hd": 1
 },
 {
 "vid": "LzwAnMLnwS4",
 "title": "ヴァンパイア",
 "by": "DECO*27",
+"romaji": [
+"Vampire",
+"vanpaia"
+],
 "hd": 1
 },
 {
@@ -203,24 +271,41 @@
 "vid": "4u7FTSfCcmg",
 "title": "メルト",
 "by": "supercell",
+"romaji": [
+"Supercell - Melt",
+"Melt",
+"meruto"
+],
 "hd": 1
 },
 {
 "vid": "g7TCluDVbBE",
 "title": "ブラック★ロックシューター",
 "by": "supercell",
+"romaji": [
+"Supercell - Black Rock Shooter",
+"Black Rock Shooter",
+"burakku★rokkushuutaa"
+],
 "hd": 1
 },
 {
 "vid": "tdVxy-D6jTM",
 "title": "君の体温",
 "by": "クワガタP",
+"romaji": [
+"kunnotaion"
+],
 "hd": 1
 },
 {
 "vid": "46ULnljsIlE",
 "title": "深海少女",
 "by": "ゆうゆ",
+"romaji": [
+"Shinkaisyoujo",
+"shinkaishoujo"
+],
 "hd": 1
 },
 {
@@ -232,7 +317,11 @@
 {
 "vid": "vnw8zURAxkU",
 "title": "ローリンガール",
-"by": "wowaka"
+"by": "wowaka",
+"romaji": [
+"Rollin' Girl",
+"rooringaaru"
+]
 },
 {
 "vid": "aoD1ViXjmW8",
@@ -244,36 +333,62 @@
 "vid": "HYKLZOo3DM4",
 "title": "トリプルバカ",
 "by": "初音ミク",
+"romaji": [
+"Hatsune Miku - Triple Baka",
+"Triple Baka",
+"toripurubaka"
+],
 "hd": 1
 },
 {
 "vid": "G4x9nsBTHJM",
 "title": "ダダダダ天使",
 "by": "ナナヲアカリ",
+"romaji": [
+"Dadadada Tenshi",
+"dadadadatenshi"
+],
 "hd": 1
 },
 {
 "vid": "vnwWUdgRm78",
 "title": "ディスコミュ星人",
 "by": "ナナヲアカリ",
+"romaji": [
+"Dhiscommyu seijin",
+"Discommu seijin",
+"disukomyuseijin"
+],
 "hd": 1
 },
 {
 "vid": "4_zGFSbj1Hk",
 "title": "メルヘル小惑星",
 "by": "ナナヲアカリ",
+"romaji": [
+"Meruheru Shouwakusei",
+"meruherushouwakusei"
+],
 "hd": 1
 },
 {
 "vid": "zqXdyjs90xI",
 "title": "逆走少女",
 "by": "ナナヲアカリ",
+"romaji": [
+"Gyakusou Girl",
+"gyakusoushoujo"
+],
 "hd": 1
 },
 {
 "vid": "O1EiRHQtCeE",
 "title": "完全放棄宣言",
 "by": "ナナヲアカリ",
+"romaji": [
+"Kanzen Houki Sengen",
+"kanzenhoukisengen"
+],
 "hd": 1
 },
 {
@@ -297,12 +412,19 @@
 {
 "vid": "B0cwHF2C6E4",
 "title": "未完成ストライド",
-"by": "こだまさおり（氷菓）"
+"by": "こだまさおり（氷菓）",
+"romaji": [
+"Unfinished Stride",
+"mikanseisutoraido"
+]
 },
 {
 "vid": "cQYVMq99PR8",
 "title": "エブリデイワールド",
 "by": "雪ノ下雪乃（CV.早見沙織）",
+"romaji": [
+"eburideiwaarudo"
+],
 "hd": 1
 },
 {
@@ -315,12 +437,19 @@
 "vid": "9GGDbVHz3yU",
 "title": "奇縁ロマンス",
 "by": "ナナヲアカリ",
+"romaji": [
+"Kien Romance",
+"kienromansu"
+],
 "hd": 1
 },
 {
 "vid": "br-s1f-aWgM",
 "title": "doroの小曲",
 "by": "Lethal Company-Hong Kong branch",
+"romaji": [
+"doronoshoukyoku"
+],
 "hd": 1
 },
 {
@@ -333,12 +462,19 @@
 "vid": "R5yfM_UlucY",
 "title": "い〜やい〜やい〜や",
 "by": "Takanashi Kiara & Ninomae Ina'nis（cover）",
+"romaji": [
+"i~yai~yai~ya"
+],
 "hd": 1
 },
 {
 "vid": "ZmhTiLioEnI",
 "title": "未完成ランデヴー",
 "by": "Lezel",
+"romaji": [
+"Mikansei Rendezvous",
+"mikanseirandevuu"
+],
 "hd": 1
 },
 {
@@ -375,12 +511,20 @@
 "vid": "NUwMo_epcD8",
 "title": "エイリアンエイリアン",
 "by": "ときのそら（cover）",
+"romaji": [
+"Alien Alien",
+"eirian'eirian"
+],
 "hd": 1
 },
 {
 "vid": "UPaKdvhRJOI",
 "title": "いにしえロマンティック",
 "by": "桃鈴ねね・夜空メル（cover）",
+"romaji": [
+"Ancient Romantic",
+"inishieromanteikku"
+],
 "hd": 1
 },
 {
@@ -393,6 +537,9 @@
 "vid": "3ab8lJczhW8",
 "title": "だいしきゅーだいしゅき",
 "by": "魔界ノりりむ × 星川サラ（cover）",
+"romaji": [
+"daishikyuudaishuki"
+],
 "hd": 1
 },
 {
@@ -429,6 +576,9 @@
 "vid": "ykTqHWO9qUI",
 "title": "にんじゃりばんばん",
 "by": "風真いろは（cover）",
+"romaji": [
+"ninjaribanban"
+],
 "hd": 1
 },
 {
@@ -441,51 +591,87 @@
 "vid": "3RbXKqx0xOE",
 "title": "ハナタバ",
 "by": "MIMI（華宮愛音 cover）",
+"romaji": [
+"Hanataba",
+"hanataba"
+],
 "hd": 1
 },
 {
 "vid": "12fS8zDgEiY",
 "title": "僕が最高だから",
 "by": "ハコニワリリィ",
+"romaji": [
+"Because i'm the best",
+"bokugasaikoudakara"
+],
 "hd": 1
 },
 {
 "vid": "rgR3p28NJ0Q",
 "title": "質問、恋って何でしょうか？",
 "by": "ハコニワリリィ",
+"romaji": [
+"Shitsumon Koitte nandeshoka?",
+"shitsumon,koitsutenandeshouka？"
+],
 "hd": 1
 },
 {
 "vid": "goCvO7uJhu8",
 "title": "純恋愛のインゴット",
 "by": "tuki.",
+"romaji": [
+"Pure Love Ingot",
+"junren'ainoingotto"
+],
 "hd": 1
 },
 {
 "vid": "IEEJA1ZeQaI",
 "title": "恋愛脳",
 "by": "ナナヲアカリ",
+"romaji": [
+"Love Brain",
+"ren'ainou"
+],
 "hd": 1
 },
 {
 "vid": "eoRXLX4TwPc",
 "title": "不屈のアイドル",
-"by": "mona（CV：夏川椎菜）"
+"by": "mona（CV：夏川椎菜）",
+"romaji": [
+"Fukutsu no Idol",
+"fukutsunoaidoru"
+]
 },
 {
 "vid": "P4dy-_EWKR8",
 "title": "オルターガーデン",
-"by": "リグレット＆キィ"
+"by": "リグレット＆キィ",
+"romaji": [
+"Alter Garden",
+"orutaagaaden"
+]
 },
 {
 "vid": "v2HN4gd66nM",
 "title": "ワタシノテンシ",
-"by": "HoneyWorks feat.成海聖奈"
+"by": "HoneyWorks feat.成海聖奈",
+"romaji": [
+"Watashi no tenshi",
+"watashinotenshi"
+]
 },
 {
 "vid": "AkRPlTrf3d8",
 "title": "可愛くなりたい",
 "by": "HoneyWorks feat.鎖那",
+"romaji": [
+"Kawaikunaritai",
+"kawaikunaritai"
+],
 "hd": 1
 },
 {
@@ -498,24 +684,39 @@
 "vid": "dvsp6rJRJiw",
 "title": "17歳",
 "by": "mona（CV：夏川椎菜）",
+"romaji": [
+"Seventeen",
+"17toshi"
+],
 "hd": 1
 },
 {
 "vid": "u0OvEzIYYPM",
 "title": "人生は最高の暇つぶし",
 "by": "HoneyWorks feat.Hanon",
+"romaji": [
+"Jinseiwa saikouno himatsubushi",
+"jinseihasaikounohimatsubushi"
+],
 "hd": 1
 },
 {
 "vid": "BfyH4ROtFm0",
 "title": "シス×ラブ",
 "by": "HoneyWorks",
+"romaji": [
+"Sis×Love",
+"shisuxrabu"
+],
 "hd": 1
 },
 {
 "vid": "cL_M2MSzYQM",
 "title": "ドキメキダイアリー",
 "by": "asmi feat. Chinozo",
+"romaji": [
+"dokimekidaiarii"
+],
 "hd": 1
 },
 {
@@ -528,60 +729,100 @@
 "vid": "egoue2V-TAk",
 "title": "ダレモ",
 "by": "トゲナシトゲアリ",
+"romaji": [
+"No one",
+"daremo"
+],
 "hd": 1
 },
 {
 "vid": "PgW53XNJDe8",
 "title": "愛してる、なんてね。",
 "by": "ano",
+"romaji": [
+"Aishiteru Nantene",
+"itoshiteru,nantene."
+],
 "hd": 1
 },
 {
 "vid": "wdYYw8bLUKg",
 "title": "ならない日々",
 "by": "MAISONdes",
+"romaji": [
+"Unspoken Days",
+"naranaihibi"
+],
 "hd": 1
 },
 {
 "vid": "Sc_5BQ20d24",
 "title": "今日とまだバイバイしたくないの",
 "by": "長瀬有花",
+"romaji": [
+"Remember the Day",
+"kyoutomadabaibaishitakunaino"
+],
 "hd": 1
 },
 {
 "vid": "TBoBfT-_sfM",
 "title": "アンダーキッズ",
 "by": "ツユ",
+"romaji": [
+"Under Kids",
+"andaakizzu"
+],
 "hd": 1
 },
 {
 "vid": "GfDXqY-V0EY",
 "title": "嘘じゃない",
 "by": "ずっと真夜中でいいのに。",
+"romaji": [
+"Truth In Lies",
+"usojanai"
+],
 "hd": 1
 },
 {
 "vid": "Jjzbr_73ifc",
 "title": "スマイルあげない",
 "by": "ano",
+"romaji": [
+"Smile Agenai",
+"sumairuagenai"
+],
 "hd": 1
 },
 {
 "vid": "EjaQdBcF6K4",
 "title": "オリオン",
 "by": "YOASOBI",
+"romaji": [
+"Orion",
+"orion"
+],
 "hd": 1
 },
 {
 "vid": "pHsaIsUTHdc",
 "title": "六等星の夜",
 "by": "Aimer",
+"romaji": [
+"Rokutouseino Yoru",
+"rokunadohoshinoyoru"
+],
 "hd": 1
 },
 {
 "vid": "NFHPLE4Tl0I",
 "title": "カタオモイ",
 "by": "Aimer",
+"romaji": [
+"Kataomoi",
+"kataomoi"
+],
 "hd": 1
 },
 {
@@ -594,24 +835,40 @@
 "vid": "Nc0sB1Bmf-A",
 "title": "残響散歌",
 "by": "Aimer",
+"romaji": [
+"Zankyosanka",
+"zankyousanuta"
+],
 "hd": 1
 },
 {
 "vid": "oy38OnO9hDY",
 "title": "今日から思い出",
 "by": "Aimer",
+"romaji": [
+"Kyoukara Omoide",
+"kyoukaraomoide"
+],
 "hd": 1
 },
 {
 "vid": "T5CSBkuHDBc",
 "title": "雪の降る街",
 "by": "Aimer",
+"romaji": [
+"Yuki No Furu Machi",
+"yukinofurumachi"
+],
 "hd": 1
 },
 {
 "vid": "MbHmuTgj-yY",
 "title": "遥か",
 "by": "Aimer",
+"romaji": [
+"haruka",
+"Haruka"
+],
 "hd": 1
 },
 {
@@ -624,6 +881,10 @@
 "vid": "JR8F-Eov418",
 "title": "花の唄",
 "by": "Aimer",
+"romaji": [
+"Hana No Uta",
+"hananouta"
+],
 "hd": 1
 },
 {
@@ -636,12 +897,20 @@
 "vid": "qeEIfm6FXxg",
 "title": "悲しみはオーロラに",
 "by": "Aimer",
+"romaji": [
+"Kanashimiha Aurorani",
+"kanashimihaoororani"
+],
 "hd": 1
 },
 {
 "vid": "0x231B0CNt0",
 "title": "コイワズライ",
 "by": "Aimer",
+"romaji": [
+"Koiwazurai",
+"koiwazurai"
+],
 "hd": 1
 },
 {
@@ -660,6 +929,10 @@
 "vid": "E2oRrLUxWKo",
 "title": "愛の詩",
 "by": "ラマーズP",
+"romaji": [
+"Ainouta",
+"ainoshi"
+],
 "hd": 1
 },
 {
@@ -672,6 +945,10 @@
 "vid": "SRF8d_wPXSI",
 "title": "雑魚",
 "by": "柊マグネタイト",
+"romaji": [
+"Zako",
+"zatsugyo"
+],
 "hd": 1
 },
 {
@@ -684,30 +961,50 @@
 "vid": "-GqkIivCsfQ",
 "title": "エイリアンエイリアン",
 "by": "ナユタン星人",
+"romaji": [
+"Alien Alien",
+"eirian'eirian"
+],
 "hd": 1
 },
 {
 "vid": "oTQUont8VhQ",
 "title": "太陽系デスコ",
 "by": "ナユタン星人",
+"romaji": [
+"Solar System Disco",
+"taiyoukeidesuko"
+],
 "hd": 1
 },
 {
 "vid": "cXiYaB50O0k",
 "title": "天球(そら)のMúsica",
 "by": "Ave Mujica",
+"romaji": [
+"Musica Caelestis",
+"tenkyuu"
+],
 "hd": 1
 },
 {
 "vid": "ZvdWB1O-hkg",
 "title": "壱雫空",
 "by": "MyGO!!!!!",
+"romaji": [
+"Hitoshizuku",
+"hitoshizukusora"
+],
 "hd": 1
 },
 {
 "vid": "NycFr6D6DSw",
 "title": "春日影",
 "by": "MyGO!!!!!",
+"romaji": [
+"Haruhikage - From THE FIRST TAKE",
+"kasugakage"
+],
 "hd": 1
 },
 {
@@ -720,6 +1017,10 @@
 "vid": "GDtIKu21plU",
 "title": "迷星叫",
 "by": "MyGO!!!!!",
+"romaji": [
+"Mayoiuta",
+"meihoshikyou"
+],
 "hd": 1
 },
 {
@@ -732,12 +1033,20 @@
 "vid": "S7S4gUjXKjo",
 "title": "碧天伴走",
 "by": "MyGO!!!!!",
+"romaji": [
+"HekitenBansou",
+"hekitenbansou"
+],
 "hd": 1
 },
 {
 "vid": "Q4bt1L0GMRY",
 "title": "顔",
 "by": "Ave Mujica",
+"romaji": [
+"Alter Ego",
+"kao"
+],
 "hd": 1
 },
 {
@@ -756,6 +1065,10 @@
 "vid": "tdzsOODJiX8",
 "title": "悪魔の子",
 "by": "ヒグチアイ",
+"romaji": [
+"Akuma no Ko",
+"akumanoko"
+],
 "hd": 1
 },
 {
@@ -768,12 +1081,20 @@
 "vid": "QFryFamyq4U",
 "title": "星屑ビーナス",
 "by": "Aimer",
+"romaji": [
+"Hoshikuzu Venus",
+"hoshikuzubiinasu"
+],
 "hd": 1
 },
 {
 "vid": "fR8iPh9S9qg",
 "title": "絆ノ奇跡",
 "by": "MAN WITH A MISSION × milet",
+"romaji": [
+"Kizuna No Kiseki",
+"kizunanokiseki"
+],
 "hd": 1
 },
 {
@@ -804,6 +1125,10 @@
 "vid": "PXkHAlskFAM",
 "title": "晴る",
 "by": "ヨルシカ",
+"romaji": [
+"Sunny",
+"haru"
+],
 "hd": 1
 },
 {
@@ -822,12 +1147,20 @@
 "vid": "7EqdN8jppSo",
 "title": "六等星",
 "by": "ざらめ",
+"romaji": [
+"Sixth Magnitude Star",
+"rokunadohoshi"
+],
 "hd": 1
 },
 {
 "vid": "-LwBbLa_Vhc",
 "title": "星座になれたら",
 "by": "結束バンド",
+"romaji": [
+"If I could be a constellation",
+"seizaninaretara"
+],
 "hd": 1
 },
 {
@@ -840,6 +1173,10 @@
 "vid": "ZRYSOwz5r5A",
 "title": "地獄恋文",
 "by": "tuki.",
+"romaji": [
+"Inferuno Love Letter",
+"jigokukoibumi"
+],
 "hd": 1
 },
 {
@@ -852,18 +1189,29 @@
 "vid": "ePcZoyHpF1Q",
 "title": "shake it！",
 "by": "emon(Tes.)",
+"romaji": [
+"shake it!"
+],
 "hd": 1
 },
 {
 "vid": "p_KckcJxzrY",
 "title": "ひゅるりらぱっぱ",
 "by": "tuki.",
+"romaji": [
+"Hyururirapappa",
+"hyururirapappa"
+],
 "hd": 1
 },
 {
 "vid": "UgG0P2sHoU4",
 "title": "サクラキミワタシ",
 "by": "tuki.",
+"romaji": [
+"Sakura Kimi Watashi",
+"sakurakimiwatashi"
+],
 "hd": 1
 },
 {
@@ -876,24 +1224,40 @@
 "vid": "6ju4DeUNsgc",
 "title": "ふり",
 "by": "MAISONdes",
+"romaji": [
+"Pretender",
+"furi"
+],
 "hd": 1
 },
 {
 "vid": "Rr9wz1arARI",
 "title": "なっていく。",
 "by": "NICHIMEZO",
+"romaji": [
+"Day by Day.",
+"natteiku."
+],
 "hd": 1
 },
 {
 "vid": "tFNZh7g2_V8",
 "title": "君にふさわしい奇跡",
 "by": "NICHIMEZO",
+"romaji": [
+"A Miracle Worthy of You",
+"kunnifusawashiikiseki"
+],
 "hd": 1
 },
 {
 "vid": "ubTHsqXM1Ds",
 "title": "恋のいうとおり",
 "by": "NICHIMEZO",
+"romaji": [
+"Love Says So",
+"koinoiutoori"
+],
 "hd": 1
 },
 {
@@ -906,96 +1270,156 @@
 "vid": "o0bzI_DHgt0",
 "title": "バケバケ",
 "by": "NICHIMEZO",
+"romaji": [
+"bakebake"
+],
 "hd": 1
 },
 {
 "vid": "K_iF8P-D-ss",
 "title": "カラフルパレット",
 "by": "NICHIMEZO",
+"romaji": [
+"Colorful Palette",
+"karafuruparetto"
+],
 "hd": 1
 },
 {
 "vid": "FDQl8gPtnug",
 "title": "モドキステップ！",
 "by": "NICHIMEZO",
+"romaji": [
+"modoki step!",
+"modokisuteppu!"
+],
 "hd": 1
 },
 {
 "vid": "QlX2n3shkjk",
 "title": "違法建築",
 "by": "礼衣（cover）",
+"romaji": [
+"shaky",
+"ihoukenchiku"
+],
 "hd": 1
 },
 {
 "vid": "O6mOjjKsCs8",
 "title": "予熱",
 "by": "礼衣",
+"romaji": [
+"Preheating",
+"yonetsu"
+],
 "hd": 1
 },
 {
 "vid": "u2O241P33A0",
 "title": "噓偽りのラプソディ",
 "by": "NICHIMEZO",
+"romaji": [
+"Rhapsody of Lies",
+"usoitsuwarinorapusodi"
+],
 "hd": 1
 },
 {
 "vid": "MmiPVuuiri0",
 "title": "超弩級フロンティア",
 "by": "NICHIMEZO",
+"romaji": [
+"Enormous Frontier",
+"choudokyuufuronteia"
+],
 "hd": 1
 },
 {
 "vid": "qTTo13qWzt4",
 "title": "ビアンカ",
 "by": "礼衣",
+"romaji": [
+"Bianca",
+"bianka"
+],
 "hd": 1
 },
 {
 "vid": "cA9vBAQWVs0",
 "title": "ビューティフル・アグリー・ワールド",
 "by": "NICHIMEZO",
+"romaji": [
+"Beautiful Ugly World"
+],
 "hd": 1
 },
 {
 "vid": "TnV3cPTxN2I",
 "title": "ハートマーク",
 "by": "礼衣",
+"romaji": [
+"heart mark",
+"haatomaaku"
+],
 "hd": 1
 },
 {
 "vid": "x0u_gTGSiMw",
 "title": "アイズ",
 "by": "NICHIMEZO",
+"romaji": [
+"aizu"
+],
 "hd": 1
 },
 {
 "vid": "wth6gPmjGzE",
 "title": "泡沫少女",
 "by": "ミセカイ",
+"romaji": [
+"Fleeting Girl",
+"houmatsushoujo"
+],
 "hd": 1
 },
 {
 "vid": "Sdy5fSHz6t4",
 "title": "境界線",
 "by": "amazarashi",
+"romaji": [
+"kyoukaisen"
+],
 "hd": 1
 },
 {
 "vid": "MUGYErw8QU0",
 "title": "空に歌えば",
 "by": "amazarashi",
+"romaji": [
+"Sora Ni Utaeba",
+"soraniutaeba"
+],
 "hd": 1
 },
 {
 "vid": "HPMwDxi9-e0",
 "title": "季節は次々死んでいく",
 "by": "amazarashi",
+"romaji": [
+"Kisetsu Wa Tsugitsugi Shindeiku",
+"kisetsuhatsugitsugishindeiku"
+],
 "hd": 1
 },
 {
 "vid": "vIXnzeYcJC0",
 "title": "アンチノミー",
 "by": "amazarashi",
+"romaji": [
+"antinomy",
+"anchinomii"
+],
 "hd": 1
 },
 {
@@ -1014,6 +1438,10 @@
 "vid": "9piDtCdMtTA",
 "title": "切り咲く",
 "by": "幸祜",
+"romaji": [
+"Slashing Bloom",
+"kirisaku"
+],
 "hd": 1
 },
 {
@@ -1044,12 +1472,19 @@
 "vid": "cwkY7s2g1DM",
 "title": "ダーリン",
 "by": "須田景凪（Raon cover）",
+"romaji": [
+"Darling",
+"daarin"
+],
 "hd": 1
 },
 {
 "vid": "ZSBnCOGj2t4",
 "title": "ばかみたい",
-"by": "桐生一馬（CV:黒田崇矢）"
+"by": "桐生一馬（CV:黒田崇矢）",
+"romaji": [
+"bakamitai"
+]
 },
 {
 "vid": "FPmqfaS1fT0",
@@ -1067,12 +1502,19 @@
 "vid": "KTZ-y85Erus",
 "title": "だから僕は音楽を辞めた",
 "by": "ヨルシカ",
+"romaji": [
+"dakarabokuhaongakuwoyameta"
+],
 "hd": 1
 },
 {
 "vid": "lFNWUL9fqG8",
 "title": "忘れじの言の葉",
 "by": "安次嶺希和子（ダズビー cover）",
+"romaji": [
+"Wasureji No Kotonoha",
+"wasurejinokotonoha"
+],
 "hd": 1
 },
 {
@@ -1085,36 +1527,59 @@
 "vid": "fEv7tsjx7TU",
 "title": "だきしめるまで。",
 "by": "MIMI（Kotoha cover）",
+"romaji": [
+"Until You Hug Yourself",
+"dakishimerumade."
+],
 "hd": 1
 },
 {
 "vid": "PgCc3OMrS8c",
 "title": "今はいいんだよ。",
 "by": "MIMI（Kotoha cover）",
+"romaji": [
+"It's Okay Now",
+"imahaiindayo."
+],
 "hd": 1
 },
 {
 "vid": "uf76bJBzqEQ",
 "title": "シルベキコト",
 "by": "sajou no hana",
+"romaji": [
+"Shirubekikoto",
+"shirubekikoto"
+],
 "hd": 1
 },
 {
 "vid": "vQfCNPXs2vw",
 "title": "スイートサイン",
 "by": "岬なこ",
+"romaji": [
+"Sweet Sign",
+"suiitosain"
+],
 "hd": 1
 },
 {
 "vid": "xJsCH8AdrsE",
 "title": "不可思議のカルテ",
 "by": "桜島麻衣 ほか",
+"romaji": [
+"Fukashigi no KARTE",
+"fukashiginokarute"
+],
 "hd": 1
 },
 {
 "vid": "P_CSdxSGfaA",
 "title": "アンノウン・マザーグース",
 "by": "wowaka",
+"romaji": [
+"Unknown Mother-Goose"
+],
 "hd": 1
 },
 {
@@ -1127,18 +1592,27 @@
 "vid": "RUh3CO2GwEE",
 "title": "ふわり",
 "by": "MIMI（Hanon×Kotoha cover）",
+"romaji": [
+"fuwari"
+],
 "hd": 1
 },
 {
 "vid": "OTRcHcyolUM",
 "title": "うらたねこ♀",
 "by": "うらたぬき×HoneyWorks（Kotoha cover）",
+"romaji": [
+"urataneko♀"
+],
 "hd": 1
 },
 {
 "vid": "IZWuK1ljlS0",
 "title": "愛言葉III",
 "by": "DECO*27（さくらみこ cover）",
+"romaji": [
+"aikotobaIII"
+],
 "hd": 1
 },
 {
@@ -1151,76 +1625,122 @@
 "vid": "3tPBEjxqEc4",
 "title": "千本桜",
 "by": "Ado",
+"romaji": [
+"Senbonzakura",
+"senbonzakura"
+],
 "hd": 1
 },
 {
 "vid": "7omRbjTd9c8",
 "title": "オドループ",
 "by": "フレデリック（長瀬有花 cover）",
+"romaji": [
+"Oddloop",
+"odoruupu"
+],
 "hd": 1
 },
 {
 "vid": "ZB75e7vzX0I",
 "title": "ワールズエンド・ダンスホール",
-"by": "wowaka"
+"by": "wowaka",
+"romaji": [
+"World's End Dancehall"
+]
 },
 {
 "vid": "ihcyqbFxC_4",
 "title": "アルビレオ",
 "by": "ロクデナシ",
+"romaji": [
+"Albireo",
+"arubireo"
+],
 "hd": 1
 },
 {
 "vid": "AqI97zHMoQw",
 "title": "少女A",
 "by": "椎名もた",
+"romaji": [
+"Young Girl A",
+"shoujoA"
+],
 "hd": 1
 },
 {
 "vid": "KushW6zvazM",
 "title": "ゴーストルール",
 "by": "DECO*27",
+"romaji": [
+"Ghost Rule",
+"goosutoruuru"
+],
 "hd": 1
 },
 {
 "vid": "bqigIHMComE",
 "title": "斜陽",
 "by": "ヨルシカ",
+"romaji": [
+"Setting Sun",
+"shayou"
+],
 "hd": 1
 },
 {
 "vid": "Sw1Flgub9s8",
 "title": "春泥棒",
 "by": "ヨルシカ",
+"romaji": [
+"Spring Thief",
+"shundeibou"
+],
 "hd": 1
 },
 {
 "vid": "-VKIqrvVOpo",
 "title": "ただ君に晴れ",
 "by": "ヨルシカ",
+"romaji": [
+"tadakunnihare"
+],
 "hd": 1
 },
 {
 "vid": "F64yFFnZfkI",
 "title": "言って。",
 "by": "ヨルシカ",
+"romaji": [
+"itte."
+],
 "hd": 1
 },
 {
 "vid": "EpFxTXgElLA",
 "title": "夜明けと蛍",
-"by": "n-buna"
+"by": "n-buna",
+"romaji": [
+"yoaketohotaru"
+]
 },
 {
 "vid": "va7mEqnAQCM",
 "title": "花降らし",
 "by": "n-buna（Pazi cover）",
+"romaji": [
+"hanafurashi"
+],
 "hd": 1
 },
 {
 "vid": "M80XXxMKFWw",
 "title": "そばにいるね",
-"by": "青山テルマ feat.SoulJa"
+"by": "青山テルマ feat.SoulJa",
+"romaji": [
+"sobaniirune"
+]
 },
 {
 "vid": "XaullJx0lz0",
@@ -1232,18 +1752,30 @@
 "vid": "MgHCvItIS28",
 "title": "クリームソーダとシャンデリア",
 "by": "Edo_Ame江户糖",
+"romaji": [
+"Creamsoda and Chandelier",
+"kuriimusoodatoshanderia"
+],
 "hd": 1
 },
 {
 "vid": "pYk8Tk_qr40",
 "title": "夏祭り",
 "by": "Whiteberry",
+"romaji": [
+"Natsumatsuri",
+"natsumatsuri"
+],
 "hd": 1
 },
 {
 "vid": "3ucaziwSB-Y",
 "title": "アイシテル",
 "by": "Sally Miura",
+"romaji": [
+"Aishiteru",
+"aishiteru"
+],
 "hd": 1
 },
 {
@@ -1261,12 +1793,19 @@
 "vid": "UPH6rlRDPHk",
 "title": "気まぐれメルシィ",
 "by": "百鬼あやめ×カグラナナ（cover）",
+"romaji": [
+"Kimagure Mercy",
+"kimaguremerushii"
+],
 "hd": 1
 },
 {
 "vid": "gZL4-f3jRoE",
 "title": "Ahoy!! 我ら宝鐘海賊団☆",
 "by": "宝鐘マリン",
+"romaji": [
+"Ahoy!! wareratakarakanekaizokudan☆"
+],
 "hd": 1
 },
 {
@@ -1279,6 +1818,9 @@
 "vid": "sG0QEILgqHA",
 "title": "渡月橋 ～君 想ふ～",
 "by": "倉木麻衣",
+"romaji": [
+"togetsuhashi ~kun omofu~"
+],
 "hd": 1
 },
 {
@@ -1307,54 +1849,88 @@
 "vid": "9MjAJSoaoSo",
 "title": "香水",
 "by": "瑛人",
+"romaji": [
+"Kousui",
+"kousui"
+],
 "hd": 1
 },
 {
 "vid": "kJ8HTfwmLlA",
 "title": "風になる",
 "by": "つじあやの（コバソロ cover）",
+"romaji": [
+"Kaze Ni Naru",
+"kazeninaru"
+],
 "hd": 1
 },
 {
 "vid": "CF9Xagxc1ZM",
 "title": "Samurai Heart (Some Like It Hot!!)",
 "by": "SPYAIR（kobasolo cover）",
+"romaji": [
+"Samurai Heart"
+],
 "hd": 1
 },
 {
 "vid": "JoJ6lnF07U4",
 "title": "小さな恋のうた",
 "by": "MONGOL800",
+"romaji": [
+"Chiisana Koi NO Uta",
+"chiisanakoinouta"
+],
 "hd": 1
 },
 {
 "vid": "POfOycet4bE",
 "title": "コネクト",
 "by": "ClariS",
+"romaji": [
+"Connect",
+"konekuto"
+],
 "hd": 1
 },
 {
 "vid": "fkLZ5xzBiPk",
 "title": "おジャ魔女カーニバル!!",
 "by": "MAHO堂",
+"romaji": [
+"ojamajokaanibaru!!"
+],
 "hd": 1
 },
 {
 "vid": "lzyDD8bMDKs",
 "title": "ファンサ",
 "by": "mona（CV：夏川椎菜）",
+"romaji": [
+"Fansa",
+"fansa"
+],
 "hd": 1
 },
 {
 "vid": "kKqcQADSoIM",
 "title": "私、アイドル宣言",
 "by": "桃鈴ねね（cover）",
+"romaji": [
+"Watashi Idol Sengen",
+"watashi,aidorusengen"
+],
 "hd": 1
 },
 {
 "vid": "8pGRdRhjX3o",
 "title": "妄想感傷代償連盟",
 "by": "DECO*27",
+"romaji": [
+"Dscf",
+"mousoukanshoudaishourenmei"
+],
 "hd": 1
 },
 {
@@ -1366,58 +1942,97 @@
 "vid": "Rq0NjgXSj0s",
 "title": "寄り酔い",
 "by": "和ぬか",
+"romaji": [
+"Tipsy",
+"yoriyoi"
+],
 "hd": 1
 },
 {
 "vid": "yMABvUMzBEQ",
 "title": "誇り高きアイドル",
 "by": "mona（CV：夏川椎菜）",
+"romaji": [
+"HokoritakakiIdol",
+"hokoritakakiaidoru"
+],
 "hd": 1
 },
 {
 "vid": "OOROhxzSoqo",
 "title": "再会",
 "by": "LiSA×Uru",
+"romaji": [
+"Saikai",
+"saikai"
+],
 "hd": 1
 },
 {
 "vid": "cxyStUofL34",
 "title": "好きだから",
-"by": "『ユイカ』"
+"by": "『ユイカ』",
+"romaji": [
+"Sukidakara",
+"sukidakara"
+]
 },
 {
 "vid": "WDEsczZdlqM",
 "title": "エゴロック",
 "by": "すりぃ（キズナアイ cover）",
+"romaji": [
+"Ego rock",
+"egorokku"
+],
 "hd": 1
 },
 {
 "vid": "Wm5LJaYiTyE",
 "title": "惑星ループ",
 "by": "ナユタン星人（Warma cover）",
+"romaji": [
+"wakuseiruupu"
+],
 "hd": 1
 },
 {
 "vid": "5GUaMOpfmr8",
 "title": "ただ声一つ",
-"by": "ロクデナシ"
+"by": "ロクデナシ",
+"romaji": [
+"One Voice",
+"tadakoehitotsu"
+]
 },
 {
 "vid": "Ol1o3dgPIbI",
 "title": "スピカ",
 "by": "ロクデナシ",
+"romaji": [
+"Spica",
+"supika"
+],
 "hd": 1
 },
 {
 "vid": "_XeE2aEiPHk",
 "title": "愛が灯る",
 "by": "ロクデナシ",
+"romaji": [
+"The Flame of Love",
+"aigaakaru"
+],
 "hd": 1
 },
 {
 "vid": "ZAJ3nfQTw4A",
 "title": "知らないままで",
 "by": "ロクデナシ",
+"romaji": [
+"As you don't know",
+"shiranaimamade"
+],
 "hd": 1
 },
 {
@@ -1430,12 +2045,20 @@
 "vid": "Ctzi9rOhtLs",
 "title": "悲しくて lulululu",
 "by": "早坂愛（CV.花守ゆみり）",
+"romaji": [
+"Kanashikute lulululu",
+"kanashikute lulululu"
+],
 "hd": 1
 },
 {
 "vid": "PluDFsVo3z0",
 "title": "いじめっ子 Bully",
 "by": "Calliope Mori",
+"romaji": [
+"IJIMEKKO Bully",
+"ijimetsuko Bully"
+],
 "hd": 1
 },
 {
@@ -1453,12 +2076,19 @@
 "vid": "uFRPeiAEO0M",
 "title": "アンドロイドガール",
 "by": "DECO*27",
+"romaji": [
+"andoroidogaaru"
+],
 "hd": 1
 },
 {
 "vid": "gt-v_YCkaMY",
 "title": "逆光",
 "by": "Ado",
+"romaji": [
+"Backlight",
+"gyakukou"
+],
 "hd": 1
 },
 {
@@ -1471,12 +2101,20 @@
 "vid": "KmcN-S8v1FM",
 "title": "エリート",
 "by": "Chinozo（キズナアイ cover）",
+"romaji": [
+"Elite",
+"eriito"
+],
 "hd": 1
 },
 {
 "vid": "5b0qb4RoS8U",
 "title": "不協和音",
 "by": "欅坂46",
+"romaji": [
+"Fukyouwaon",
+"fukyouwaon"
+],
 "hd": 1
 },
 {
@@ -1489,12 +2127,20 @@
 "vid": "7q_PW1S0UAU",
 "title": "ルーマー",
 "by": "ポリスピカデリー（心咲KOE cover）",
+"romaji": [
+"Rumor",
+"ruumaa"
+],
 "hd": 1
 },
 {
 "vid": "iQUV16bZa1w",
 "title": "放送室",
 "by": "星街すいせい",
+"romaji": [
+"My Happy Transmission",
+"housoushitsu"
+],
 "hd": 1
 },
 {
@@ -1507,12 +2153,19 @@
 "vid": "FqCw7gCTZQs",
 "title": "乙女どもよ。",
 "by": "CHiCO with HoneyWorks",
+"romaji": [
+"Otomedomoyo",
+"otomedomoyo."
+],
 "hd": 1
 },
 {
 "vid": "CmwYywvPLEM",
 "title": "ねこのトリセツ",
 "by": "イビ",
+"romaji": [
+"nekonotorisetsu"
+],
 "hd": 1
 },
 {
@@ -1537,30 +2190,50 @@
 "vid": "eWeSqrRk-gs",
 "title": "メリーゴーランド",
 "by": "優里",
+"romaji": [
+"merry-go-round",
+"meriigoorando"
+],
 "hd": 1
 },
 {
 "vid": "yIjlJpf7Ukc",
 "title": "フィナーレ。",
 "by": "eill",
+"romaji": [
+"Finale.",
+"finaare."
+],
 "hd": 1
 },
 {
 "vid": "uxYLXaXtH9I",
 "title": "レオ",
 "by": "優里",
+"romaji": [
+"Leo",
+"reo"
+],
 "hd": 1
 },
 {
 "vid": "0yoM7ETNPIY",
 "title": "セブンティーン",
 "by": "YOASOBI",
+"romaji": [
+"SEVENTEEN",
+"sebunteiin"
+],
 "hd": 1
 },
 {
 "vid": "dJhp6awU5Z8",
 "title": "貴方の恋人になりたい",
 "by": "チョーキューメイ",
+"romaji": [
+"Anata No Koibito Ni Naritai",
+"anatanokoibitoninaritai"
+],
 "hd": 1
 },
 {
@@ -1573,6 +2246,9 @@
 "vid": "Ci_zad39Uhw",
 "title": "粛聖!! ロリ神レクイエム☆",
 "by": "しぐれうい",
+"romaji": [
+"shukuhijiri!! rorikamirekuiemu☆"
+],
 "hd": 1
 },
 {
@@ -1585,12 +2261,19 @@
 "vid": "cJnO-Y_YnFg",
 "title": "君はロックを聴かない",
 "by": "あいみょん",
+"romaji": [
+"kunharokkuwokikanai"
+],
 "hd": 1
 },
 {
 "vid": "6lgT4zBr8eY",
 "title": "双葉",
 "by": "あいみょん",
+"romaji": [
+"Futaba",
+"futaba"
+],
 "hd": 1
 },
 {
@@ -1609,24 +2292,40 @@
 "vid": "EsJGbHJyXYc",
 "title": "第ゼロ感",
 "by": "10-FEET",
+"romaji": [
+"Dai Zero Kan",
+"daizerokan"
+],
 "hd": 1
 },
 {
 "vid": "YB_St-YN3Y8",
 "title": "スターマイン",
 "by": "Da-iCE",
+"romaji": [
+"Star mine",
+"sutaamain"
+],
 "hd": 1
 },
 {
 "vid": "0UAMSoY_k34",
 "title": "優しい恋人",
 "by": "しまも",
+"romaji": [
+"Yasashii Koibito",
+"yasashiikoibito"
+],
 "hd": 1
 },
 {
 "vid": "t6xdg6TKbyQ",
 "title": "プラネタリウム",
 "by": "大塚 愛",
+"romaji": [
+"Planetarium",
+"puranetariumu"
+],
 "hd": 1
 },
 {
@@ -1639,29 +2338,48 @@
 "vid": "M7ERdf4VLD8",
 "title": "ドラマチックに恋したい",
 "by": "小玉ひかり",
+"romaji": [
+"Doramachikkuni koishitai",
+"doramachikkunikoishitai"
+],
 "hd": 1
 },
 {
 "vid": "PtJsY_PkpSI",
 "title": "ソラゴト",
 "by": "明透",
+"romaji": [
+"Fake",
+"soragoto"
+],
 "hd": 1
 },
 {
 "vid": "PAwZl3Up-hc",
 "title": "はぐ",
 "by": "MIMI",
+"romaji": [
+"Hug",
+"hagu"
+],
 "hd": 1
 },
 {
 "vid": "DtBoAqkIJzI",
 "title": "幽霊東京",
-"by": "Ayase"
+"by": "Ayase",
+"romaji": [
+"Yurei Tokyo",
+"yuureitoukyou"
+]
 },
 {
 "vid": "6bnaBnd4kyU",
 "title": "#あくあ色ぱれっと",
 "by": "湊あくあ",
+"romaji": [
+"#akuairoparetto"
+],
 "hd": 1
 },
 {
@@ -1674,12 +2392,20 @@
 "vid": "fMiJTwnKe-M",
 "title": "恋をしているみたいなの",
 "by": "『ユイカ』",
+"romaji": [
+"Feels like I'm in love",
+"koiwoshiteirumitainano"
+],
 "hd": 1
 },
 {
 "vid": "WS1_5zEUwP4",
 "title": "花がら",
-"by": "tayori"
+"by": "tayori",
+"romaji": [
+"Withered Flower",
+"hanagara"
+]
 },
 {
 "vid": "2ZLBtqJEDUo",
@@ -1697,18 +2423,30 @@
 "vid": "v4QPKRZ91Uk",
 "title": "ヒナゲシ",
 "by": "しまも",
+"romaji": [
+"Poppies",
+"hinageshi"
+],
 "hd": 1
 },
 {
 "vid": "lBxOXJmIZTo",
 "title": "小さな恋のうた",
 "by": "椎名真昼（CV.岩見真夏）",
+"romaji": [
+"Chiisana Koi NO Uta",
+"chiisanakoinouta"
+],
 "hd": 1
 },
 {
 "vid": "LLjfal8jCYI",
 "title": "オーバーライド",
 "by": "吉田夜世",
+"romaji": [
+"Override",
+"oobaaraido"
+],
 "hd": 1
 },
 {
@@ -1721,12 +2459,19 @@
 "vid": "s9u7oQ7aaV0",
 "title": "ツバサ",
 "by": "ナナホシ（CV:若山詩音）",
+"romaji": [
+"tsubasa"
+],
 "hd": 1
 },
 {
 "vid": "JqBqtcdBLTc",
 "title": "花はかぐや",
-"by": "Myuk"
+"by": "Myuk",
+"romaji": [
+"Kaguya",
+"hanahakaguya"
+]
 },
 {
 "vid": "ngm99aJh7ig",
@@ -1743,30 +2488,48 @@
 {
 "vid": "P6WmLAMuaeM",
 "title": "フレグランス",
-"by": "茉ひる"
+"by": "茉ひる",
+"romaji": [
+"Fragrance",
+"fureguransu"
+]
 },
 {
 "vid": "F7-02XNPst8",
 "title": "天真爛漫なゴム",
 "by": "天真的橡皮",
+"romaji": [
+"tenshinranmannagomu"
+],
 "hd": 1
 },
 {
 "vid": "0agwONvJmxY",
 "title": "旦那様とのラブラブ・ラブソング",
 "by": "フェンリース（CV:釘宮理恵）",
+"romaji": [
+"Love Love Love Song"
+],
 "hd": 1
 },
 {
 "vid": "mFdV09ieqSs",
 "title": "百花繚乱",
 "by": "幾田りら",
+"romaji": [
+"In Bloom",
+"hyakkaryouran"
+],
 "hd": 1
 },
 {
 "vid": "oZpYEEcvu5I",
 "title": "晩餐歌",
 "by": "tuki.",
+"romaji": [
+"Bansanka",
+"bansanuta"
+],
 "hd": 1
 },
 {
@@ -1779,18 +2542,30 @@
 "vid": "RCltAg_iK0E",
 "title": "バニーガール",
 "by": "AKASAKI",
+"romaji": [
+"Bunny Girl",
+"baniigaaru"
+],
 "hd": 1
 },
 {
 "vid": "Q41n1uB7K28",
 "title": "愛じゃない",
 "by": "エアレンデル ft. 瀬木（cover）",
+"romaji": [
+"Aijanai",
+"aijanai"
+],
 "hd": 1
 },
 {
 "vid": "UmN7Fr_Kf-8",
 "title": "ムーンライト",
 "by": "星街すいせい",
+"romaji": [
+"Moonlight",
+"muunraito"
+],
 "hd": 1
 },
 {
@@ -1803,6 +2578,10 @@
 "vid": "ANtlkl1LP3o",
 "title": "ライラ",
 "by": "esoragoto",
+"romaji": [
+"Lyra",
+"raira"
+],
 "hd": 1
 },
 {
@@ -1815,12 +2594,20 @@
 "vid": "wfCcs0vLysk",
 "title": "インフェルノ",
 "by": "Mrs. GREEN APPLE",
+"romaji": [
+"Inferno",
+"inferuno"
+],
 "hd": 1
 },
 {
 "vid": "rTqYRWcA-Yw",
 "title": "モエチャッカファイア",
 "by": "エレン・ジョー（cover）",
+"romaji": [
+"Moechakkafire",
+"moechakkafaia"
+],
 "hd": 1
 },
 {
@@ -1833,6 +2620,10 @@
 "vid": "1lCaPF_IDU8",
 "title": "トレセン音頭",
 "by": "ウマ娘",
+"romaji": [
+"Tracen Ondo",
+"toresenondo"
+],
 "hd": 1
 },
 {
@@ -1845,24 +2636,40 @@
 "vid": "766qmHTc2ro",
 "title": "アメヲマツ、",
 "by": "美波",
+"romaji": [
+"Ame Wo Matsu",
+"amewomatsu,"
+],
 "hd": 1
 },
 {
 "vid": "Vh33_K9CbwU",
 "title": "夏を書き留める",
 "by": "ロクデナシ",
+"romaji": [
+"To Write Down the Summer",
+"natsuwokakitodomeru"
+],
 "hd": 1
 },
 {
 "vid": "nIWZfhpnq6M",
 "title": "桜日和とタイムマシン",
 "by": "Ado with 初音ミク",
+"romaji": [
+"Sakura Biyori and Time Machine",
+"sakurahiyoritotaimumashin"
+],
 "hd": 1
 },
 {
 "vid": "9G85cno4lOs",
 "title": "花に雨を、君に歌を",
 "by": "HACHI × ヨミ（cover）",
+"romaji": [
+"Rain for flower, Song for you",
+"hananiamewo,kunniutawo"
+],
 "hd": 1
 },
 {
@@ -1875,6 +2682,10 @@
 "vid": "fB4ZZZSc9NE",
 "title": "酔いどれ知らず",
 "by": "Kanaria（よよよちゃん cover）",
+"romaji": [
+"Yoidoreshirazu",
+"yoidoreshirazu"
+],
 "hd": 1
 },
 {
@@ -1887,12 +2698,20 @@
 "vid": "w8uebK1je0c",
 "title": "ワンダー",
 "by": "tayori",
+"romaji": [
+"wonder",
+"wandaa"
+],
 "hd": 1
 },
 {
 "vid": "B0GpxW8K0vY",
 "title": "secret base ～君がくれたもの～",
 "by": "本間芽衣子（CV:茅野愛衣）ほか",
+"romaji": [
+"Secret Base~Kimigakuretamono - 10 Years After Version",
+"secret base ~kungakuretamono~"
+],
 "hd": 1
 },
 {
@@ -1905,6 +2724,10 @@
 "vid": "m-bvW4pKT68",
 "title": "サイエンス",
 "by": "MIMI",
+"romaji": [
+"Science",
+"saiensu"
+],
 "hd": 1
 },
 {
@@ -1922,7 +2745,11 @@
 {
 "vid": "xxFkW3PCT5M",
 "title": "からくりピエロ",
-"by": "40mP"
+"by": "40mP",
+"romaji": [
+"Karakuri Pierrot",
+"karakuripiero"
+]
 },
 {
 "vid": "HiNQeQQJWgw",
@@ -1934,18 +2761,29 @@
 "vid": "pLBX9vdrtn4",
 "title": "絶頂讃歌",
 "by": "和ぬか",
+"romaji": [
+"Orgasm Anthem",
+"zetchousanka"
+],
 "hd": 1
 },
 {
 "vid": "R8FC8ChDsBM",
 "title": "白い雪のプリンセスは",
 "by": "のぼる↑",
+"romaji": [
+"shiroiyukinopurinsesuha"
+],
 "hd": 1
 },
 {
 "vid": "p2Irc9NPCtk",
 "title": "ツギハギスタッカート",
-"by": "とあ"
+"by": "とあ",
+"romaji": [
+"Patchwork Staccato",
+"tsugihagisutakkaato"
+]
 },
 {
 "vid": "sV2H712ldOI",
@@ -1957,6 +2795,10 @@
 "vid": "KmRzMJ2BEuY",
 "title": "本当だよ",
 "by": "ナツノセ feat.花本朔",
+"romaji": [
+"Hontoudayo",
+"hontoudayo"
+],
 "hd": 1
 },
 {
@@ -1969,18 +2811,30 @@
 "vid": "NokH6onvcRs",
 "title": "迷走",
 "by": "BaKoBaKE",
+"romaji": [
+"Meisou",
+"meisou"
+],
 "hd": 1
 },
 {
 "vid": "iUXrTnEeqRw",
 "title": "それでも優しかった君へ",
 "by": "MIMI",
+"romaji": [
+"To You Who Was Still Kind",
+"soredemoyasashikattakunhe"
+],
 "hd": 1
 },
 {
 "vid": "lBOmiR_1CGQ",
 "title": "人誑し",
 "by": "桑田佳祐",
+"romaji": [
+"HITOTARASHI",
+"nintarashi"
+],
 "hd": 1
 },
 {
@@ -2023,6 +2877,9 @@
 "vid": "4Sddn5MhnDg",
 "title": "絶やさぬスタートーチ",
 "by": "鳴潮",
+"romaji": [
+"tayasanusutaatoochi"
+],
 "hd": 1
 },
 {
@@ -2083,6 +2940,9 @@
 "vid": "7B_PVsPvcg0",
 "title": "たばこ",
 "by": "コレサワ",
+"romaji": [
+"tabako"
+],
 "hd": 1
 },
 {
@@ -2107,6 +2967,9 @@
 "vid": "TBsuU9Jk4tc",
 "title": "在銀河中孤獨搖擺",
 "by": "Robin（崩壊：スターレイル）",
+"romaji": [
+"zaiginganakakodokuyouhai"
+],
 "hd": 1
 },
 {
@@ -2119,12 +2982,18 @@
 "vid": "f_E7TX8DSmM",
 "title": "希望有羽毛和翅膀",
 "by": "Robin（崩壊：スターレイル）",
+"romaji": [
+"kibouariumouwashibou"
+],
 "hd": 1
 },
 {
 "vid": "Ubz6C2t_FFM",
 "title": "Radio (Dum-Dum)",
 "by": "YUQI",
+"romaji": [
+"Radio"
+],
 "hd": 1
 },
 {
@@ -2154,150 +3023,247 @@
 "vid": "yEVEKekvbFo",
 "title": "葛飾ラプソディー",
 "by": "堂島孝平",
+"romaji": [
+"Katsushika Rhapsody",
+"katsushikarapusodii"
+],
 "hd": 1
 },
 {
 "vid": "oisKs2G_zcg",
 "title": "心絵",
 "by": "ロードオブメジャー",
+"romaji": [
+"Kokoroe",
+"kokoroe"
+],
 "hd": 1
 },
 {
 "vid": "pJJrhNeXiU0",
 "title": "ヒッチコック",
 "by": "ヨルシカ",
+"romaji": [
+"hitchikokku"
+],
 "hd": 1
 },
 {
 "vid": "n9GWKPu9Fh8",
 "title": "あぶく",
 "by": "ヨルシカ",
+"romaji": [
+"Bubble",
+"abuku"
+],
 "hd": 1
 },
 {
 "vid": "k480n7NBXP4",
 "title": "夏の肖像",
 "by": "ヨルシカ",
+"romaji": [
+"Portrait of Summer",
+"natsunoshouzou"
+],
 "hd": 1
 },
 {
 "vid": "MP4iEK_btKU",
 "title": "さよならモルテン",
 "by": "ヨルシカ",
+"romaji": [
+"Goodbye Molten",
+"sayonaramoruten"
+],
 "hd": 1
 },
 {
 "vid": "Q-s6lSQK_I4",
 "title": "靴の花火",
 "by": "ヨルシカ",
+"romaji": [
+"Fireworks of shoes",
+"kutsunohanabi"
+],
 "hd": 1
 },
 {
 "vid": "j83OVgv6woA",
 "title": "ノーチラス",
 "by": "ヨルシカ",
+"romaji": [
+"Nautilus",
+"noochirasu"
+],
 "hd": 1
 },
 {
 "vid": "_9_rUFrgLI8",
 "title": "アルジャーノン",
 "by": "ヨルシカ",
+"romaji": [
+"Algernon",
+"arujaanon"
+],
 "hd": 1
 },
 {
 "vid": "Dsk3DTdTY3Y",
 "title": "Weight of the World/壊レタ世界ノ歌",
 "by": "岡部啓一",
+"romaji": [
+"Weight of the World Kowaretasekainouta - Marina Kawano",
+"Weight of the World/kairetasekainouta"
+],
 "hd": 1
 },
 {
 "vid": "ukYEgbe2QPw",
 "title": "怪獣",
 "by": "サカナクション",
+"romaji": [
+"Kaiju",
+"kaijuu"
+],
 "hd": 1
 },
 {
 "vid": "ENQANfv2ANQ",
 "title": "怪獣の花唄",
 "by": "Vaundy",
+"romaji": [
+"kaijuunohanauta"
+],
 "hd": 1
 },
 {
 "vid": "LVCwdZoUFQ8",
 "title": "飛ぶ時",
 "by": "Vaundy",
+"romaji": [
+"fly away",
+"tobutoki"
+],
 "hd": 1
 },
 {
 "vid": "6xZWW8ZQvVs",
 "title": "僕が死のうと思ったのは",
 "by": "中島美嘉",
+"romaji": [
+"Boku Ga Shinou To Omottanowa",
+"bokugashinoutoomottanoha"
+],
 "hd": 1
 },
 {
 "vid": "lzyDD8bMDKs",
 "title": "ファンサ",
 "by": "mona（CV：夏川椎菜）",
+"romaji": [
+"Fansa",
+"fansa"
+],
 "hd": 1
 },
 {
 "vid": "wpVcrP18y6k",
 "title": "ホントノワタシ",
 "by": "mona（CV：夏川椎菜）",
+"romaji": [
+"My True Self",
+"hontonowatashi"
+],
 "hd": 1
 },
 {
 "vid": "gOFO6PsIO0w",
 "title": "祈っているだけ",
 "by": "カリギュラ2（リグレット）",
+"romaji": [
+"Inotterudake",
+"inotsuteirudake"
+],
 "hd": 1
 },
 {
 "vid": "P_At3pIE5BU",
 "title": "アイのシナリオ",
 "by": "CHiCO with HoneyWorks",
+"romaji": [
+"Aino Scenario",
+"ainoshinario"
+],
 "hd": 1
 },
 {
 "vid": "LgoRQSPS-3Y",
 "title": "偽りの理",
 "by": "トゲナシトゲアリ",
+"romaji": [
+"no rhyme nor reason",
+"itsuwarinori"
+],
 "hd": 1
 },
 {
 "vid": "1b5PCCo1YvI",
 "title": "バイマイダーリン",
 "by": "MAISONdes",
+"romaji": [
+"By My Darling",
+"baimaidaarin"
+],
 "hd": 1
 },
 {
 "vid": "AROi9sNCVKs",
 "title": "アイワナムチュー",
 "by": "MAISONdes",
+"romaji": [
+"Love Trap Muchu",
+"aiwanamuchuu"
+],
 "hd": 1
 },
 {
 "vid": "NFMmSOWPj_k",
 "title": "トウキョウ・シャンディ・ランデヴ",
 "by": "MAISONdes",
+"romaji": [
+"Tokyo Shandy Rendez-vous"
+],
 "hd": 1
 },
 {
 "vid": "HpZUkwUvv30",
 "title": "なんもない",
 "by": "MAISONdes",
+"romaji": [
+"Wannabe",
+"nanmonai"
+],
 "hd": 1
 },
 {
 "vid": "G4daqp760VU",
 "title": "なぜ？謎？！ANSWER",
 "by": "Release",
+"romaji": [
+"WHY?MYSTERY?!ANSWER",
+"naze？nazo？!ANSWER"
+],
 "hd": 1
 },
 {
 "vid": "dXhzyLmQ6Vc",
 "title": "キュンってさせて！",
 "by": "Hanon×Kotoha",
+"romaji": [
+"Kyuntesasete!",
+"kyunttesasete!"
+],
 "hd": 1
 },
 {
@@ -2310,23 +3276,39 @@
 "vid": "YVUvF5u0Zsk",
 "title": "トリセツ",
 "by": "西野カナ",
+"romaji": [
+"Torisetsu",
+"torisetsu"
+],
 "hd": 1
 },
 {
 "vid": "NDLsmKPOPyE",
 "title": "キセキ",
-"by": "高橋李依"
+"by": "高橋李依",
+"romaji": [
+"Kiseki",
+"kiseki"
+]
 },
 {
 "vid": "Dk5E7oayqWs",
 "title": "ヤキモチ",
 "by": "高橋優",
+"romaji": [
+"Yakimochi",
+"yakimochi"
+],
 "hd": 1
 },
 {
 "vid": "thgL2etFkTo",
 "title": "いけないボーダーライン",
 "by": "ワルキューレ",
+"romaji": [
+"Ikenai Borderline",
+"ikenaiboodaarain"
+],
 "hd": 1
 },
 {
@@ -2343,12 +3325,20 @@
 "vid": "FR91CB5SBWU",
 "title": "命に嫌われている。",
 "by": "カンザキイオリ（コバソロ cover）",
+"romaji": [
+"Hated by Life",
+"inochinikirawareteiru."
+],
 "hd": 1
 },
 {
 "vid": "W_IkBXSyC_4",
 "title": "願い～あの頃のキミへ～",
 "by": "當山みれい",
+"romaji": [
+"Negai - Ano Koro No Kimie",
+"negai~anogoronokimihe~"
+],
 "hd": 1
 },
 {
@@ -2409,6 +3399,9 @@
 "vid": "f--UUHGg_Mc",
 "title": "Мой мармеладный",
 "by": "Katya Lel",
+"romaji": [
+"Moy marmeladnyy"
+],
 "hd": 1
 },
 {
@@ -2462,18 +3455,28 @@
 "vid": "AHZJh5P15i4",
 "title": "Destiny -太陽の花-",
 "by": "島谷ひとみ",
+"romaji": [
+"Destiny -taiyounohana-"
+],
 "hd": 1
 },
 {
 "vid": "0r399LOfHG8",
 "title": "月光花",
 "by": "Janne Da Arc",
+"romaji": [
+"gekkouhana"
+],
 "hd": 1
 },
 {
 "vid": "eTplxWaAD8o",
 "title": "天天天国地獄国",
 "by": "Aiobahn feat. ななひら & P丸様。",
+"romaji": [
+"Tententengokujigokugoku",
+"tententengokujigokukuni"
+],
 "hd": 1
 },
 {
@@ -2486,18 +3489,30 @@
 "vid": "xtYdo3HteYU",
 "title": "キズナトキセキ",
 "by": "湊あくあ with hololive JP",
+"romaji": [
+"kizuna to kiseki with hololive JP",
+"kizunatokiseki"
+],
 "hd": 1
 },
 {
 "vid": "H-aAoSrm-js",
 "title": "1年2ヶ月20日",
 "by": "BRIGHT",
+"romaji": [
+"Ichinen Nikagetsu Hatsuka",
+"1nen2kegatsu20nichi"
+],
 "hd": 1
 },
 {
 "vid": "bqrI5m7MDnA",
 "title": "ハルウタ",
 "by": "いきものがかり",
+"romaji": [
+"Haruuta",
+"haruuta"
+],
 "hd": 1
 },
 {
@@ -2510,18 +3525,30 @@
 "vid": "CWp2ZDMWn2g",
 "title": "水曜日の約束-another story-",
 "by": "HoneyWorks feat. 成海聖奈",
+"romaji": [
+"Suiyobi no yakusoku another story",
+"suiyoubinoyakusoku-another story-"
+],
 "hd": 1
 },
 {
 "vid": "YWDe5n_EwRw",
 "title": "幸せ。",
 "by": "CHiCO with HoneyWorks",
+"romaji": [
+"Shiawase",
+"shiawase."
+],
 "hd": 1
 },
 {
 "vid": "o1WXFxHXieM",
 "title": "可愛くなりたい",
 "by": "HoneyWorks feat.成海聖奈",
+"romaji": [
+"Kawaikunaritai",
+"kawaikunaritai"
+],
 "hd": 1
 },
 {
@@ -2564,6 +3591,9 @@
 "vid": "yIAsrNc76-Y",
 "title": "Say So (Japanese Version)",
 "by": "Rainych",
+"romaji": [
+"Say So"
+],
 "hd": 1
 },
 {
@@ -2606,6 +3636,11 @@
 "vid": "qXAn7ce7cnA",
 "title": "愛の唄",
 "by": "Myuk",
+"romaji": [
+"Ai no uta",
+"Ainouta",
+"ainouta"
+],
 "hd": 1
 },
 {
@@ -2617,42 +3652,71 @@
 "vid": "XifmeRdJCjo",
 "title": "爆弾魔",
 "by": "ヨルシカ",
+"romaji": [
+"Bomber",
+"bakudanma"
+],
 "hd": 1
 },
 {
 "vid": "qKanI9MZkzY",
 "title": "ビビッド",
 "by": "tayori",
+"romaji": [
+"Vivid",
+"bibiddo"
+],
 "hd": 1
 },
 {
 "vid": "s-pOep1o98Y",
 "title": "過学習",
 "by": "Ado",
+"romaji": [
+"Kagakushu",
+"kagakushuu"
+],
 "hd": 1
 },
 {
 "vid": "wpkgN3Ny_P0",
 "title": "夕凪、某、花惑い",
 "by": "ヨルシカ",
+"romaji": [
+"Evening calm,Somewhere,Fireworks",
+"Evening Calm, Somewhere, Fireworks",
+"yuunagi,bou,hanawakui"
+],
 "hd": 1
 },
 {
 "vid": "Pm3jV_Qeiwc",
 "title": "ばいばいまたあした",
 "by": "ロクデナシ",
+"romaji": [
+"Good-bye, See You Tomorrow",
+"baibaimataashita"
+],
 "hd": 1
 },
 {
 "vid": "Xfi9h83lumU",
 "title": "思想犯",
 "by": "ヨルシカ",
+"romaji": [
+"Thoughtcrime",
+"shisouhan"
+],
 "hd": 1
 },
 {
 "vid": "IcwiVzA-oas",
 "title": "じゃあな",
 "by": "ReoNa",
+"romaji": [
+"Jana",
+"jaana"
+],
 "hd": 1
 },
 {
@@ -2683,6 +3747,10 @@
 "vid": "ylYL2rDyIHc",
 "title": "Lv.1 職業:人間",
 "by": "ReoNa",
+"romaji": [
+"Lv.1 Class: Human",
+"Lv.1 shokugyou:ningen"
+],
 "hd": 1
 },
 {
@@ -2695,6 +3763,10 @@
 "vid": "M5mqLU5VbE4",
 "title": "結々の唄",
 "by": "ReoNa",
+"romaji": [
+"Yuiyuinouta",
+"ketsumusunouta"
+],
 "hd": 1
 },
 {
@@ -2713,12 +3785,19 @@
 "vid": "XWNKHOyaskI",
 "title": "拂曉",
 "by": "HOYO-MiX",
+"romaji": [
+"futsugyou"
+],
 "hd": 1
 },
 {
 "vid": "5wB8AS2dlWY",
 "title": "キミがいれば",
-"by": "伊織"
+"by": "伊織",
+"romaji": [
+"Kimiga Ireba",
+"kimigaireba"
+]
 },
 {
 "vid": "gpCHjSaetds",
@@ -2748,6 +3827,10 @@
 "vid": "6rOy6zi8Rao",
 "title": "夏霞",
 "by": "あたらよ",
+"romaji": [
+"Summer haze",
+"natsugasumi"
+],
 "hd": 1
 },
 {
@@ -2760,6 +3843,9 @@
 "vid": "UFPexxx8zvI",
 "title": "ダブルラリアット",
 "by": "アゴアニキ",
+"romaji": [
+"dabururariatto"
+],
 "hd": 1
 },
 {
@@ -2772,12 +3858,18 @@
 "vid": "rbgLbOssILo",
 "title": "ユキトキ",
 "by": "やなぎなぎ",
+"romaji": [
+"yukitoki"
+],
 "hd": 1
 },
 {
 "vid": "OqpVlp-efzM",
 "title": "春擬き",
 "by": "やなぎなぎ",
+"romaji": [
+"harugiki"
+],
 "hd": 1
 },
 {
@@ -2790,6 +3882,10 @@
 "vid": "iBt9yhgho6Y",
 "title": "星とボクらと",
 "by": "Lyn",
+"romaji": [
+"Hoshi To Bokura To",
+"hoshitobokurato"
+],
 "hd": 1
 },
 {
@@ -2808,6 +3904,9 @@
 "vid": "MDcfP97NVpY",
 "title": "Alice in 冷凍庫",
 "by": "Orangestar（ウォルピスカーター cover）",
+"romaji": [
+"Alice in reitouko"
+],
 "hd": 1
 },
 {
@@ -2820,12 +3919,19 @@
 "vid": "xsBQtngzcSs",
 "title": "螺旋",
 "by": "9Lana",
+"romaji": [
+"RASEN",
+"rasen"
+],
 "hd": 1
 },
 {
 "vid": "5UAeVyBuxnA",
 "title": "足跡 - Brave the unknown -",
 "by": "9Lana",
+"romaji": [
+"sokuseki - Brave the unknown -"
+],
 "hd": 1
 },
 {
@@ -2838,6 +3944,10 @@
 "vid": "XPLkkdMFmco",
 "title": "プロポーズ",
 "by": "9Lana（cover）",
+"romaji": [
+"Propose",
+"puropoozu"
+],
 "hd": 1
 },
 {
@@ -2856,48 +3966,77 @@
 "vid": "yFPmQsDOe40",
 "title": "雨に唄えば",
 "by": "ReoNa",
+"romaji": [
+"ameniutaeba"
+],
 "hd": 1
 },
 {
 "vid": "KCD7Hh47sfE",
 "title": "一二三",
 "by": "Penthouse",
+"romaji": [
+"One Two Three",
+"hifumi"
+],
 "hd": 1
 },
 {
 "vid": "llXJ_RWyVZE",
 "title": "…恋に落ちたら",
 "by": "Penthouse",
+"romaji": [
+"Could I Be Yours?",
+"…koiniochitara"
+],
 "hd": 1
 },
 {
 "vid": "iJRoBZKqHwk",
 "title": "夏に願いを",
 "by": "Penthouse",
+"romaji": [
+"Wish upon the Summer",
+"natsuninegaiwo"
+],
 "hd": 1
 },
 {
 "vid": "S3VFqMnWTSo",
 "title": "流星群",
 "by": "Penthouse",
+"romaji": [
+"Ryuuseigun",
+"ryuuseigun"
+],
 "hd": 1
 },
 {
 "vid": "5gWpm6f4gHs",
 "title": "永保青春",
 "by": "Penthouse",
+"romaji": [
+"eihouseishun"
+],
 "hd": 1
 },
 {
 "vid": "kjwVtuFn1DM",
 "title": "Slow & Easy！",
 "by": "Penthouse",
+"romaji": [
+"Slow & Easy!"
+],
 "hd": 1
 },
 {
 "vid": "eMv2Fk2ABTk",
 "title": "冒険の書",
 "by": "*Luna",
+"romaji": [
+"Adventure Log",
+"boukennokaki"
+],
 "hd": 1
 },
 {
@@ -2910,6 +4049,10 @@
 "vid": "tRS9u2YlqdM",
 "title": "愛は衝動",
 "by": "夢限大みゅーたいぷ",
+"romaji": [
+"Love is Energy",
+"aihashoudou"
+],
 "hd": 1
 },
 {
@@ -2922,12 +4065,20 @@
 "vid": "c_mVwBCLBCE",
 "title": "水平線",
 "by": "back number",
+"romaji": [
+"Suiheisen",
+"suiheisen"
+],
 "hd": 1
 },
 {
 "vid": "Vyuer2ovBY8",
 "title": "透明夜",
 "by": "Kotoha",
+"romaji": [
+"Toumeiya",
+"toumeiyoru"
+],
 "hd": 1
 },
 {
@@ -2940,12 +4091,20 @@
 "vid": "GRZnz3vwGwE",
 "title": "天ノ弱",
 "by": "164（Akie Piano cover）",
+"romaji": [
+"Amanojaku",
+"tennojaku"
+],
 "hd": 1
 },
 {
 "vid": "R0b-kJSwUxY",
 "title": "風の名前",
 "by": "MIMI feat.ヰ世界情緒",
+"romaji": [
+"Name of the Wind",
+"kazenonamae"
+],
 "hd": 1
 },
 {
@@ -2958,54 +4117,89 @@
 "vid": "GGQsVQqFkl0",
 "title": "キライのちスキ！",
 "by": "ano",
+"romaji": [
+"kirainochisuki!"
+],
 "hd": 1
 },
 {
 "vid": "RwRDJkriXU4",
 "title": "ウォーアイニー",
 "by": "水曜日のカンパネラ",
+"romaji": [
+"Woh I Nee",
+"uooainii"
+],
 "hd": 1
 },
 {
 "vid": "wE0N7NcpzQ4",
 "title": "ハニージェットコースター",
 "by": "なすお☆",
+"romaji": [
+"Honey Jet Coaster",
+"haniijiettokoosutaa"
+],
 "hd": 1
 },
 {
 "vid": "P6ZLs39MBlk",
 "title": "永遠の銀",
 "by": "大神ミオ（cover）",
+"romaji": [
+"Eien no Gin",
+"eiennogin"
+],
 "hd": 1
 },
 {
 "vid": "C-7TIDIKc98",
 "title": "ボルテッカー",
 "by": "DECO*27",
+"romaji": [
+"Volt Tackle",
+"borutekkaa"
+],
 "hd": 1
 },
 {
 "vid": "wRroEVXmXW4",
 "title": "大好き♡ずっと永遠に♡",
 "by": "Rentaro Family",
+"romaji": [
+"Daisuki Zutto Eien ni",
+"daisuki♡zuttoeienni♡"
+],
 "hd": 1
 },
 {
 "vid": "AuRNbKRVV-Y",
 "title": "つよがるガール",
 "by": "ぼっちぼろまる feat. もっさ",
+"romaji": [
+"TSUYOGARU GIRL",
+"tsuyogarugaaru"
+],
 "hd": 1
 },
 {
 "vid": "y0z69ZYiXkU",
 "title": "アイがあるようでないようである",
 "by": "ナナヲアカリ",
+"romaji": [
+"Aigaaruyoudenaiyoudearu",
+"aigaaruyoudenaiyoudearu"
+],
 "hd": 1
 },
 {
 "vid": "5_WRbdJlxNQ",
 "title": "深淵",
 "by": "ヰ世界情緒",
+"romaji": [
+"Shinen",
+"shin'en"
+],
 "hd": 1
 },
 {
@@ -3024,6 +4218,10 @@
 "vid": "m4UuJWVt4Zc",
 "title": "ラストダンスあなたと",
 "by": "MISIA",
+"romaji": [
+"THE LAST DANCE WITH YOU",
+"rasutodansuanatato"
+],
 "hd": 1
 },
 {
@@ -3036,48 +4234,79 @@
 "vid": "CFZKYvBVTmQ",
 "title": "ハレの日に",
 "by": "汐れいら",
+"romaji": [
+"Harenohini",
+"harenonichini"
+],
 "hd": 1
 },
 {
 "vid": "xohFzfeeOiw",
 "title": "戀愛邱比特",
 "by": "Penthouse",
+"romaji": [
+"ren'aikyuuhitoku"
+],
 "hd": 1
 },
 {
 "vid": "nMPQoiZoN2U",
 "title": "レプリカント",
 "by": "ヨルシカ",
+"romaji": [
+"Replicant",
+"repurikanto"
+],
 "hd": 1
 },
 {
 "vid": "HtwalwReKY0",
 "title": "ライラ",
 "by": "esoragoto",
+"romaji": [
+"Lyra",
+"raira"
+],
 "hd": 1
 },
 {
 "vid": "ufLKDNlLrAQ",
 "title": "リテラチュア",
 "by": "上田麗奈",
+"romaji": [
+"Literature",
+"riterachua"
+],
 "hd": 1
 },
 {
 "vid": "8QUlf_JHHKU",
 "title": "ふかいです！",
 "by": "理芽",
+"romaji": [
+"Love Me, Own Me",
+"fukaidesu!"
+],
 "hd": 1
 },
 {
 "vid": "wyz1uyeRvBg",
 "title": "茜",
 "by": "ヨルシカ",
+"romaji": [
+"Madder",
+"akane"
+],
 "hd": 1
 },
 {
 "vid": "g-rL4skq4K4",
 "title": "星を巡る",
 "by": "ロクデナシ",
+"romaji": [
+"Circling the Stars",
+"hoshiwomeguru"
+],
 "hd": 1
 },
 {
@@ -3090,12 +4319,20 @@
 "vid": "Uq0-EtbI-tM",
 "title": "永久のキズナ",
 "by": "Daisy×Daisy feat. Another Infinity",
+"romaji": [
+"Towa No Kizuna",
+"eikyuunokizuna"
+],
 "hd": 1
 },
 {
 "vid": "D0HHqfZSdVs",
 "title": "全方向美少女",
 "by": "乃紫（ダズビー cover）",
+"romaji": [
+"Any Angle",
+"zenhoukoubishoujo"
+],
 "hd": 1
 },
 {
@@ -3108,12 +4345,20 @@
 "vid": "ohbUADmg1oo",
 "title": "スロウリー",
 "by": "明透",
+"romaji": [
+"Slowly",
+"surourii"
+],
 "hd": 1
 },
 {
 "vid": "UJeY2LvF7Vw",
 "title": "食虫植物",
 "by": "理芽",
+"romaji": [
+"Carnivorous Plant",
+"shokuchuushokubutsu"
+],
 "hd": 1
 },
 {
@@ -3126,6 +4371,10 @@
 "vid": "1iZC69TAcfc",
 "title": "シカ色デイズ",
 "by": "シカ部",
+"romaji": [
+"Shikairo Days",
+"shikairodeizu"
+],
 "hd": 1
 },
 {
@@ -3138,12 +4387,20 @@
 "vid": "aRiVUVNUhIs",
 "title": "なんもねえ",
 "by": "忘れらんねえよ",
+"romaji": [
+"Nannmonee",
+"nanmonee"
+],
 "hd": 1
 },
 {
 "vid": "VFu94eX2bYA",
 "title": "青春謳歌",
-"by": "幾田りら feat. ano"
+"by": "幾田りら feat. ano",
+"romaji": [
+"Seishun Ohka feat.ano",
+"seishunouka"
+]
 },
 {
 "vid": "T3IIkEseE-U",
@@ -3155,30 +4412,48 @@
 "vid": "0oMT_6Zu4a4",
 "title": "ねぇねぇねぇ。",
 "by": "紫咲シオン＆湊あくあ（cover）",
+"romaji": [
+"Nee Nee Nee.",
+"neeneenee."
+],
 "hd": 1
 },
 {
 "vid": "DFGJ8PhjrlM",
 "title": "魔法少女とチョコレゐト",
 "by": "星川サラ＆紫咲シオン（cover）",
+"romaji": [
+"Magical Girl and Chocolate",
+"mahoushoujotochokoreito"
+],
 "hd": 1
 },
 {
 "vid": "ZTPvPApGN8w",
 "title": "無中生有",
 "by": "HOYO-MiX",
+"romaji": [
+"muchuushouu"
+],
 "hd": 1
 },
 {
 "vid": "0q6c0AKDKU4",
 "title": "ミカヅキ",
 "by": "さユり",
+"romaji": [
+"Mikazuki",
+"mikazuki"
+],
 "hd": 1
 },
 {
 "vid": "kKOkybfh9bE",
 "title": "平行線",
 "by": "さユり",
+"romaji": [
+"heikousen"
+],
 "hd": 1
 },
 {
@@ -3191,36 +4466,60 @@
 "vid": "SR89b0qqRAg",
 "title": "最高到達点",
 "by": "SEKAI NO OWARI",
+"romaji": [
+"The Peak",
+"saikoutoutatsuten"
+],
 "hd": 1
 },
 {
 "vid": "oi8ArKYLwBY",
 "title": "かくれんぼ",
 "by": "AliA",
+"romaji": [
+"Hide-And-Seek",
+"kakurenbo"
+],
 "hd": 1
 },
 {
 "vid": "RCaTLn4qoz4",
 "title": "クスシキ",
 "by": "Mrs. GREEN APPLE",
+"romaji": [
+"KUSUSHIKI",
+"kusushiki"
+],
 "hd": 1
 },
 {
 "vid": "Bv1meSYlrqE",
 "title": "ユリイカ",
 "by": "ロクデナシ",
+"romaji": [
+"Eureka",
+"yuriika"
+],
 "hd": 1
 },
 {
 "vid": "nvQN56D8RYo",
 "title": "すないぱー。",
 "by": "『ユイカ』",
+"romaji": [
+"Sniper",
+"sunaipaa."
+],
 "hd": 1
 },
 {
 "vid": "Kk-uRP2XZw4",
 "title": "ハロ",
 "by": "yama × ぼっちぼろまる",
+"romaji": [
+"halo",
+"haro"
+],
 "hd": 1
 },
 {
@@ -3233,6 +4532,10 @@
 "vid": "yhJ1yAqATmQ",
 "title": "リスポーン!!",
 "by": "角巻わため",
+"romaji": [
+"Respawn",
+"risupoon!!"
+],
 "hd": 1
 },
 {
@@ -3245,24 +4548,40 @@
 "vid": "6OC92oxs4gA",
 "title": "残機",
 "by": "ずっと真夜中でいいのに。",
+"romaji": [
+"Time Left",
+"zanki"
+],
 "hd": 1
 },
 {
 "vid": "o4OsvOqHnZM",
 "title": "ムリムリ進化論",
 "by": "ナナヲアカリ",
+"romaji": [
+"MURI MURI EVOLUTION",
+"murimurishinkaron"
+],
 "hd": 1
 },
 {
 "vid": "1a3b7ZpUcn4",
 "title": "夢幻",
 "by": "MY FIRST STORY × HYDE",
+"romaji": [
+"MUGEN",
+"mugen"
+],
 "hd": 1
 },
 {
 "vid": "Fb8_WIKm5-g",
 "title": "会いたくて 会いたくて",
 "by": "西野カナ",
+"romaji": [
+"Aitakute Aitakute",
+"aitakute aitakute"
+],
 "hd": 1
 },
 {
@@ -3275,6 +4594,9 @@
 "vid": "0QfHwL3kFf4",
 "title": "ステレオタイプヒロイック",
 "by": "NELKE",
+"romaji": [
+"sutereotaipuhiroikku"
+],
 "hd": 1
 },
 {
