@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>夜音 Yorune｜ヨルシカ・ReoNa・MIMI・初音ミク 猜歌</title>
-<meta name="description" content="聽 0.1 秒的片段，猜出是哪首歌：ヨルシカ、ReoNa、初音ミク。">
+<meta name="description" content="聽 0.1 秒的片段，猜出是哪首歌：ヨルシカ、ReoNa、MIMI、初音ミク；也可以看 YouTube 封面猜歌。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314203a'/%3E%3Cpath d='M40 14a17 17 0 1 0 10 30 14 14 0 1 1-10-30z' fill='%23f1dea0'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -28,20 +28,28 @@
 
 <div class="layout">
 <nav id="side" class="side" aria-label="選擇歌手">
-  <p class="side-title">選擇歌手</p>
-  <ul id="artistMenu" class="artist-menu"></ul>
-  <p class="side-note">在這裡切換這一輪要猜誰的歌。</p>
+  <p class="side-title">玩法</p>
+  <ul id="modeMenu" class="artist-menu">
+    <li><button type="button" data-m="song" class="on"><span class="dot" style="--c:#8ec5e6"></span>聽歌猜歌名</button></li>
+    <li><button type="button" data-m="cover"><span class="dot" style="--c:#f1dea0"></span>猜封面<small id="coverCount"></small></button></li>
+  </ul>
+  <div id="artistBlock">
+    <p class="side-title">選擇歌手</p>
+    <ul id="artistMenu" class="artist-menu"></ul>
+    <p class="side-note">在這裡切換這一輪要猜誰的歌。</p>
+  </div>
+  <p id="coverNote" class="side-note" hidden>猜封面用的是 YouTube 歌單「啊我就不想聽中文歌咩」的影片縮圖。</p>
 </nav>
 <div id="scrim" class="scrim" hidden></div>
 
 <main>
   <!-- 設定 -->
   <section id="setup" class="screen">
-    <h1>聽一小段，猜是哪首歌</h1>
-    <p class="lead">每首歌從 <b>0.1 秒</b> 開始播放，聽不出來可以慢慢加長，最長到 30 秒。每首只能猜一次，猜錯或跳過就換下一首。</p>
+    <h1 id="setupTitle">聽一小段，猜是哪首歌</h1>
+    <p id="setupLead" class="lead">每首歌從 <b>0.1 秒</b> 開始播放，聽不出來可以慢慢加長，最長到 30 秒。每首只能猜一次，猜錯或跳過就換下一首。</p>
 
     <div class="card">
-      <p class="now-artist">目前歌手：<b id="artistNow">ヨルシカ</b><button id="changeArtist" class="link-btn" type="button">更換</button></p>
+      <p id="nowArtistLine" class="now-artist">目前歌手：<b id="artistNow">ヨルシカ</b><button id="changeArtist" class="link-btn" type="button">更換</button></p>
       <label class="field-label">這一輪要幾首？</label>
       <div class="chips" id="countChips">
         <button type="button" data-n="5">5</button>
@@ -56,7 +64,7 @@
       </div>
       <button id="startBtn" class="primary big" type="button" disabled>載入中…</button>
     </div>
-    <p class="note">音樂是 Apple 官方的 30 秒試聽，玩的時候需要網路，建議戴耳機。</p>
+    <p id="setupNote" class="note">音樂是 Apple 官方的 30 秒試聽，玩的時候需要網路，建議戴耳機。</p>
   </section>
 
   <!-- 遊戲 -->
@@ -67,6 +75,7 @@
         <svg class="ic-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/></svg>
         <span class="spinner"></span>
       </button>
+      <div id="coverBox" class="cover-box" hidden><img id="coverImg" alt="猜猜這是哪首歌的封面"></div>
       <p id="clipLabel" class="clip-label">片段 0.1 秒</p>
     </div>
 
@@ -115,7 +124,7 @@
 </main>
 </div>
 
-<footer class="foot">非官方粉絲作品。試聽音源與封面來自 Apple Music／iTunes。</footer>
+<footer class="foot">非官方粉絲作品。試聽音源與封面來自 Apple Music／iTunes；猜封面的圖片是 YouTube 影片縮圖。</footer>
 
 <script src="app.js"></script>
 </body>

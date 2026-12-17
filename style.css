@@ -217,3 +217,17 @@ h1 { font-size: 1.35rem; margin: 18px 0 8px; font-weight: 700; }
 
 .tag { display: inline-block; }
 .song-title .tag { font-size: .72rem; font-weight: 400; color: var(--dim); margin-left: 8px; }
+
+/* ---------- 猜封面 ---------- */
+#artistBlock { margin-top: 18px; }
+#modeMenu + #coverNote { margin-top: 14px; }
+.cover-box {
+  width: min(100%, 520px); aspect-ratio: 16 / 9; overflow: hidden; border-radius: 14px;
+  background: #0a1222; border: 1px solid var(--line); box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+.cover-box img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  transition: transform .45s ease; user-select: none; -webkit-user-drag: none;
+}
+body.cover-mode .play { display: none; }
+body.cover-mode .clip-label { margin-top: 12px; }

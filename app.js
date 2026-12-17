@@ -2,6 +2,9 @@
 
 // 片段長度（秒）：從 0.1 秒一步步加長到 30 秒
 const STEPS = [0.1, 0.5, 1, 2, 4, 8, 15, 30];
+// 猜封面：放大倍率，從很近看一小塊，一步步拉遠到整張
+const ZOOMS = [5, 3.5, 2.5, 1.8, 1.3, 1];
+const S = () => (mode === "cover" ? ZOOMS : STEPS);
 
 const $ = (id) => document.getElementById(id);
 const el = {
@@ -15,7 +18,13 @@ const el = {
   revMeta: $("revMeta"), revGuess: $("revGuess"), fullBtn: $("fullBtn"), nextBtn: $("nextBtn"),
   scoreNum: $("scoreNum"), scoreDen: $("scoreDen"), scoreLine: $("scoreLine"),
   history: $("history"), againBtn: $("againBtn"),
+  modeMenu: $("modeMenu"), artistBlock: $("artistBlock"), coverNote: $("coverNote"), coverCount: $("coverCount"),
+  coverBox: $("coverBox"), coverImg: $("coverImg"), setupTitle: $("setupTitle"), setupLead: $("setupLead"),
+  setupNote: $("setupNote"), nowArtistLine: $("nowArtistLine"),
 };
+let mode = "song";   // song = 聽歌猜歌名；cover = 猜封面
+let COVERS = [];     // 猜封面用的影片
+let focus = [50, 50];
 
 let SONGS = [];      // 全部歌
 let POOL = [];       // 目前選的歌手的歌（也是歌名清單）
@@ -52,6 +61,58 @@ fetch("songs.json", { cache: "no-cache" })
   .catch(() => {
     el.startBtn.textContent = "歌單載入失敗，請重新整理";
   });
+fetch("covers.json", { cache: "no-cache" })
+  .then((r) => r.json())
+  .then((data) => {
+    COVERS = data.covers.map((c) => ({
+      title: c.title, by: c.by, key: norm(c.title), id: "yt:" + c.vid,
+      img: `https://i.ytimg.com/vi/${c.vid}/${c.hd ? "maxresdefault" : "sddefault"}.jpg`,
+      art: `https://i.ytimg.com/vi/${c.vid}/mqdefault.jpg`,
+      link: `https://www.youtube.com/watch?v=${c.vid}`,
+    }));
+    el.coverCount.textContent = COVERS.length;
+  })
+  .catch(() => {});
+
+/* ---------- 玩法切換 ---------- */
+const TEXT = {
+  song: {
+    title: "聽一小段，猜是哪首歌",
+    lead: "每首歌從 <b>0.1 秒</b> 開始播放，聽不出來可以慢慢加長，最長到 30 秒。每首只能猜一次，猜錯或跳過就換下一首。",
+    note: "音樂是 Apple 官方的 30 秒試聽，玩的時候需要網路，建議戴耳機。",
+  },
+  cover: {
+    title: "看一小塊封面，猜是哪首歌",
+    lead: "每張 YouTube 封面一開始放大 <b>5 倍</b>只看一小塊，看不出來可以慢慢拉遠，最後看到整張。每首只能猜一次，猜錯或跳過就換下一首。",
+    note: "封面是 YouTube 歌單「啊我就不想聽中文歌咩」的影片縮圖，有些縮圖上會直接寫歌名。",
+  },
+};
+function setMode(m) {
+  mode = m;
+  document.body.classList.toggle("cover-mode", m === "cover");
+  el.modeMenu.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.m === m));
+  el.artistBlock.hidden = m === "cover";
+  el.coverNote.hidden = m !== "cover";
+  el.nowArtistLine.hidden = m === "cover";
+  el.coverBox.hidden = m !== "cover";
+  el.setupTitle.textContent = TEXT[m].title;
+  el.setupLead.innerHTML = TEXT[m].lead;
+  el.setupNote.textContent = TEXT[m].note;
+  el.input.placeholder = m === "cover" ? "輸入歌名搜尋（YouTube 歌單裡的歌）…" : "輸入歌名搜尋…";
+  if (m === "cover") setPool(COVERS, "部"); else setArtist(artist);
+}
+el.modeMenu.addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  closeMenu();
+  if (b.dataset.m === mode && el.game.hidden) return;
+  if (b.dataset.m === "cover" && !COVERS.length) { alert("封面清單還在載入或載入失敗，請稍後再試。"); return; }
+  const inRound = !el.game.hidden && results.length < round.length;
+  if (inRound && !confirm("要放棄這一輪，換成其他玩法嗎？")) return;
+  stop();
+  setMode(b.dataset.m);
+  show("setup");
+});
 
 /* ---------- 設定畫面 ---------- */
 const DOT = { yorushika: "#8ec5e6", reona: "#e6a3b8", miku: "#7fd6c8", mimi: "#c9b6ef", all: "#f1dea0" };
@@ -66,9 +127,12 @@ function setArtist(a) {
   artist = a;
   el.artistMenu.querySelectorAll("button").forEach((c) => c.classList.toggle("on", c.dataset.a === a));
   el.artistNow.textContent = a === "all" ? "全部混合" : ARTIST_NAME[a];
-  POOL = a === "all" ? SONGS : SONGS.filter((s) => s.artist === a);
+  setPool(a === "all" ? SONGS : SONGS.filter((s) => s.artist === a), "首");
+}
+function setPool(list, unit) {
+  POOL = list;
   el.countInput.max = POOL.length;
-  el.poolInfo.textContent = `（共 ${POOL.length} 首可選）`;
+  el.poolInfo.textContent = `（共 ${POOL.length} ${unit}可選）`;
   const allChip = el.chips.querySelector('[data-n="all"]');
   if (allChip.classList.contains("on") || +el.countInput.value > POOL.length) el.countInput.value = POOL.length;
 }
@@ -76,11 +140,12 @@ el.artistMenu.addEventListener("click", (e) => {
   const b = e.target.closest("button");
   if (!b || !SONGS.length) return;
   closeMenu();
-  if (b.dataset.a === artist && el.game.hidden) return;
+  if (b.dataset.a === artist && mode === "song" && el.game.hidden) return;
   const inRound = !el.game.hidden && results.length < round.length;
   if (inRound && !confirm("要放棄這一輪，換成其他歌手嗎？")) return;
   stop();
-  setArtist(b.dataset.a);
+  artist = b.dataset.a;
+  setMode("song");
   show("setup");
 });
 function openMenu() { el.side.classList.add("open"); el.scrim.hidden = false; el.menuBtn.setAttribute("aria-expanded", "true"); }
@@ -131,10 +196,10 @@ function startRound() {
 /* ---------- 片段長度進度條 ---------- */
 function buildBar() {
   el.bar.innerHTML = "";
-  segFills = STEPS.map((s) => {
+  segFills = S().map((s) => {
     const seg = document.createElement("div");
     seg.className = "seg";
-    seg.innerHTML = `<div class="seg-track"><div class="seg-fill"></div></div><span class="seg-lab">${s < 1 ? s : s + ""}s</span>`;
+    seg.innerHTML = `<div class="seg-track"><div class="seg-fill"></div></div><span class="seg-lab">${mode === "cover" ? (s === 1 ? "全圖" : s + "×") : s + "s"}</span>`;
     el.bar.appendChild(seg);
     return seg;
   });
@@ -146,17 +211,30 @@ function paintBar(t = -1) {
     const start = i === 0 ? 0 : STEPS[i - 1];
     const end = STEPS[i];
     let f = 0;
-    if (t >= 0) f = Math.max(0, Math.min(1, (t - start) / (end - start)));
+    if (mode === "cover") f = i <= step ? 1 : 0;
+    else if (t >= 0) f = Math.max(0, Math.min(1, (t - start) / (end - start)));
     seg.firstChild.firstChild.style.width = f * 100 + "%";
   });
 }
 function fmt(s) { return s < 1 ? s.toFixed(1) : String(s); }
+function zoomText(z) { return z === 1 ? "整張" : `放大 ${z} 倍`; }
+function stepText(i) { return mode === "cover" ? zoomText(ZOOMS[i]) : `${fmt(STEPS[i])} 秒`; }
 function updateClipUI() {
-  el.clipLabel.innerHTML = `片段 <b>${fmt(STEPS[step])}</b> 秒`;
-  const last = step >= STEPS.length - 1;
+  const last = step >= S().length - 1;
   el.extendBtn.disabled = last || answered;
-  el.extendBtn.textContent = last ? "已是最長 30 秒" : `＋ 加長到 ${fmt(STEPS[step + 1])} 秒`;
+  if (mode === "cover") {
+    el.clipLabel.innerHTML = ZOOMS[step] === 1 ? "看到<b>整張</b>封面" : `放大 <b>${ZOOMS[step]}</b> 倍`;
+    el.extendBtn.textContent = last ? "已經是整張" : ZOOMS[step + 1] === 1 ? "－ 看整張" : `－ 拉遠一點（${ZOOMS[step + 1]} 倍）`;
+    applyZoom(ZOOMS[step]);
+  } else {
+    el.clipLabel.innerHTML = `片段 <b>${fmt(STEPS[step])}</b> 秒`;
+    el.extendBtn.textContent = last ? "已是最長 30 秒" : `＋ 加長到 ${fmt(STEPS[step + 1])} 秒`;
+  }
   paintBar();
+}
+function applyZoom(z) {
+  el.coverImg.style.transformOrigin = `${focus[0]}% ${focus[1]}%`;
+  el.coverImg.style.transform = `scale(${z})`;
 }
 
 /* ---------- 每一首 ---------- */
@@ -174,6 +252,18 @@ function loadSong() {
   el.msg.textContent = "";
   el.extendBtn.hidden = false;
   closeSuggest();
+  if (mode === "cover") {
+    focus = [15 + Math.random() * 70, 15 + Math.random() * 70];
+    el.coverImg.style.transition = "none";
+    el.coverImg.src = song.img;
+    buildBar();
+    updateClipUI();
+    void el.coverImg.offsetWidth;
+    el.coverImg.style.transition = "";
+    if (round[idx + 1]) new Image().src = round[idx + 1].img; // 先載下一張
+    el.counter.textContent = `第 ${idx + 1} / ${round.length} 部`;
+    return;
+  }
   buildBar();
   updateClipUI();
 
@@ -230,10 +320,10 @@ el.playBtn.addEventListener("click", () => {
 });
 
 el.extendBtn.addEventListener("click", () => {
-  if (step < STEPS.length - 1) {
+  if (step < S().length - 1) {
     step++;
     updateClipUI();
-    play(STEPS[step]);
+    if (mode === "song") play(STEPS[step]);
   }
 });
 
@@ -252,10 +342,11 @@ function openSuggest() {
   sugItems = starts.concat(has).slice(0, 12);
   sugAct = sugItems.length ? 0 : -1;
   el.suggest.innerHTML = sugItems.length
-    ? sugItems.map((s, i) => `<li role="option" data-i="${i}"${i === sugAct ? ' class="act"' : ""}>${esc(s.title)}${artist === "all" ? `<small>${esc(ARTIST_NAME[s.artist])}</small>` : ""}</li>`).join("")
+    ? sugItems.map((s, i) => `<li role="option" data-i="${i}"${i === sugAct ? ' class="act"' : ""}>${esc(s.title)}${tagOf(s) ? `<small>${esc(tagOf(s))}</small>` : ""}</li>`).join("")
     : `<li class="none" aria-disabled="true">找不到符合的歌名</li>`;
   el.suggest.hidden = false;
 }
+function tagOf(s) { return mode === "cover" ? s.by : artist === "all" ? ARTIST_NAME[s.artist] : ""; }
 function closeSuggest() { el.suggest.hidden = true; sugItems = []; sugAct = -1; }
 function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
 function pick(i) {
@@ -298,7 +389,7 @@ el.form.addEventListener("submit", (e) => {
     : POOL.find((s) => s.id === round[idx].id && s.key === q) || POOL.find((s) => s.key === q);
   if (!match) { el.msg.textContent = "清單裡沒有這首，請從建議清單選一首。"; openSuggest(); return; }
   const correct = match.key === round[idx].key; // 同名歌（不同歌手的同一首）都算對
-  finish(correct ? "ok" : "bad", match.title + (artist === "all" ? `（${ARTIST_NAME[match.artist]}）` : ""));
+  finish(correct ? "ok" : "bad", match.title + (tagOf(match) ? `（${tagOf(match)}）` : ""));
 });
 el.skipBtn.addEventListener("click", () => {
   if (answered) return;
@@ -326,11 +417,20 @@ function finish(status, guess) {
   el.verdict.textContent = v[0];
   el.verdict.className = "verdict " + v[1];
   el.revArt.src = song.art;
-  el.revTitle.innerHTML = `${esc(song.title)}<span class="tag">${esc(ARTIST_NAME[song.artist] || "")}</span>`;
-  el.revMeta.innerHTML = `${esc(song.album)}${song.year ? "・" + song.year : ""}${song.link ? `・<a href="${esc(song.link)}" target="_blank" rel="noopener">Apple Music</a>` : ""}`;
-  el.revGuess.textContent = status === "bad" ? `你猜：${guess}` : status === "ok" ? `聽了 ${fmt(STEPS[step])} 秒就猜到` : "";
-  el.fullBtn.hidden = status === "error";
-  el.nextBtn.textContent = idx === round.length - 1 ? "看結果" : "下一首";
+  if (mode === "cover") {
+    applyZoom(1);
+    el.revTitle.innerHTML = `${esc(song.title)}<span class="tag">${esc(song.by)}</span>`;
+    el.revMeta.innerHTML = `<a href="${esc(song.link)}" target="_blank" rel="noopener">在 YouTube 看這部影片</a>`;
+    el.revGuess.textContent = status === "bad" ? `你猜：${guess}` : status === "ok" ? `${zoomText(ZOOMS[step])}就猜到` : "";
+    el.fullBtn.hidden = true;
+  } else {
+    el.revTitle.innerHTML = `${esc(song.title)}<span class="tag">${esc(ARTIST_NAME[song.artist] || "")}</span>`;
+    el.revMeta.innerHTML = `${esc(song.album)}${song.year ? "・" + song.year : ""}${song.link ? `・<a href="${esc(song.link)}" target="_blank" rel="noopener">Apple Music</a>` : ""}`;
+    el.revGuess.textContent = status === "bad" ? `你猜：${guess}` : status === "ok" ? `聽了 ${fmt(STEPS[step])} 秒就猜到` : "";
+    el.fullBtn.hidden = status === "error";
+  }
+  const unit = mode === "cover" ? "部" : "首";
+  el.nextBtn.textContent = idx === round.length - 1 ? "看結果" : `下一${unit}`;
   el.reveal.hidden = false;
   el.nextBtn.focus();
 }
@@ -358,8 +458,8 @@ function showResult() {
     const mark = r.status === "ok" ? '<span class="mark ok">○</span>'
       : r.status === "bad" ? '<span class="mark bad">×</span>'
       : '<span class="mark">－</span>';
-    const sub = r.status === "bad" ? `猜：${esc(r.guess)}` : r.status === "skip" ? "跳過" : r.status === "error" ? "載入失敗" : esc(r.song.album);
-    const len = r.status === "ok" ? `${fmt(STEPS[r.step])}s` : "";
+    const sub = r.status === "bad" ? `猜：${esc(r.guess)}` : r.status === "skip" ? "跳過" : r.status === "error" ? "載入失敗" : esc(r.song.by || r.song.album);
+    const len = r.status === "ok" ? (mode === "cover" ? (ZOOMS[r.step] === 1 ? "整張" : ZOOMS[r.step] + "×") : `${fmt(STEPS[r.step])}s`) : "";
     return `<li>${mark}<img src="${esc(r.song.art)}" alt="" loading="lazy"><span class="t">${esc(r.song.title)}<small>${sub}</small></span><span class="len">${len}</span></li>`;
   }).join("");
   show("result");

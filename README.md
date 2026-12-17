@@ -17,3 +17,7 @@ python build_songs.py
 初音ミク 這組是從一份 YouTube 歌單挑出來的，逐首寫在 `miku_list.json`（指定用哪個版本）；iTunes 沒有 ミク 原版的歌改用翻唱版（例如 メルト、ブラック★ロックシューター、命に嫌われている。）。
 
 非官方粉絲作品。
+
+## 猜封面
+
+左邊「玩法」選「猜封面」：看 YouTube 歌單「啊我就不想聽中文歌咩」的影片縮圖猜歌名。一開始放大 5 倍只看一小塊，可以一步步拉遠到整張。歌名對照手動整理在 `cover_list.txt`（影片 ID|歌名|演唱者），改完執行 `python build_covers.py` 產生 `covers.json`。
