@@ -146,8 +146,8 @@ document.querySelectorAll("[data-n]").forEach((b) => (b.onclick = () => {
   document.querySelectorAll("[data-n]").forEach((x) => x.classList.toggle("on", x === b)); n = +b.dataset.n;
 }));
 const DIFF_NOTE = {
-  normal: "普通：四個選項是這首歌裡不同的四句。",
-  hard: "困難：四個選項幾乎一樣，只有一句完全正確；其他句少了拗音（ゃゅょっ）或多了一個字。",
+  normal: "普通：五個選項都是這首歌裡的句子，只有一句是接下來唱的。",
+  hard: "困難：五個選項幾乎一樣，只有一句完全正確；其他句少了拗音（ゃゅょっ）或多了一個字。",
 };
 function setDiff(d) {
   diff = d; localStorage.setItem("lyric-diff", d);
@@ -198,7 +198,7 @@ const OPS = {
 function nearMisses(ans) {
   const out = new Set();
   const names = Object.keys(OPS);
-  for (let t = 0; t < 300 && out.size < 3; t++) {
+  for (let t = 0; t < 300 && out.size < 4; t++) {
     const v = OPS[names[t % names.length]](ans);
     if (v && v !== ans && v.trim()) out.add(v);
   }
@@ -228,8 +228,9 @@ function load() {
   $("counter").textContent = `第 ${idx + 1} / ${round.length} 題`;
   $("barStop").style.left = `${(q.stop / 30) * 100}%`;
   $("prompt").hidden = false;
-  let opts = diff === "hard" ? nearMisses(q.answer) : q.wrong.slice(0, 3);
-  if (opts.length < 3) opts = opts.concat(q.wrong.filter((w) => !opts.includes(w))).slice(0, 3);
+  const wrong = shuffle([...q.wrong]);
+  let opts = diff === "hard" ? nearMisses(q.answer) : wrong.slice(0, 4);
+  if (opts.length < 4) opts = opts.concat(wrong.filter((w) => !opts.includes(w))).slice(0, 4);
   opts = shuffle([q.answer, ...opts]);
   $("opts").innerHTML = opts.map((t, i) => `<button data-i="${i}">${esc(t)}</button>`).join("");
   $("opts").onclick = (e) => {
