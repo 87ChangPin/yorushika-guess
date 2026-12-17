@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>標停點</title>
+<style>
+body{margin:0;font-family:"Noto Sans JP","Noto Sans TC",system-ui,sans-serif;background:#0f1a30;color:#e9eefb}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1{color:#f1dea0;font-size:1.3rem;margin:0 0 6px} .note{color:#93a3c2;font-size:.85rem;line-height:1.7}
+.song{background:#1a2742;border:1px solid #2c3d60;border-radius:14px;padding:12px 14px;margin:10px 0}
+.song b{color:#f1dea0} audio{width:100%;margin-top:8px}
+.row{display:flex;gap:8px;align-items:center;margin-top:6px;flex-wrap:wrap}
+.t{font-variant-numeric:tabular-nums;font-size:1.3rem;color:#8ec5e6;min-width:70px}
+button{font:inherit;min-height:42px;cursor:pointer;border-radius:10px;border:1px solid #2c3d60;background:#13203a;color:inherit;padding:6px 12px}
+button.pri{background:#f1dea0;color:#1a2233;border-color:#f1dea0;font-weight:700}
+textarea{width:100%;height:220px;margin-top:10px;background:#13203a;color:inherit;border:1px solid #2c3d60;border-radius:10px;padding:10px;font:inherit;box-sizing:border-box}
+</style></head><body><main>
+<h1>標停點</h1>
+<p class="note">播放試聽，在<b>下一句剛要開唱之前</b>按「記下時間」（空白鍵也可以，會記在最後按過播放的那首）。<br>
+每首抓 2～3 個點。全部記完後，在下面文字框每一行的「｜」後面補上接下來那句歌詞，整段複製貼給我。<br>
+左右鍵可以倒退／前進 0.5 秒微調，聽到的時間以藍色數字為準。</p>
+<div id="list"></div>
+<textarea id="out" placeholder="記下的時間會出現在這裡"></textarea>
+<button class="pri" id="copy">複製全部</button>
+</main><script>
+const SONGS=[{"title": "451", "why": "對不上（辨識內容和歌詞對不起來）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/92/f4/cc92f4c7-e905-b48d-2f9a-63a5ec99bbfd/mzaf_7538499066511587089.plus.aac.p.m4a"}, {"title": "いさな", "why": "對不上（各句時間不一致）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/a5/3a/73a53a6e-6ac5-8385-5127-efdcbf31f99b/mzaf_4628561337520908646.plus.aac.p.m4a"}, {"title": "エルマ", "why": "對不上（辨識內容和歌詞對不起來）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/2d/72/e82d7252-5b91-b89b-4660-6863fab11339/mzaf_4028463421389609710.plus.aac.p.m4a"}, {"title": "パレード", "why": "對不上（辨識內容和歌詞對不起來）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/67/e9/4867e956-e8ba-8a1e-2b83-e587b40ecfb9/mzaf_14133059842303870168.plus.aac.p.m4a"}, {"title": "修羅", "why": "對不上（各句時間不一致）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/6e/64/8a6e6419-e576-2281-e745-289d9d6d7ec5/mzaf_16551552606245779057.plus.aac.p.m4a"}, {"title": "冬眠", "why": "對不上（辨識內容和歌詞對不起來）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/c8/c3/2fc8c36a-3e29-c063-2bc6-dedf5d4d9d6f/mzaf_12835859531041430204.plus.aac.p.m4a"}, {"title": "憂一乗", "why": "對不上（辨識內容和歌詞對不起來）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/c3/58/c3c35809-5275-2e3a-816c-396d10eacea7/mzaf_10356424940940434024.plus.aac.p.m4a"}, {"title": "斜陽", "why": "對不上（各句時間不一致）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/ce/6a/2ace6aee-e439-48b7-0305-82c4a863eca4/mzaf_6157365985490152874.plus.aac.p.m4a"}, {"title": "月光浴", "why": "對不上（各句時間不一致）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/e5/f7/fbe5f7d0-9993-be78-51bd-4ac8c6a75917/mzaf_3621672606763279607.plus.aac.p.m4a"}, {"title": "歩く", "why": "對不上（辨識內容和歌詞對不起來）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/37/56/bb3756d4-adf1-7fa1-e1a0-890788a74308/mzaf_16889671112657730233.plus.aac.p.m4a"}, {"title": "花に亡霊", "why": "對不上（各句時間不一致）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/43/4f/b4434f85-1af0-24b4-c7fd-ae6087f47375/mzaf_14280959700190336424.plus.aac.p.m4a"}, {"title": "逃亡", "why": "對不上（辨識內容和歌詞對不起來）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/a9/9f/07a99ff4-4116-9c4a-16dd-0656a9bf7ad0/mzaf_11675533595633672867.plus.aac.p.m4a"}, {"title": "雨晴るる", "why": "對不上（辨識內容和歌詞對不起來）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/81/75/d48175f6-18b6-d5cf-cd8b-d97f196616db/mzaf_370113668673655222.plus.aac.p.m4a"}, {"title": "雪国", "why": "對不上（辨識內容和歌詞對不起來）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/3c/54/3a3c54db-0e6f-a4af-1b32-2dc7d7866711/mzaf_17073888982917689553.plus.aac.p.m4a"}, {"title": "雲になる", "why": "對不上（各句時間不一致）", "audio": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/b7/ad/87b7ad5d-7ce0-d471-be2d-146490bfc375/mzaf_17201312258640579364.plus.aac.p.m4a"}];
+let last=null;
+const list=document.getElementById("list"), out=document.getElementById("out");
+SONGS.forEach((s,i)=>{
+  const d=document.createElement("div"); d.className="song";
+  d.innerHTML=`<b>${s.title}</b> <span class="note">（${s.why}）</span>
+    <audio controls preload="metadata" src="${s.audio}"></audio>
+    <div class="row"><span class="t">0.0</span><button class="pri">記下時間</button><button data-d="-0.5">-0.5秒</button><button data-d="0.5">+0.5秒</button></div>`;
+  const a=d.querySelector("audio"), t=d.querySelector(".t");
+  const upd=()=>t.textContent=a.currentTime.toFixed(1);
+  a.ontimeupdate=upd; a.onseeked=upd; a.onplay=()=>{last={a,s};SONGS.forEach(()=>{});document.querySelectorAll("audio").forEach(x=>{if(x!==a)x.pause()});};
+  const mark=()=>{last={a,s}; out.value+=`${s.title}｜${a.currentTime.toFixed(1)}秒｜\n`; out.scrollTop=out.scrollHeight;};
+  d.querySelector(".pri").onclick=mark;
+  d.querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{a.currentTime=Math.max(0,a.currentTime+ +b.dataset.d);upd();});
+  list.appendChild(d);
+});
+document.addEventListener("keydown",e=>{
+  if(e.target===out||!last)return;
+  if(e.code==="Space"){e.preventDefault();out.value+=`${last.s.title}｜${last.a.currentTime.toFixed(1)}秒｜\n`;}
+  if(e.code==="ArrowLeft"||e.code==="ArrowRight"){e.preventDefault();last.a.currentTime=Math.max(0,last.a.currentTime+(e.code==="ArrowLeft"?-0.5:0.5));}
+});
+document.getElementById("copy").onclick=()=>{out.select();navigator.clipboard.writeText(out.value);};
+</script></body></html>
