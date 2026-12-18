@@ -26,7 +26,8 @@ const el = {
 let mode = "song";   // song = 聽歌猜歌名；cover = 猜封面
 let COVERS = [];     // 猜封面用的影片
 let focus = [50, 50];
-let diff = localStorage.getItem("yorune-diff") === "easy" ? "easy" : "hard"; // easy = 六選一；hard = 打字
+let diff = ["easy", "super"].includes(localStorage.getItem("yorune-diff")) ? localStorage.getItem("yorune-diff") : "hard"; // super = 縮圖六選一；easy = 六選一；hard = 打字
+const SUPER_ARTISTS = ["yt562"]; // 有「超簡單」的分組
 
 let SONGS = [];      // 全部歌
 let POOL = [];       // 目前選的歌手的歌（也是歌名清單）
@@ -140,7 +141,7 @@ function setMode(m) {
   el.setupLead.innerHTML = TEXT[m].lead;
   el.setupNote.textContent = TEXT[m].note;
   el.input.placeholder = m === "cover" ? "輸入歌名搜尋（YouTube 歌單裡的歌）…" : "輸入歌名搜尋…";
-  if (m === "cover") setPool(COVERS, "部"); else setArtist(artist);
+  if (m === "cover") { setPool(COVERS, "部"); refreshSuper(); } else setArtist(artist);
 }
 el.modeMenu.addEventListener("click", (e) => {
   const b = e.target.closest("button");
@@ -169,6 +170,7 @@ function setArtist(a) {
   el.artistMenu.querySelectorAll("button").forEach((c) => c.classList.toggle("on", c.dataset.a === a));
   el.artistNow.textContent = a === "all" ? "全部混合" : ARTIST_NAME[a];
   setPool(a === "all" ? SONGS : SONGS.filter((s) => s.artist === a), "首");
+  refreshSuper();
 }
 function setPool(list, unit) {
   POOL = list;
@@ -279,13 +281,24 @@ function applyZoom(z) {
 }
 
 /* ---------- 簡單（六選一）／困難（打字） ---------- */
-function setDiff(d) {
+const superOK = () => mode === "song" && SUPER_ARTISTS.includes(artist);
+const picks = () => diff === "easy" || diff === "super"; // 選擇題
+function setDiff(d, save = true) {
   diff = d;
-  localStorage.setItem("yorune-diff", d);
-  document.body.classList.toggle("easy", d === "easy");
+  if (save) localStorage.setItem("yorune-diff", d);
+  document.body.classList.toggle("easy", picks());
   el.diffToggle.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.d === d));
-  el.choices.hidden = d !== "easy";
-  if (d === "easy" && !el.game.hidden && !answered && round[idx]) buildChoices();
+  el.choices.hidden = !picks();
+  el.choices.classList.toggle("thumbs", d === "super");
+  if (picks() && !el.game.hidden && !answered && round[idx]) buildChoices();
+}
+// 「超簡單」只在指定分組出現；換到別組時暫時當「簡單」
+function refreshSuper() {
+  const ok = superOK();
+  el.diffToggle.querySelector('[data-d="super"]').hidden = !ok;
+  const want = localStorage.getItem("yorune-diff") || diff;
+  if (!ok && diff === "super") setDiff("easy", false);
+  else if (ok && want === "super" && diff !== "super") setDiff("super", false);
 }
 function buildChoices() {
   const song = round[idx];
@@ -297,7 +310,7 @@ function buildChoices() {
   }
   const opts = shuffle([song, ...wrong]);
   el.choices.innerHTML = opts.map((s, i) =>
-    `<button type="button" data-i="${i}">${esc(s.title)}${tagOf(s) ? `<small>${esc(tagOf(s))}</small>` : ""}</button>`).join("");
+    `<button type="button" data-i="${i}">${diff === "super" ? `<img src="${esc(s.art)}" alt="" loading="lazy">` : ""}${esc(s.title)}${tagOf(s) ? `<small>${esc(tagOf(s))}</small>` : ""}</button>`).join("");
   el.choices.onclick = (e) => {
     const b = e.target.closest("button");
     if (!b || answered) return;
@@ -325,7 +338,7 @@ function loadSong() {
   el.msg.textContent = "";
   el.extendBtn.hidden = false;
   closeSuggest();
-  if (diff === "easy") buildChoices();
+  if (picks()) buildChoices();
   if (mode === "cover") {
     focus = [15 + Math.random() * 70, 15 + Math.random() * 70];
     el.coverImg.style.transition = "none";

@@ -249,6 +249,11 @@ body.cover-mode .clip-label { margin-top: 12px; }
   padding: 12px 10px; font: inherit; text-align: left; cursor: pointer; line-height: 1.35;
 }
 .choices button:hover { border-color: var(--sky); }
+.diff button[hidden] { display: none; }
+.choices.thumbs button { display: flex; flex-direction: column; align-items: stretch; gap: 6px; padding: 8px; text-align: center; }
+.choices.thumbs img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; background: var(--line); }
+.choices.thumbs { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 520px) { .choices.thumbs { grid-template-columns: 1fr 1fr; } }
 .choices button small { display: block; color: var(--dim); font-size: .75rem; margin-top: 2px; }
 body.easy #combo, body.easy #submitBtn { display: none; }
 body.easy .guess-actions { grid-template-columns: 1fr; }
