@@ -156,7 +156,7 @@ el.modeMenu.addEventListener("click", (e) => {
 });
 
 /* ---------- 設定畫面 ---------- */
-const DOT = { yorushika: "#8ec5e6", reona: "#e6a3b8", miku: "#7fd6c8", mimi: "#c9b6ef", chitanda: "#f0b27a", all: "#f1dea0" };
+const DOT = { yorushika: "#8ec5e6", reona: "#e6a3b8", miku: "#7fd6c8", mimi: "#c9b6ef", chitanda: "#f0b27a", yt562: "#9fd3a0", all: "#f1dea0" };
 function buildMenu(artists) {
   const items = artists.map((a) => ({ id: a.id, name: a.name, n: SONGS.filter((x) => x.artist === a.id).length }));
   items.push({ id: "all", name: "全部混合", n: SONGS.length });
